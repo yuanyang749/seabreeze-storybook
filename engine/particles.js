@@ -38,6 +38,8 @@ export function createStoryParticles(canvas) {
       nordic_snow: 32,
       hearth_glow: 26,
       aurora_snow: 34,
+      sea_breeze: 28,
+      citrus_sun: 28,
     };
     const count = counts[mode] ?? 22;
 
@@ -291,6 +293,58 @@ export function createStoryParticles(canvas) {
             alpha: 0.42 + Math.random() * 0.4,
           });
         }
+      } else if (mode === 'sea_breeze') {
+        const isGull = i < 4;
+        ambient.push(isGull ? {
+          kind: 'gull',
+          x: Math.random(),
+          y: 0.08 + Math.random() * 0.22,
+          vx: 0.036 + Math.random() * 0.025,
+          phase: Math.random() * Math.PI * 2,
+          scale: 0.68 + Math.random() * 0.35,
+        } : i < 12 ? {
+          kind: 'firefly',
+          x: 0.08 + Math.random() * 0.84,
+          y: 0.38 + Math.random() * 0.45,
+          phase: Math.random() * Math.PI * 2,
+          speed: 0.6 + Math.random() * 0.7,
+          radius: 1.7 + Math.random() * 1.8,
+          driftX: (Math.random() - 0.5) * 0.015,
+          driftY: (Math.random() - 0.5) * 0.008,
+          tint: i % 2 === 0 ? 'cool' : 'warm',
+        } : {
+          kind: 'petal',
+          x: Math.random(),
+          y: Math.random(),
+          vx: 0.03 + Math.random() * 0.028,
+          vy: 0.02 + Math.random() * 0.026,
+          size: 3.2 + Math.random() * 3.4,
+          rot: Math.random() * Math.PI * 2,
+          vrot: (Math.random() - 0.5) * 2.4,
+          color: i % 3 === 0 ? '#FFF7DF' : '#BDE3F7',
+        });
+      } else if (mode === 'citrus_sun') {
+        const isGoldMote = i < 10;
+        const colors = ['#FFF8E4', '#FFE07D', '#FFAE63'];
+        ambient.push(isGoldMote ? {
+          kind: 'flour',
+          x: 0.08 + Math.random() * 0.84,
+          y: 0.14 + Math.random() * 0.72,
+          vx: (Math.random() - 0.5) * 0.014,
+          vy: -0.006 - Math.random() * 0.01,
+          radius: 1.5 + Math.random() * 2,
+          phase: Math.random() * Math.PI * 2,
+        } : {
+          kind: 'petal',
+          x: Math.random(),
+          y: Math.random(),
+          vx: 0.018 + Math.random() * 0.026,
+          vy: 0.022 + Math.random() * 0.026,
+          size: 3.4 + Math.random() * 3.6,
+          rot: Math.random() * Math.PI * 2,
+          vrot: (Math.random() - 0.5) * 2.2,
+          color: colors[i % colors.length],
+        });
       } else {
         ambient.push({
           kind: 'firefly',
@@ -401,6 +455,10 @@ export function createStoryParticles(canvas) {
         color: colors[i % colors.length],
       });
     }
+  }
+
+  function spawnCitrusBurst(normX = 0.28, normY = 0.26) {
+    spawnBurst(normX, normY, ['#FFE066', '#FF9F4A', '#FFF6D8', '#8AD89E']);
   }
 
   function spawnWaterLanternBurst(normX = 0.48, normY = 0.72) {
@@ -778,5 +836,6 @@ export function createStoryParticles(canvas) {
     spawnSteamBurst,
     spawnWaterLanternBurst,
     spawnAuroraBurst,
+    spawnCitrusBurst,
   };
 }

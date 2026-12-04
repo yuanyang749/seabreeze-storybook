@@ -1,0 +1,680 @@
+{
+  "meta": {
+    "id": "miu-bakery-2",
+    "title": "海风坡道上的风车烘焙坊 Ⅱ",
+    "subtitle": "海盐柑橘岛的夏日约定",
+    "seriesLabel": "MIU & POMU · EP.02",
+    "finSeries": "MIU & POMU · EP.02 FIN"
+  },
+  "theme": {
+    "bindingVariant": "linen-foil",
+    "deskBg": "assets/art/bg_desk_island.webp",
+    "vars": {
+      "--cover-indigo": "#1f4e68",
+      "--cover-indigo-dark": "#133245",
+      "--foil-gold": "#f0ca72",
+      "--paper-cream": "#fdf7e9",
+      "--paper-warm": "#f3e6ca",
+      "--ink": "#3a2518",
+      "--ink-soft": "#6f4e37",
+      "--accent-rose": "#cb5b44"
+    },
+    "sceneTints": {
+      "default": "radial-gradient(circle at 50% 42%, rgba(255, 224, 152, 0.12), rgba(16, 42, 62, 0.34))",
+      "front": "radial-gradient(circle at 50% 44%, rgba(255, 220, 148, 0.14), rgba(14, 38, 56, 0.36))",
+      "harbor_pier": "radial-gradient(circle at 48% 36%, rgba(162, 228, 248, 0.16), rgba(16, 44, 62, 0.30))",
+      "deck_voyage": "radial-gradient(circle at 50% 34%, rgba(126, 212, 255, 0.16), rgba(12, 42, 68, 0.32))",
+      "citrus_grove": "radial-gradient(circle at 42% 38%, rgba(255, 218, 118, 0.18), rgba(44, 34, 14, 0.30))",
+      "salt_windmill": "radial-gradient(circle at 52% 38%, rgba(232, 248, 255, 0.18), rgba(16, 48, 66, 0.30))",
+      "island_oven": "radial-gradient(circle at 56% 48%, rgba(255, 186, 108, 0.20), rgba(46, 24, 12, 0.34))",
+      "lighthouse_feast": "radial-gradient(circle at 54% 38%, rgba(255, 168, 104, 0.22), rgba(26, 20, 38, 0.40))",
+      "back": "radial-gradient(circle at 50% 45%, rgba(255, 214, 148, 0.16), rgba(16, 36, 54, 0.40))"
+    },
+    "nightDimScenes": [
+      "lighthouse_feast",
+      "back"
+    ]
+  },
+  "audio": {
+    "musicPreset": "island-ukulele",
+    "ambient": "waves"
+  },
+  "cover": {
+    "art": "assets/art/cover_art.webp",
+    "artAlt": "咪呜与波姆在海盐柑橘岛石码头手捧金黄海盐柑橘布里欧修的夏日封面水彩画",
+    "openLabel": "扬帆前往柑橘岛 →"
+  },
+  "backCover": {
+    "finTitle": "✦ 柑橘之约 · 完 ✦",
+    "emblem": "assets/art/pomu_shy.webp",
+    "emblemAlt": "心满意足眯眼微笑的波姆",
+    "eggUnit": "枚海岛邮戳",
+    "epilogueLines": [
+      "海风把海盐面包与橘子花的香气吹向整座海湾，",
+      "灯塔亮起温柔的橘光，约好了来年盛夏再乘帆船来烘焙。",
+      "这一本海盐柑橘岛日记，留着海浪声和太阳的温度陪你入梦。"
+    ],
+    "reopenLabel": "← 翻回灯塔野餐",
+    "backToFrontLabel": "回到封面 ↻"
+  },
+  "spreads": [
+    {
+      "id": "harbor_pier",
+      "shortLabel": "一 · 启航石码头",
+      "title": "第一幕 · 启航石码头",
+      "text": "拆开奥利从海对岸寄来的海盐香草邀请信，咪呜抱起航海图立上木栈桥。霍克船长卷起麻绳准备开船，海风号条纹帆船已在港湾里轻轻候帆。",
+      "particleMode": "sea_breeze",
+      "bg": "assets/art/bg_harbor_pier.webp",
+      "bgAlt": "晨光里伸向蔚蓝港湾的石头岸堤与木板栈桥",
+      "layers": [
+        {
+          "src": "assets/art/prop_sailboat.webp",
+          "alt": "停泊在码头前方蔚蓝海湾的海风号条纹小帆船",
+          "right": "12%",
+          "top": "30%",
+          "width": "14.5%",
+          "depth": 12,
+          "delay": 0.08,
+          "shadow": "subtle",
+          "idleAnim": "idle-rock",
+          "eggKey": "sailboat",
+          "title": "点击蔚蓝海湾上的「海风号」小帆船"
+        },
+        {
+          "src": "assets/art/prop_airship.webp",
+          "alt": "高悬晴空送完早晨邮件的波姆号邮政飞艇",
+          "left": "46%",
+          "top": "6%",
+          "width": "18%",
+          "depth": 42,
+          "delay": 0.1,
+          "idleAnim": "idle-float",
+          "eggKey": "airship",
+          "title": "点击晴空巡航的波姆号邮艇"
+        },
+        {
+          "src": "assets/art/npc_captain_hawke.webp",
+          "alt": "挽着粗麻船缆微笑迎客的白胡子霍克船长",
+          "left": "20%",
+          "bottom": "14%",
+          "width": "17%",
+          "depth": 20,
+          "delay": 0.1,
+          "shadow": "normal",
+          "idleAnim": "idle-breathe",
+          "eggKey": "hawke",
+          "title": "点击「霍克船长」听远航提醒"
+        },
+        {
+          "src": "assets/art/miu_voyage.webp",
+          "alt": "夹着航海地图与黄铜望远镜欢呼挥手的咪呜",
+          "left": "46%",
+          "bottom": "28.5%",
+          "width": "14.5%",
+          "depth": 24,
+          "delay": 0.16,
+          "shadow": "normal",
+          "idleAnim": "idle-breeze",
+          "eggKey": "miu",
+          "title": "点击整装出发的咪呜"
+        },
+        {
+          "src": "assets/art/pomu_happy.webp",
+          "alt": "开心站在栈桥木板上的粉色波姆",
+          "left": "60%",
+          "bottom": "29.5%",
+          "width": "8%",
+          "depth": 26,
+          "delay": 0.22,
+          "shadow": "normal",
+          "idleAnim": "idle-pomu",
+          "eggKey": "pomu",
+          "title": "点击准备登船的波姆"
+        },
+        {
+          "src": "assets/art/npc_seagull_gulu.webp",
+          "alt": "蹲在木栈桥角落木桩头上张望船只的海鸥咕噜",
+          "left": "77.5%",
+          "bottom": "35.5%",
+          "width": "5.5%",
+          "depth": 28,
+          "delay": 0.24,
+          "shadow": "subtle",
+          "idleAnim": "idle-rock",
+          "eggKey": "seagull",
+          "title": "点击栈桥木桩上的海鸥「咕噜」"
+        },
+        {
+          "src": "assets/art/fg_citrus_blossom.webp",
+          "alt": "柠檬、甜橙与白橘花装饰的近景角框",
+          "left": "-0.5%",
+          "bottom": "-4%",
+          "width": "101%",
+          "depth": 32,
+          "delay": 0.28,
+          "fgLayer": true,
+          "cardClasses": ["no-shadow-filter"]
+        }
+      ],
+      "hotspots": []
+    },
+    {
+      "id": "deck_voyage",
+      "shortLabel": "二 · 海风帆船航行",
+      "title": "第二幕 · 破浪帆船行",
+      "text": "白帆鼓满盛夏南风，海风号向海盐柑橘岛破浪驶去。咪呜用望远镜望见远处青山与灯塔，调皮的小海豚波波踩着浪花跃到船舷旁领航。",
+      "particleMode": "sea_breeze",
+      "bg": "assets/art/bg_deck_voyage.webp",
+      "bgAlt": "阳光洒满橡木甲板与绳缆栏杆的远航海景",
+      "layers": [
+        {
+          "src": "assets/art/npc_dolphin_bobo.webp",
+          "alt": "顺着海风跃起带着晶莹水花的蓝白小海豚波波",
+          "right": "18%",
+          "top": "14%",
+          "width": "17%",
+          "depth": 12,
+          "delay": 0.14,
+          "idleAnim": "idle-float",
+          "eggKey": "dolphin",
+          "title": "点击海面跃起的小海豚「波波」"
+        },
+        {
+          "src": "assets/art/npc_seagull_gulu.webp",
+          "alt": "稳稳站在船舷木栏杆上的海鸥咕噜",
+          "right": "29%",
+          "bottom": "39%",
+          "width": "6.5%",
+          "depth": 16,
+          "delay": 0.18,
+          "shadow": "subtle",
+          "idleAnim": "idle-rock",
+          "eggKey": "seagull",
+          "title": "点击陪航栏杆上的「咕噜」"
+        },
+        {
+          "src": "assets/art/npc_captain_hawke.webp",
+          "alt": "站在甲板前段瞭望航向的霍克船长",
+          "left": "21%",
+          "bottom": "8%",
+          "width": "18%",
+          "depth": 20,
+          "delay": 0.1,
+          "shadow": "normal",
+          "idleAnim": "idle-breathe",
+          "eggKey": "hawke",
+          "title": "点击看「霍克船长」辨认海流风向"
+        },
+        {
+          "src": "assets/art/miu_voyage.webp",
+          "alt": "稳立船板拿着望远镜欢呼的咪呜",
+          "left": "40%",
+          "bottom": "7%",
+          "width": "18%",
+          "depth": 22,
+          "delay": 0.16,
+          "shadow": "normal",
+          "idleAnim": "idle-breeze",
+          "eggKey": "miu",
+          "title": "点击甲板上眺望海岛的咪呜"
+        },
+        {
+          "src": "assets/art/pomu_excited.webp",
+          "alt": "跟着海豚波波一起开心跃起的波姆",
+          "left": "58%",
+          "bottom": "9%",
+          "width": "10%",
+          "depth": 24,
+          "delay": 0.24,
+          "shadow": "normal",
+          "idleAnim": "idle-pomu-excited",
+          "eggKey": "pomu",
+          "title": "点击和海豚打招呼的波姆"
+        },
+        {
+          "src": "assets/art/fg_citrus_blossom.webp",
+          "alt": "近景柑橘花叶角饰",
+          "left": "-0.5%",
+          "bottom": "-4%",
+          "width": "101%",
+          "depth": 32,
+          "delay": 0.28,
+          "fgLayer": true,
+          "cardClasses": ["no-shadow-filter"]
+        }
+      ],
+      "hotspots": []
+    },
+    {
+      "id": "citrus_grove",
+      "shortLabel": "三 · 黄金柑橘梯田",
+      "title": "第三幕 · 黄金柑橘梯田",
+      "text": "登上阳光梯田果园，枝头挂满沉甸甸的甜橙与金黄柠檬。草帽少女克莱拉正提篮采摘，花环小羊绵绵好奇地低头闻了闻橘子花的甜香。",
+      "particleMode": "citrus_sun",
+      "bg": "assets/art/bg_citrus_grove.webp",
+      "bgAlt": "俯瞰蓝色海岸线与石砌阶梯的阳光柠檬柑橘果园",
+      "layers": [
+        {
+          "src": "assets/art/npc_orchard_clara.webp",
+          "alt": "戴编织宽草帽拎一篮柠檬微笑的克莱拉",
+          "left": "28%",
+          "bottom": "10%",
+          "width": "16%",
+          "depth": 20,
+          "delay": 0.1,
+          "shadow": "normal",
+          "idleAnim": "idle-breathe",
+          "eggKey": "clara",
+          "title": "点击果园少女「克莱拉」"
+        },
+        {
+          "src": "assets/art/miu_citrus.webp",
+          "alt": "怀抱满满甜橙与黄柠檬的咪呜",
+          "left": "44%",
+          "bottom": "8%",
+          "width": "17.5%",
+          "depth": 22,
+          "delay": 0.16,
+          "shadow": "normal",
+          "idleAnim": "idle-breathe",
+          "eggKey": "miu",
+          "title": "点击选完满篮柠檬的咪呜"
+        },
+        {
+          "src": "assets/art/pomu_happy.webp",
+          "alt": "被柑橘芳香迷住圆滚滚微笑的波姆",
+          "left": "61%",
+          "bottom": "10%",
+          "width": "9.5%",
+          "depth": 24,
+          "delay": 0.22,
+          "shadow": "normal",
+          "idleAnim": "idle-pomu",
+          "eggKey": "pomu",
+          "title": "点击果园小径上的波姆"
+        },
+        {
+          "src": "assets/art/npc_lamb_mianmian.webp",
+          "alt": "脖颈戴着白橘花环的海岛小羊绵绵",
+          "right": "18%",
+          "bottom": "11%",
+          "width": "12.5%",
+          "depth": 22,
+          "delay": 0.18,
+          "shadow": "normal",
+          "idleAnim": "idle-breathe",
+          "eggKey": "lamb",
+          "title": "点击花环小羊「绵绵」"
+        },
+        {
+          "src": "assets/art/fg_citrus_blossom.webp",
+          "alt": "柑橘叶与鲜果近景边框",
+          "left": "-0.5%",
+          "bottom": "-4%",
+          "width": "101%",
+          "depth": 32,
+          "delay": 0.28,
+          "fgLayer": true,
+          "cardClasses": ["no-shadow-filter"]
+        }
+      ],
+      "hotspots": [
+        {
+          "eggKey": "citrus_tree",
+          "left": "4%",
+          "top": "6%",
+          "width": "27%",
+          "height": "26%",
+          "title": "摇一摇阳光下的熟透黄柠檬枝"
+        }
+      ]
+    },
+    {
+      "id": "salt_windmill",
+      "shortLabel": "四 · 海盐晶池风车",
+      "title": "第四幕 · 海盐晶池风车",
+      "text": "顺着木栈道走进崖畔盐田，方方正正的浅池映出整片夏云与海面。制盐爷爷马可把粗盐耙成雪白小丘，连戴蝴蝶结的小海龟慢悠悠也赶来晒太阳。",
+      "particleMode": "sea_breeze",
+      "bg": "assets/art/bg_salt_windmill.webp",
+      "bgAlt": "映照白云的白色盐田池、木板栈道与蓝顶海岸石风车",
+      "layers": [
+        {
+          "src": "assets/art/npc_turtle_momo.webp",
+          "alt": "系着亮黄小蝴蝶结伏在干爽木栈道上的小海龟慢悠悠",
+          "left": "47%",
+          "bottom": "3%",
+          "width": "8.8%",
+          "depth": 24,
+          "delay": 0.2,
+          "shadow": "normal",
+          "idleAnim": "idle-breathe",
+          "eggKey": "turtle",
+          "title": "点击海岸小海龟「慢悠悠」"
+        },
+        {
+          "src": "assets/art/npc_miller_marco.webp",
+          "alt": "拄着木盐耙笑呵呵的盐坊匠人马可爷爷",
+          "left": "52%",
+          "bottom": "9%",
+          "width": "15.8%",
+          "depth": 20,
+          "delay": 0.1,
+          "shadow": "normal",
+          "idleAnim": "idle-breathe",
+          "eggKey": "marco",
+          "title": "点击盐坊「马可爷爷」"
+        },
+        {
+          "src": "assets/art/miu_salt.webp",
+          "alt": "端着青花海盐瓷碗轻轻舀起海盐花的咪呜",
+          "left": "64.8%",
+          "bottom": "8.5%",
+          "width": "15.8%",
+          "depth": 22,
+          "delay": 0.16,
+          "shadow": "normal",
+          "idleAnim": "idle-breathe",
+          "eggKey": "miu",
+          "title": "点击收集雪白海盐花的咪呜"
+        },
+        {
+          "src": "assets/art/pomu_shy.webp",
+          "alt": "怕痒眯眼笑起来的害羞波姆",
+          "left": "78%",
+          "bottom": "11%",
+          "width": "8.5%",
+          "depth": 24,
+          "delay": 0.24,
+          "shadow": "normal",
+          "idleAnim": "idle-pomu",
+          "eggKey": "pomu",
+          "title": "点击栈道旁发亮盐晶旁的波姆"
+        },
+        {
+          "src": "assets/art/fg_citrus_blossom.webp",
+          "alt": "柠檬花叶边框",
+          "left": "-0.5%",
+          "bottom": "-4%",
+          "width": "101%",
+          "depth": 32,
+          "delay": 0.28,
+          "fgLayer": true,
+          "cardClasses": ["no-shadow-filter"]
+        }
+      ],
+      "hotspots": []
+    },
+    {
+      "id": "island_oven",
+      "shortLabel": "五 · 海湾橘香石窑",
+      "title": "第五幕 · 海湾橘香石窑",
+      "text": "赶在夕阳前把鲜果与盐晶抱进海景庭院烘焙坊！巴尔爷爷在红砖窑前指点火候，咪呜端出刚刷满橘子蜜酱的松软面包，贪嘴的橘猫柚子也凑过来闻香。",
+      "particleMode": "citrus_sun",
+      "bg": "assets/art/bg_island_oven.webp",
+      "bgAlt": "透过圆拱海窗可望见蔚蓝海岸的露天红砖石窑烘焙庭院",
+      "layers": [
+        {
+          "src": "assets/art/pomu_excited.webp",
+          "alt": "站在橘子果酱长桌旁欢呼跳跃的波姆",
+          "left": "29%",
+          "bottom": "11%",
+          "width": "9%",
+          "depth": 24,
+          "delay": 0.22,
+          "shadow": "normal",
+          "idleAnim": "idle-pomu-excited",
+          "eggKey": "pomu",
+          "title": "点击守着香甜果酱的波姆"
+        },
+        {
+          "src": "assets/art/miu_feast.webp",
+          "alt": "端出金黄亮泽海盐柑橘布里欧修的咪呜",
+          "left": "39%",
+          "bottom": "9%",
+          "width": "16.5%",
+          "depth": 22,
+          "delay": 0.16,
+          "shadow": "normal",
+          "idleAnim": "idle-breathe",
+          "eggKey": "miu",
+          "title": "点击托盘里刚出炉的柑橘面包"
+        },
+        {
+          "src": "assets/art/npc_baker_grandpa.webp",
+          "alt": "拄着木铲站在海岛石窑旁的巴尔爷爷",
+          "left": "56%",
+          "bottom": "11%",
+          "width": "17.5%",
+          "depth": 18,
+          "delay": 0.1,
+          "shadow": "normal",
+          "idleAnim": "idle-breathe",
+          "eggKey": "grandpa",
+          "title": "点击海岛交流烘焙的「巴尔爷爷」"
+        },
+        {
+          "src": "assets/art/npc_ginger_cat_yuzu.webp",
+          "alt": "系蓝色波点领巾眯眼等面包的岛猫柚子",
+          "right": "16%",
+          "bottom": "9%",
+          "width": "9.5%",
+          "depth": 24,
+          "delay": 0.24,
+          "shadow": "normal",
+          "idleAnim": "idle-breathe",
+          "eggKey": "yuzu",
+          "title": "点击小橘猫「柚子」"
+        },
+        {
+          "src": "assets/art/fg_citrus_blossom.webp",
+          "alt": "鲜甜柑橘角落边框",
+          "left": "-0.5%",
+          "bottom": "-4%",
+          "width": "101%",
+          "depth": 32,
+          "delay": 0.28,
+          "fgLayer": true,
+          "cardClasses": ["no-shadow-filter"]
+        }
+      ],
+      "hotspots": [
+        {
+          "eggKey": "island_oven_fire",
+          "left": "76%",
+          "top": "33%",
+          "width": "16%",
+          "height": "24%",
+          "title": "轻触燃着柑橘香木柴的海岛砖窑"
+        }
+      ]
+    },
+    {
+      "id": "lighthouse_feast",
+      "shortLabel": "六 · 落日灯塔长桌",
+      "title": "第六幕 · 落日灯塔长桌",
+      "text": "晚霞染红海天一线，红白灯塔下亮起暖黄串灯。草坪长桌摆满海盐柑橘面包与蜜酱，猫头鹰奥利在霞光里盘旋送祝贺，大伙约好明年盛夏再来海风号一聚。",
+      "particleMode": "sunset",
+      "bg": "assets/art/bg_lighthouse_feast.webp",
+      "bgAlt": "橘粉日落大海前伫立着红白灯塔与暖灯串的海岛草坪",
+      "layers": [
+        {
+          "src": "assets/art/npc_owl_ollie.webp",
+          "alt": "在暮色灯塔草坪上空展翅欢呼的猫头鹰邮差奥利",
+          "right": "12%",
+          "top": "14%",
+          "width": "15%",
+          "depth": 42,
+          "delay": 0.1,
+          "idleAnim": "idle-owl",
+          "eggKey": "owl",
+          "title": "点击寄来第一封邀约信的「奥利」"
+        },
+        {
+          "src": "assets/art/npc_lamb_mianmian.webp",
+          "alt": "站在草坪右侧花丛边微笑的小羊绵绵",
+          "right": "8%",
+          "bottom": "14%",
+          "width": "10.5%",
+          "depth": 18,
+          "delay": 0.16,
+          "shadow": "subtle",
+          "idleAnim": "idle-breathe",
+          "eggKey": "lamb",
+          "title": "点击野餐草坪上的小羊「绵绵」"
+        },
+        {
+          "src": "assets/art/npc_orchard_clara.webp",
+          "alt": "站在长桌左侧招呼大伙开餐的克莱拉",
+          "left": "18%",
+          "bottom": "10%",
+          "width": "15.5%",
+          "depth": 20,
+          "delay": 0.12,
+          "shadow": "normal",
+          "idleAnim": "idle-breathe",
+          "eggKey": "clara",
+          "title": "点击和「克莱拉」分享海岛柑橘丰收的喜悦"
+        },
+        {
+          "src": "assets/art/prop_feast_table.webp",
+          "alt": "铺着蕾丝桌布摆满海盐柑橘面包、果酱罐与蜡烛的草坪木长桌",
+          "left": "33%",
+          "bottom": "8%",
+          "width": "28%",
+          "depth": 18,
+          "delay": 0.08,
+          "shadow": "normal"
+        },
+        {
+          "src": "assets/art/miu_feast.webp",
+          "alt": "捧着热乎海盐柑橘面包满面欢笑的咪呜",
+          "left": "59%",
+          "bottom": "8%",
+          "width": "16.5%",
+          "depth": 24,
+          "delay": 0.18,
+          "shadow": "normal",
+          "idleAnim": "idle-breathe",
+          "eggKey": "miu",
+          "title": "点击和海岛朋友告别约定的咪呜"
+        },
+        {
+          "src": "assets/art/pomu_shy.webp",
+          "alt": "在温柔晚霞里害羞眯眼笑的波姆",
+          "left": "74%",
+          "bottom": "10%",
+          "width": "9%",
+          "depth": 26,
+          "delay": 0.24,
+          "shadow": "normal",
+          "idleAnim": "idle-pomu",
+          "eggKey": "pomu",
+          "title": "点击长桌旁满足眯眼的波姆"
+        },
+        {
+          "src": "assets/art/npc_ginger_cat_yuzu.webp",
+          "alt": "乖乖坐在蕾丝长桌前方草地上的橘猫柚子",
+          "left": "43%",
+          "bottom": "6%",
+          "width": "8%",
+          "depth": 26,
+          "delay": 0.22,
+          "shadow": "normal",
+          "idleAnim": "idle-breathe",
+          "eggKey": "yuzu",
+          "title": "点击守着面包长桌的「柚子」"
+        },
+        {
+          "src": "assets/art/fg_citrus_blossom.webp",
+          "alt": "暮色余晖下绽放的柑橘花叶角框",
+          "left": "-0.5%",
+          "bottom": "-4%",
+          "width": "101%",
+          "depth": 32,
+          "delay": 0.28,
+          "fgLayer": true,
+          "cardClasses": ["dusk-tint", "no-shadow-filter"]
+        }
+      ],
+      "hotspots": []
+    }
+  ],
+  "eggs": {
+    "miu": [
+      { "title": "手握海图的咪呜", "line": "“看！这就是奥利捎来的海盐柑橘岛地图，据说岛上的甜橙晒足了三百天太阳！”" },
+      { "title": "掌心望远镜的约定", "line": "“看见白色的海岸风车和整片橘林啦！很快就能把面包香飘满整座海湾咯！”" },
+      { "title": "采柑橘小助手", "line": "“金黄柠檬磨皮屑进面团最提鲜，阳光甜橙刚好能熬一整罐透明橘蜜酱！”" },
+      { "title": "结晶如雪的海盐", "line": "“刚收上岸的海盐颗粒脆脆的带点回甘，撒在布里欧修顶上就像落了一层夏雪～”" },
+      { "title": "海岛限定柑橘面包", "line": "“刷上橘皮糖蜜、点缀一撮白海盐，海风坡道烘焙坊的夏季限定口味成功出炉！”" },
+      { "title": "明年盛夏的海岛之约", "line": "“谢谢大家陪我们找齐海盐和鲜橘！等风起的时候，一定再乘海风号回来一起野餐！”" }
+    ],
+    "pomu": {
+      "entries": [
+        { "title": "登船啦！海盐岛出发", "line": "“波姆波姆～背包里装好了小木勺，这次换我们去拜访大海对岸的新朋友啦！”" },
+        { "title": "浪花与小海豚合唱", "line": "“波姆！波波跳得和船帆一样高呀，海风吹得耳朵都软呼呼的！”" },
+        { "title": "橘子味滚圆波姆", "line": "“嘻嘻～刚才闻了好大一口橘子花香，感觉整只波姆都要变成甜橙布丁了！”" },
+        { "title": "晒晶体的太阳波姆", "line": "“亮晶晶的白盐小山闪闪发光！不过不能靠太近，不然布丁会变成咸咸口味喔～”" },
+        { "title": "守着果酱罐的波姆", "line": "“叮咚！金黄布里欧修散发出柠檬和海盐香，馋得柚子胡须都在一抖一抖呢！”" },
+        { "title": "夕阳下的甜蜜约定", "line": "“海浪、风车、柠檬甜面包……这一页夏日日记是波姆最珍藏的回忆呀！”" }
+      ]
+    },
+    "hawke": {
+      "title": "领航水手「霍克船长」",
+      "line": "“哈哈！老海员最懂顺风舵啦，抓紧木栏看看远处那道翠绿岬角，那儿就是柑橘岛的迎风湾！”"
+    },
+    "sailboat": {
+      "title": "再启航的「海风号」",
+      "line": "刷漆亮堂的条纹船身轻轻拍打码头浅浪，这回它要把南岛的新鲜海盐与蜜橘带回风车烘焙坊。"
+    },
+    "airship": {
+      "title": "空中伴航的邮艇",
+      "line": "嘟——头顶传来熟识的螺旋桨嗡鸣声，邮政飞艇正替全海湾派送盛夏聚会请柬。"
+    },
+    "seagull": {
+      "title": "水手帽海鸥「咕噜」",
+      "line": "“嘎呀！听说对岸有海盐小面包吃，我一路扇着翅膀跟着海风号飞来啦，一个也不准少算我的！”"
+    },
+    "dolphin": {
+      "title": "领航小海豚「波波」",
+      "line": "“咿呀——啪啦！” 澄澈蓝白的小海豚腾空甩出一串细碎珍珠水花，贴着船头划出银亮弧线引路。"
+    },
+    "clara": {
+      "title": "果园少女「克莱拉」",
+      "line": "“欢迎来柑橘梯田！这几篮朝南向阳长熟的黄柠檬和糖橙，香气最能压住黄油的厚重啦！”"
+    },
+    "citrus_tree": {
+      "title": "摇落夏日橘花微雨",
+      "line": "哗啦啦——一捧洁白的橘子花瓣连同金色阳光粉末落进竹篮，空气里满是清冽果皮芬芳！",
+      "effect": "citrusSpark"
+    },
+    "lamb": {
+      "title": "橘花小羊「绵绵」",
+      "line": "“咩呀～” 戴着白橘花环的小羊蹭了蹭衣角，软茸茸的羊毛里也沾着晒过太阳的草木香。"
+    },
+    "marco": {
+      "title": "盐坊匠人「马可爷爷」",
+      "line": "“靠太阳与海风慢慢晒出来的结晶最温柔，放进面包里不会死咸，反而能把麦香托起来！”"
+    },
+    "turtle": {
+      "title": "慢吞吞小海龟「慢悠悠」",
+      "line": "“呼哧……别看我走得慢，每年头一批雪白海盐晒好时，总是我第一个爬上木栈道来监工呢。”"
+    },
+    "yuzu": {
+      "title": "盐田小橘猫「柚子」",
+      "line": "“喵嗷～莫非这位就是烘焙坊的团子常提起的咪呜姐姐？快分一块橘皮甜面包给本猫尝鲜！”"
+    },
+    "grandpa": {
+      "title": "海岛串门的「巴尔爷爷」",
+      "line": "“哈哈哈！坐下一班客船赶来凑热闹果然没错，砖窑烧旺后烤海盐面包香气可比街坊那座还远十里！”"
+    },
+    "island_oven_fire": {
+      "title": "柑橘木柴海岛石窑",
+      "line": "腾——带着淡淡果木清香的热气扑面而起，金黄澄亮的糖蜜橘子包正滋滋收出脆边！",
+      "effect": "steam"
+    },
+    "owl": {
+      "title": "传信邮差「奥利」",
+      "line": "“呼——这封跨海邀约可没白送吧！两座烘焙坊的手艺撞在一起，简直香透整片地中海啦！”"
+    }
+  }
+}

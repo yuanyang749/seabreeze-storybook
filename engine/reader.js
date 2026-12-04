@@ -644,6 +644,18 @@ export function createBookReader({
       particles.spawnAuroraBurst(0.46, 0.24);
     } else if (eff === 'hearthEmber') {
       particles.spawnBurst(0.76, 0.56, ['#FFD27D', '#FF9F5A', '#FFF2C2', '#E86A42']);
+    } else if (eff === 'citrusSpark') {
+      if (sourceEl) {
+        const r = sourceEl.getBoundingClientRect();
+        const pr = bookPages.getBoundingClientRect();
+        if (pr.width > 0) {
+          particles.spawnCitrusBurst((r.left + r.width / 2 - pr.left) / pr.width, (r.top + r.height * 0.38 - pr.top) / pr.height);
+        } else {
+          particles.spawnCitrusBurst(0.5, 0.45);
+        }
+      } else {
+        particles.spawnCitrusBurst(0.52, 0.42);
+      }
     } else if (sourceEl) {
       sourceEl.classList.remove('react-pop');
       void sourceEl.offsetWidth;

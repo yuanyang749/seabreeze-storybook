@@ -60,10 +60,31 @@ const PRESETS = {
         { beats: 3, chord: [50, 57, 62], bass: [[0, 38]], melody: [[0, 81], [1.5, 78], [2, 74]] },
       ],
     },
+      chimeNotes: {
+        egg: [76, 79, 83, 88],
+        page: [72, 76, 79],
+        complete: [72, 76, 79, 83, 86, 88],
+      },
+    },
+  // 预置海岛夏日轻快晴空尤克里里/拨弦韵律，供海风烘焙坊第二集使用
+  'island-ukulele': {
+    score: {
+      bpm: 86,
+      gain: 0.50,
+      seed: 618,
+      bars: [
+        { beats: 4, chord: [55, 59, 62], bass: [[0, 43]], melody: [[0, 74], [1, 79], [2, 78], [3, 74]] },
+        { beats: 4, chord: [50, 54, 57], bass: [[0, 38]], melody: [[0, 78], [1, 81], [2.5, 79], [3.5, 74]] },
+        { beats: 4, chord: [48, 52, 55], bass: [[0, 48]], melody: [[0, 76], [1, 79], [2, 83], [3, 79]] },
+        { beats: 4, chord: [50, 57, 62], bass: [[0, 38]], melody: [[0, 81], [1.5, 79], [2.5, 78], [3.5, 74]] },
+        { beats: 4, chord: [55, 59, 62], bass: [[0, 43]], melody: [[0, 79], [1, 83], [2, 86], [3, 83]] },
+        { beats: 4, chord: [48, 55, 60], bass: [[0, 48]], melody: [[0, 81], [1.5, 79], [3, 76]] },
+      ],
+    },
     chimeNotes: {
-      egg: [76, 79, 83, 88],
-      page: [72, 76, 79],
-      complete: [72, 76, 79, 83, 86, 88],
+      egg: [74, 79, 83, 86],
+      page: [71, 74, 79],
+      complete: [71, 74, 76, 79, 83, 86, 91],
     },
   },
 };
@@ -109,6 +130,22 @@ export function createCollectionMusic() {
     return buf;
   }
 
+  function buildWavesBuffer(ctx) {
+    const sr = ctx.sampleRate || 48000;
+    const len = sr * 6;
+    const buf = ctx.createBuffer(1, len, sr);
+    const data = buf.getChannelData(0);
+    let pink = 0;
+    for (let i = 0; i < len; i++) {
+      const white = Math.random() * 2 - 1;
+      pink = 0.991 * pink + white * 0.026;
+      const cycle = (i / len) * Math.PI * 2;
+      const swell = 0.42 + 0.58 * Math.pow(0.5 + 0.5 * Math.sin(cycle), 1.4);
+      data[i] = pink * swell * 0.58;
+    }
+    return buf;
+  }
+
   function stopAmbient() {
     if (!ambientNodes) return;
     const { src, gain, ctx } = ambientNodes;
@@ -127,26 +164,27 @@ export function createCollectionMusic() {
       return;
     }
     if (ambientNodes && ambientNodes.kind === activeAmbientKind && ambientNodes.ctx === player.ctx) {
-      const targetGain = activeAmbientKind === 'hearth' ? 0.042 : 0.035;
+      const targetGain = activeAmbientKind === 'hearth' ? 0.042 : activeAmbientKind === 'waves' ? 0.032 : 0.035;
       ambientNodes.gain.gain.setTargetAtTime(targetGain, player.ctx.currentTime, 0.12);
       return;
     }
     stopAmbient();
-    if (activeAmbientKind === 'rain' || activeAmbientKind === 'hearth') {
+    if (activeAmbientKind === 'rain' || activeAmbientKind === 'hearth' || activeAmbientKind === 'waves') {
       const ctx = player.ctx;
       const src = ctx.createBufferSource();
       const isHearth = activeAmbientKind === 'hearth';
-      src.buffer = isHearth ? buildHearthBuffer(ctx) : buildRainBuffer(ctx);
+      const isWaves = activeAmbientKind === 'waves';
+      src.buffer = isHearth ? buildHearthBuffer(ctx) : isWaves ? buildWavesBuffer(ctx) : buildRainBuffer(ctx);
       src.loop = true;
 
       const filter = ctx.createBiquadFilter();
-      filter.type = isHearth ? 'lowpass' : 'bandpass';
-      filter.frequency.value = isHearth ? 1280 : 920;
-      filter.Q.value = isHearth ? 0.5 : 0.65;
+      filter.type = isHearth || isWaves ? 'lowpass' : 'bandpass';
+      filter.frequency.value = isHearth ? 1280 : isWaves ? 760 : 920;
+      filter.Q.value = isHearth || isWaves ? 0.5 : 0.65;
 
       const gain = ctx.createGain();
       gain.gain.value = 0;
-      gain.gain.setTargetAtTime(isHearth ? 0.042 : 0.035, ctx.currentTime, 0.25);
+      gain.gain.setTargetAtTime(isHearth ? 0.042 : isWaves ? 0.032 : 0.035, ctx.currentTime, 0.25);
 
       src.connect(filter);
       filter.connect(gain);
