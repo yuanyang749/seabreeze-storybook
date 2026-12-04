@@ -1,0 +1,254 @@
+{
+  "meta": {
+    "id": "aurora-train-2",
+    "title": "极光列车与冬夜森林驿站 Ⅱ",
+    "subtitle": "冰川灯塔与极夜雪橇信",
+    "seriesLabel": "NORDIC WINTER · EP.02",
+    "finSeries": "NORDIC WINTER · EP.02 FIN"
+  },
+  "theme": {
+    "bindingVariant": "forest-gilt",
+    "deskBg": "assets/art/bg_desk_nordic_polar.webp",
+    "vars": {
+      "--cover-indigo": "#203d33",
+      "--cover-indigo-dark": "#12261f",
+      "--foil-gold": "#e4c481",
+      "--paper-cream": "#f6f1e4",
+      "--paper-warm": "#ebe1cb",
+      "--ink": "#25302a",
+      "--ink-soft": "#4e6056",
+      "--accent-rose": "#b83c34"
+    },
+    "sceneTints": {
+      "default": "radial-gradient(circle at 50% 44%, rgba(28, 52, 42, 0.14), rgba(8, 16, 13, 0.42))",
+      "front": "radial-gradient(circle at 50% 42%, rgba(30, 56, 46, 0.16), rgba(8, 16, 13, 0.44))",
+      "fjord_platform": "radial-gradient(circle at 36% 42%, rgba(255, 204, 136, 0.14), rgba(8, 18, 28, 0.46))",
+      "reindeer_glade": "radial-gradient(circle at 52% 28%, rgba(112, 236, 186, 0.16), rgba(8, 18, 26, 0.44))",
+      "snow_hotspring": "radial-gradient(circle at 34% 44%, rgba(142, 236, 226, 0.15), rgba(10, 20, 26, 0.42))",
+      "crystal_greenhouse": "radial-gradient(circle at 50% 38%, rgba(255, 206, 128, 0.16), rgba(12, 24, 34, 0.44))",
+      "ice_lighthouse_hall": "radial-gradient(circle at 26% 48%, rgba(255, 174, 96, 0.18), rgba(18, 14, 12, 0.42))",
+      "solstice_beacon": "radial-gradient(circle at 32% 22%, rgba(255, 224, 144, 0.18), rgba(8, 16, 28, 0.48))",
+      "back": "radial-gradient(circle at 50% 45%, rgba(36, 72, 58, 0.16), rgba(7, 15, 12, 0.50))"
+    },
+    "nightDimScenes": [
+      "fjord_platform",
+      "reindeer_glade",
+      "solstice_beacon",
+      "back"
+    ]
+  },
+  "audio": {
+    "musicPreset": "polar-celesta",
+    "ambient": "winter_wind"
+  },
+  "cover": {
+    "art": "assets/art/cover_art.webp",
+    "artAlt": "极光列车第二集封面：提着风灯的莉娜、雪球与驯鹿雪橇共望北极冰川灯塔",
+    "openLabel": "乘雪橇出发 →"
+  },
+  "backCover": {
+    "finTitle": "✦ 极夜灯塔 · 完 ✦",
+    "emblem": "assets/art/sno_happy.webp",
+    "emblemAlt": "挥手微笑道别的小雪球精灵",
+    "eggUnit": "枚极夜星章",
+    "epilogueLines": [
+      "冰川灯塔的光束穿过最漫长的冬夜，替远海船只指明了港湾方向，",
+      "从驯鹿林地到水晶花房，每一份蜡烛与热花茶都安稳送到了手心。",
+      "祝你在凛冽冬夜里，永远有炉火、雪橇铃和漫天极光温柔相伴。"
+    ],
+    "reopenLabel": "← 翻回灯塔星台",
+    "backToFrontLabel": "回到封面 ↻"
+  },
+  "spreads": [
+    {
+      "id": "fjord_platform",
+      "shortLabel": "一 · 峡湾极光站台",
+      "title": "第一幕 · 峡湾极光站台",
+      "text": "子夜峡湾列车靠泊在积雪木栈站台，老车长奥拉夫将最远方冰川灯塔的星光蜡烛箱托付给莉娜与雪球，铁轨在翡翠极光映照下伸向海岸。",
+      "particleMode": "star_frost",
+      "bg": "assets/art/bg_fjord_platform.webp",
+      "bgAlt": "覆盖白雪亮起暖灯的极地峡湾木制铁路站台与铁轨湾景",
+      "layers": [
+        { "src": "assets/art/prop_aurora_train.webp", "alt": "沿峡湾雪轨静静候发的翡翠黄铜极光列车", "right": "2%", "bottom": "22.5%", "width": "32%", "depth": 32, "delay": 0.12, "shadow": true, "eggKey": "train", "title": "点击海峡站台上的「极光列车」" },
+        { "src": "assets/art/npc_snowy_owl.webp", "alt": "从绿意极光下叼着火漆急件飞来的白雪鸮", "left": "34%", "top": "12%", "width": "14%", "depth": 44, "delay": 0.14, "idleAnim": "idle-owl", "eggKey": "owl", "title": "点击送来灯塔急件的「白雪鸮」" },
+        { "src": "assets/art/npc_conductor_olaf.webp", "alt": "手握黄铜怀表嘱咐行程的老车长奥拉夫", "left": "18%", "bottom": "10%", "width": "14%", "depth": 48, "delay": 0.08, "shadow": true, "idleAnim": "idle-breathe", "eggKey": "olaf", "title": "点击老车长「奥拉夫爷爷」" },
+        { "src": "assets/art/lina_sleigh.webp", "alt": "抱紧丝带星光礼盒手摇黄铜小铃的见习车长莉娜", "left": "35%", "bottom": "9.5%", "width": "13%", "depth": 54, "delay": 0.16, "shadow": true, "idleAnim": "idle-breathe", "eggKey": "lina", "title": "点击接过灯塔包裹的「莉娜」" },
+        { "src": "assets/art/sno_happy.webp", "alt": "戴红帽摇起小金铃兴奋应和的小雪球", "left": "51%", "bottom": "10%", "width": "9.5%", "depth": 58, "delay": 0.22, "shadow": "subtle", "idleAnim": "idle-pomu", "eggKey": "sno", "title": "点击开心待命的「雪球」" },
+        { "src": "assets/art/fg_polar_frost.webp", "alt": "霜松红果冰星北欧版画前景边框", "left": "-0.5%", "bottom": "-4%", "width": "101%", "depth": 66, "delay": 0.28, "fgLayer": true, "cardClasses": ["no-shadow-filter"] }
+      ],
+      "hotspots": []
+    },
+    {
+      "id": "reindeer_glade",
+      "shortLabel": "二 · 雪桦驯鹿林地",
+      "title": "第二幕 · 雪桦驯鹿林地",
+      "text": "火车驶出最后一程铁轨后，花角大驯鹿套好雕花木雪橇准时来接棒！翠绿与湛蓝极光幕布在银白桦林上空如绸缎般铺展。",
+      "particleMode": "aurora_snow",
+      "bg": "assets/art/bg_reindeer_glade.webp",
+      "bgAlt": "极光绿幕照耀下银桦与雪松林环抱的宽阔平坦林间雪道",
+      "layers": [
+        { "src": "assets/art/lina_sleigh.webp", "alt": "手摇雪橇铜铃微笑候车的莉娜", "left": "19%", "bottom": "9%", "width": "13%", "depth": 52, "delay": 0.12, "shadow": true, "idleAnim": "idle-breathe", "eggKey": "lina", "title": "点击准备登雪橇的「莉娜」" },
+        { "src": "assets/art/prop_nordic_sleigh.webp", "alt": "装满礼物箱与毛毯挂着黄铜风灯的雕花木雪橇", "left": "33%", "bottom": "9%", "width": "21%", "depth": 48, "delay": 0.14, "shadow": true, "idleAnim": "idle-rock", "eggKey": "sleigh", "title": "点击挂着暖灯的「北欧花纹雪橇」" },
+        { "src": "assets/art/npc_reindeer.webp", "alt": "套在雪橇前方领跑准备出发的北欧花角大驯鹿", "left": "55%", "bottom": "10%", "width": "17.5%", "depth": 44, "delay": 0.18, "shadow": true, "idleAnim": "idle-breathe", "eggKey": "reindeer", "title": "点击领跑雪橇的「雪原驯鹿」" },
+        { "src": "assets/art/sno_excited.webp", "alt": "跟着雪橇清铃欢呼蹦跳的小雪球", "left": "73%", "bottom": "10%", "width": "9%", "depth": 56, "delay": 0.24, "shadow": "subtle", "idleAnim": "idle-pomu-excited", "eggKey": "sno", "title": "点击满怀期待的「雪球」" },
+        { "src": "assets/art/fg_polar_frost.webp", "alt": "霜松红果前景角饰", "left": "-0.5%", "bottom": "-4%", "width": "101%", "depth": 66, "delay": 0.28, "fgLayer": true, "cardClasses": ["no-shadow-filter"] }
+      ],
+      "hotspots": [
+        { "eggKey": "aurora_sky", "left": "30%", "top": "5%", "width": "38%", "height": "24%", "title": "轻触桦林夜空如绸带流动的翡翠极光" }
+      ]
+    },
+    {
+      "id": "snow_hotspring",
+      "shortLabel": "三 · 暖雾雪温泉谷",
+      "title": "第三幕 · 暖雾雪温泉谷",
+      "text": "翻过雪岭时撞见一汪冒着热气的蓝绿地热温泉！戴小红围巾的海鹦皮皮在木栈道旁拍翅迎客，白绒绒的小海豹诺诺顶着小橘子悠闲纳凉。",
+      "particleMode": "star_frost",
+      "bg": "assets/art/bg_snow_hotspring.webp",
+      "bgAlt": "围栏后方热气蒸腾的地热温泉池与前景宽阔平整木栈观景台",
+      "layers": [
+        { "src": "assets/art/npc_puffin_pip.webp", "alt": "围着红色北欧毛线围巾站在木栈道上欢唱的小海鹦皮皮", "left": "26%", "bottom": "9.5%", "width": "7%", "depth": 48, "delay": 0.12, "shadow": true, "idleAnim": "idle-rock", "eggKey": "puffin", "title": "点击热心迎客的「小海鹦皮皮」" },
+        { "src": "assets/art/npc_seal_bobo.webp", "alt": "头顶甜橙安详趴在木板道上的白海豹宝宝诺诺", "left": "36%", "bottom": "9%", "width": "11%", "depth": 50, "delay": 0.16, "shadow": true, "idleAnim": "idle-breathe", "eggKey": "seal", "title": "点击顶橘子的「小海豹诺诺」" },
+        { "src": "assets/art/lina_cocoa.webp", "alt": "端着热可可歇脚微笑的见习车长莉娜", "left": "51%", "bottom": "9%", "width": "13.5%", "depth": 54, "delay": 0.20, "shadow": true, "idleAnim": "idle-breathe", "eggKey": "lina", "title": "点击温泉木道歇脚的「莉娜」" },
+        { "src": "assets/art/sno_happy.webp", "alt": "替两只海鸟海豹守着保温餐袋的雪球", "left": "68%", "bottom": "10%", "width": "9.5%", "depth": 58, "delay": 0.24, "shadow": "subtle", "idleAnim": "idle-pomu", "eggKey": "sno", "title": "点击生怕自己泡化掉的「雪球」" },
+        { "src": "assets/art/fg_polar_frost.webp", "alt": "霜松冰星近景边框", "left": "-0.5%", "bottom": "-4%", "width": "101%", "depth": 66, "delay": 0.28, "fgLayer": true, "cardClasses": ["no-shadow-filter"] }
+      ],
+      "hotspots": [
+        { "eggKey": "hotspring_steam", "left": "10%", "top": "14%", "width": "26%", "height": "38%", "title": "轻触升腾如云絮的地热雪泉暖雾" }
+      ]
+    },
+    {
+      "id": "crystal_greenhouse",
+      "shortLabel": "四 · 水晶霜花温房",
+      "title": "第四幕 · 水晶霜花温房",
+      "text": "灯塔前哨的玻璃穹顶花房里挂满暖光黄铜吊灯。花匠芙蕾雅姐姐捧出冻霜茶花水晶罐，还交来一枚专为冰川灯塔新炼的水晶亮芯风灯。",
+      "particleMode": "hearth_glow",
+      "bg": "assets/art/bg_crystal_greenhouse.webp",
+      "bgAlt": "满载暖灯与冬茶花琉璃罩的北欧拱顶玻璃温室木地板内景",
+      "layers": [
+        { "src": "assets/art/npc_botanist_freya.webp", "alt": "披羊毛披肩抱紧发光山茶花琉璃罐的花匠芙蕾雅", "left": "24%", "bottom": "9.5%", "width": "14%", "depth": 46, "delay": 0.12, "shadow": true, "idleAnim": "idle-breathe", "eggKey": "freya", "title": "点击花房花匠「芙蕾雅」" },
+        { "src": "assets/art/lina_crystal.webp", "alt": "举起流光冰晶风灯惊叹欣赏的莉娜", "left": "41%", "bottom": "9%", "width": "13%", "depth": 52, "delay": 0.18, "shadow": true, "idleAnim": "idle-breathe", "eggKey": "lina", "title": "点击举着水晶亮芯风灯的「莉娜」" },
+        { "src": "assets/art/sno_shy.webp", "alt": "脸颊微热却欢喜打量的害羞小雪球", "left": "57%", "bottom": "10.5%", "width": "9%", "depth": 56, "delay": 0.22, "shadow": "subtle", "idleAnim": "idle-pomu", "eggKey": "sno", "title": "点击偷偷护着凉鼻尖的「雪球」" },
+        { "src": "assets/art/npc_squirrel.webp", "alt": "站在温室木地板帮芙蕾雅守花果的小红松鼠", "left": "70%", "bottom": "10%", "width": "7.8%", "depth": 54, "delay": 0.25, "shadow": true, "idleAnim": "idle-breathe", "eggKey": "squirrel", "title": "点击守温室干果罐的「小松鼠」" },
+        { "src": "assets/art/fg_polar_frost.webp", "alt": "北欧松果红梅前景边框", "left": "-0.5%", "bottom": "-4%", "width": "101%", "depth": 66, "delay": 0.28, "fgLayer": true, "cardClasses": ["no-shadow-filter"] }
+      ],
+      "hotspots": []
+    },
+    {
+      "id": "ice_lighthouse_hall",
+      "shortLabel": "五 · 守灯人铜炉厅",
+      "title": "第五幕 · 守灯人铜炉厅",
+      "text": "爬上悬崖盘旋阶梯推开灯塔厚木门，白胡子比约恩爷爷守着熊熊铜火炉早就把可可温热了。高耸拱窗外海浪拍雪，而灯塔暖厅亮若白昼。",
+      "particleMode": "hearth_glow",
+      "bg": "assets/art/bg_ice_lighthouse_hall.webp",
+      "bgAlt": "左壁燃着红铜壁炉、右窗映出海浪星夜、右侧配有螺旋梯的灯塔温暖内厅",
+      "layers": [
+        { "src": "assets/art/lina_cocoa.webp", "alt": "捧着两杯厚奶油热可可递给比约恩爷爷的莉娜", "left": "34%", "bottom": "9.5%", "width": "13%", "depth": 50, "delay": 0.14, "shadow": true, "idleAnim": "idle-breathe", "eggKey": "lina", "title": "点击递上暖可可的「莉娜」" },
+        { "src": "assets/art/npc_keeper_bjorn.webp", "alt": "穿挪威雪花毛衣手托黄铜灯塔大钥匙慈祥微笑的比约恩爷爷", "left": "49%", "bottom": "9.5%", "width": "14.5%", "depth": 48, "delay": 0.10, "shadow": true, "idleAnim": "idle-breathe", "eggKey": "bjorn", "title": "点击守灯人「比约恩爷爷」" },
+        { "src": "assets/art/sno_shy.webp", "alt": "满足靠在安全距离内烤暖的小雪球", "left": "65%", "bottom": "10.5%", "width": "9%", "depth": 56, "delay": 0.22, "shadow": "subtle", "idleAnim": "idle-pomu", "eggKey": "sno", "title": "点击听爷爷讲老海故事的「雪球」" },
+        { "src": "assets/art/npc_puffin_pip.webp", "alt": "先一步飞进暖厅避寒落脚的小海鹦皮皮", "left": "75%", "bottom": "9%", "width": "6.8%", "depth": 54, "delay": 0.25, "shadow": true, "idleAnim": "idle-rock", "eggKey": "puffin", "title": "点击躲进暖厅躲风的「皮皮」" },
+        { "src": "assets/art/fg_polar_frost.webp", "alt": "冬季红梅霜松边框", "left": "-0.5%", "bottom": "-4%", "width": "101%", "depth": 66, "delay": 0.28, "fgLayer": true, "cardClasses": ["no-shadow-filter"] }
+      ],
+      "hotspots": [
+        { "eggKey": "lighthouse_hearth", "left": "11%", "top": "46%", "width": "15%", "height": "24%", "title": "轻触燃起熊熊干松木的红铜壁炉" }
+      ]
+    },
+    {
+      "id": "solstice_beacon",
+      "shortLabel": "六 · 极夜冰川灯塔",
+      "title": "第六幕 · 极夜冰川灯塔",
+      "text": "比约恩爷爷扭动铜匙接进水晶灯芯，红白冰川灯塔在漫天翠紫极光下迸出金色长虹！海浪、风帆、温泉与雪林都被温柔护送过最长冬夜。",
+      "particleMode": "aurora_snow",
+      "bg": "assets/art/bg_solstice_beacon.webp",
+      "bgAlt": "漫天翡翠粉紫极光海崖上点亮金色长束光柱的红白条纹冰川灯塔全景",
+      "layers": [
+        { "src": "assets/art/npc_keeper_bjorn.webp", "alt": "骄傲抬头凝望重明灯塔光柱的比约恩爷爷", "left": "16%", "bottom": "9%", "width": "13.5%", "depth": 46, "delay": 0.10, "shadow": true, "idleAnim": "idle-breathe", "eggKey": "bjorn", "title": "点击守住整片海岸的「比约恩爷爷」" },
+        { "src": "assets/art/npc_botanist_freya.webp", "alt": "捧着亮晶花罐站在崖畔雪台合影的花匠芙蕾雅", "left": "30.5%", "bottom": "9%", "width": "13%", "depth": 48, "delay": 0.14, "shadow": true, "idleAnim": "idle-breathe", "eggKey": "freya", "title": "点击送上冬日星花的「芙蕾雅」" },
+        { "src": "assets/art/lina_crystal.webp", "alt": "举着蓝金水晶手灯向远方列队船只欢呼的莉娜", "left": "44.5%", "bottom": "9%", "width": "12.5%", "depth": 54, "delay": 0.18, "shadow": true, "idleAnim": "idle-breathe", "eggKey": "lina", "title": "点击点亮极夜信标的「莉娜」" },
+        { "src": "assets/art/sno_excited.webp", "alt": "高举双爪欢庆极夜大灯点亮的小雪球", "left": "58%", "bottom": "10%", "width": "8.8%", "depth": 58, "delay": 0.22, "shadow": "subtle", "idleAnim": "idle-pomu-excited", "eggKey": "sno", "title": "点击仰望极光灯柱的「雪球」" },
+        { "src": "assets/art/npc_seal_bobo.webp", "alt": "滚上广场仰望金色光束的小白海豹诺诺", "left": "68%", "bottom": "9.5%", "width": "10%", "depth": 54, "delay": 0.25, "shadow": true, "idleAnim": "idle-breathe", "eggKey": "seal", "title": "点击仰天鼓掌的「小海豹诺诺」" },
+        { "src": "assets/art/fg_polar_frost.webp", "alt": "夜色柔光下的冰晶红梅前景", "left": "-0.5%", "bottom": "-4%", "width": "101%", "depth": 66, "delay": 0.28, "fgLayer": true, "cardClasses": ["dusk-tint", "no-shadow-filter"] }
+      ],
+      "hotspots": [
+        { "eggKey": "solstice_beacon_beam", "left": "25%", "top": "10%", "width": "26%", "height": "18%", "title": "仰触照破整片极夜峡湾的灯塔金色光束" }
+      ]
+    }
+  ],
+  "eggs": {
+    "lina": [
+      { "title": "肩负使命的「莉娜」", "line": "“奥拉夫爷爷说冰川灯塔急需一对长燃蜡芯和芙蕾雅的新鲜星光油，今晚我们一定准时送到！”" },
+      { "title": "驯鹿铃响的「莉娜」", "line": "“雪橇木铃铛每叮咚响一声，前方那条极光就好像顺着雪坡再往海边延伸一里呢！”" },
+      { "title": "雪泉小憩的「莉娜」", "line": "“连皮皮都绕好围巾在水池边散步，喝一杯棉花糖热可可刚好能蓄满上山力气！”" },
+      { "title": "花房奇遇的「莉娜」", "line": "“天哪，把雪山花香封进晶莹灯罩里之后，提着风灯走夜路就像捧住整片春天呀！”" },
+      { "title": "暖厅送饮的「莉娜」", "line": "“比约恩爷爷独自守海太辛苦啦，两杯加满肉桂的浓醇热可可一定暖透手套。”" },
+      { "title": "星海守护的「莉娜」", "line": "“看呐！海平面另一头闪烁绿光的帆影看见灯塔啦——我们完成了最美的极夜约定！”" }
+    ],
+    "sno": [
+      { "title": "摇响铜铃的「雪球」", "line": "“叮铃铃～雪球的小耳朵也能听出驯鹿马蹄落雪声！出发时间一秒也不准耽误！”" },
+      { "title": "驰骋雪道的「雪球」", "line": "“呼哇——坐上有羊毛盖毯的小木雪橇风吹在脸上好像被软棉絮包裹一样好舒服呀！”" },
+      { "title": "靠边凉爽的「雪球」", "line": "“地热泉虽然碧蓝碧蓝的好像宝石，不过我只能站在栈道这头看，免得化作温泉气泡！”" },
+      { "title": "温室寻花「雪球」", "line": "“红茶花开得好艳呀！芙蕾雅姐姐说这叫‘霜里欢’，和我顶上的红绒球刚好配对！”" },
+      { "title": "偷听航海故事「雪球」", "line": "“比约恩爷爷指给我看墙上的北极星海图，原来风雪夜的船长都认他这座小楼做路标呢。”" },
+      { "title": "灯柱欢呼「雪球」", "line": "“哇啊——金灿灿的灯塔大光束把天上翠绿紫红的极光织到一起去了！今晚不睡觉也要数星星！”" }
+    ],
+    "olaf": {
+      "title": "嘱托急件「奥拉夫车长」",
+      "line": "“峡湾铁路就停在这里啦，剩下的海岬悬崖归你们的小雪橇与好腿脚啰，天明前一定要帮比约恩老友把灯盏换亮！”"
+    },
+    "train": {
+      "title": "雪港候归「极光号」",
+      "line": "翠绿雕金车身在木站台旁吐出细密白色暖房蒸汽，它会在海湾铁轨静静等到英雄凯旋。"
+    },
+    "owl": {
+      "title": "信使白雪鸮「急件信」",
+      "line": "“咕——灯塔玻璃罩刚换完备用芯还少最后一枚特制晶灯，比约恩先生已经往茶壶加足松枝水啦！”"
+    },
+    "reindeer": {
+      "title": "雪原领跑大驯鹿",
+      "line": "踏雪无痕的宽掌迈出笃定节拍，颈间织带铃铛荡开林间层层积雪微霜。"
+    },
+    "sleigh": {
+      "title": "北欧花纹双橇礼车",
+      "line": "木匠涂满红金冬青蔓纹的老雪橇拉起整车棉毯与蜡匣，前檐小风灯摇出一路安心光晕。"
+    },
+    "aurora_sky": {
+      "title": "桦林天幕翡翠极光",
+      "line": "飒——极光像被林风轻轻扬起的翡翠天鹅绒长纱，垂落在每株银白桦木树梢之间！",
+      "effect": "auroraWave"
+    },
+    "puffin": {
+      "title": "围红围巾「小海鹦皮皮」",
+      "line": "“嘎呀～我从海风峡湾一路扑棱过来蹭地热泉暖脚鸭蹼，你们顺路去灯塔带我飞一段好不好呀？”"
+    },
+    "seal": {
+      "title": "顶甜橙的「小海豹诺诺」",
+      "line": "“嗯咿……这颗来自南洋商船的亮橙子我顶了一个时辰都没掉，全因为大雪把池台垫得稳当！”"
+    },
+    "hotspring_steam": {
+      "title": "地热冰谷温泉白气",
+      "line": "呼啦——冰谷裂隙涌出的地热水汽袅袅攀上繁星，把周遭白桦梢染上一圈温暖白纱。",
+      "effect": "steam"
+    },
+    "freya": {
+      "title": "琉璃花匠「芙蕾雅」",
+      "line": "“极夜越冷，花房茶花才越肯亮出晶光花汁。这枚冰晶灯芯比寻常鱼油长亮十倍还不怕北风！”"
+    },
+    "squirrel": {
+      "title": "温房帮工「小红松鼠」",
+      "line": "“吱！芙蕾雅把松果和杏仁分了我满满三大袋，连冬天都暖得像是七月的甜橡树！”"
+    },
+    "bjorn": {
+      "title": "守护海岬「比约恩爷爷」",
+      "line": "“哈哈！远道而来的小车长比风信子还准时！快拿钥匙一道上塔顶把今夜的光柱拧亮去！”"
+    },
+    "lighthouse_hearth": {
+      "title": "铜炉塔楼松柴暖焰",
+      "line": "啪！炉火甩出几星橘红火星映亮铜烟囱，驱散窗外冰洋浪沫带来的最后寒意。",
+      "effect": "hearthEmber"
+    },
+    "solstice_beacon_beam": {
+      "title": "破晓极夜黄金大灯柱",
+      "line": "轰——璀璨金光劈开海天极光幕布直指极夜深海，替万里归航的白帆照出归家航道！",
+      "effect": "solsticeGlow"
+    }
+  }
+}

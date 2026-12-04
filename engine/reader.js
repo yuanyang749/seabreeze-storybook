@@ -634,6 +634,15 @@ export function createBookReader({
     const info = resolveEggInfo(eggs[eggKey], spreadIdx);
     if (!info) return;
 
+    const getSourceNorm = (fx = 0.5, fy = 0.4) => {
+      if (!sourceEl) return { nx: fx, ny: fy };
+      const r = sourceEl.getBoundingClientRect();
+      const pr = bookPages.getBoundingClientRect();
+      return pr.width > 0
+        ? { nx: (r.left + r.width / 2 - pr.left) / pr.width, ny: (r.top + r.height * fy - pr.top) / pr.height }
+        : { nx: fx, ny: fy };
+    };
+
     const eff = info.effect;
     if (eff === 'fireworks') {
       particles.spawnFireworkBurst(0.32, 0.28);
@@ -645,26 +654,20 @@ export function createBookReader({
     } else if (eff === 'hearthEmber') {
       particles.spawnBurst(0.76, 0.56, ['#FFD27D', '#FF9F5A', '#FFF2C2', '#E86A42']);
     } else if (eff === 'citrusSpark') {
-      if (sourceEl) {
-        const r = sourceEl.getBoundingClientRect();
-        const pr = bookPages.getBoundingClientRect();
-        if (pr.width > 0) {
-          particles.spawnCitrusBurst((r.left + r.width / 2 - pr.left) / pr.width, (r.top + r.height * 0.38 - pr.top) / pr.height);
-        } else {
-          particles.spawnCitrusBurst(0.5, 0.45);
-        }
-      } else {
-        particles.spawnCitrusBurst(0.52, 0.42);
-      }
+      const { nx, ny } = getSourceNorm(0.52, 0.38);
+      particles.spawnCitrusBurst(nx, ny);
+    } else if (eff === 'osmanthusRain') {
+      const { nx, ny } = getSourceNorm(0.5, 0.36);
+      particles.spawnOsmanthusBurst(nx, ny);
+    } else if (eff === 'solsticeGlow') {
+      const { nx, ny } = getSourceNorm(0.5, 0.3);
+      particles.spawnSolsticeBurst(nx, ny);
     } else if (sourceEl) {
       sourceEl.classList.remove('react-pop');
       void sourceEl.offsetWidth;
       sourceEl.classList.add('react-pop');
-      const r = sourceEl.getBoundingClientRect();
-      const pr = bookPages.getBoundingClientRect();
-      if (pr.width > 0) {
-        particles.spawnBurst((r.left + r.width / 2 - pr.left) / pr.width, (r.top + r.height * 0.4 - pr.top) / pr.height);
-      }
+      const { nx, ny } = getSourceNorm(0.5, 0.4);
+      particles.spawnBurst(nx, ny);
     } else {
       particles.spawnBurst(0.5, 0.55);
     }

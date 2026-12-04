@@ -1,0 +1,255 @@
+{
+  "meta": {
+    "id": "ink-teahouse-2",
+    "title": "雨巷茶馆与云游小狐狸 Ⅱ",
+    "subtitle": "云雾茶山的秋桂寻芳",
+    "seriesLabel": "INK & MIST · EP.02",
+    "finSeries": "INK & MIST · EP.02 FIN",
+    "styleTag": "东方青绿水墨"
+  },
+  "theme": {
+    "bindingVariant": "ricepaper-stitch",
+    "deskBg": "assets/art/bg_desk_ink_autumn.webp",
+    "vars": {
+      "--cover-indigo": "#284b49",
+      "--cover-indigo-dark": "#162e2d",
+      "--foil-gold": "#dfbe78",
+      "--paper-cream": "#f5f0e2",
+      "--paper-light": "#faf6eb",
+      "--ink": "#2b2d29",
+      "--accent-red": "#a93b2e",
+      "--accent-blue": "#2d5d58",
+      "--font-story": "\"Songti SC\", \"STSong\", \"Noto Serif SC\", \"Source Han Serif SC\", \"Kaiti SC\", Georgia, serif"
+    },
+    "sceneTints": {
+      "default": "radial-gradient(ellipse 75% 65% at 50% 45%, rgba(235, 224, 198, 0.12), rgba(36, 40, 32, 0.24))",
+      "bamboo_trail": "radial-gradient(ellipse 74% 66% at 46% 42%, rgba(236, 226, 192, 0.14), rgba(34, 48, 38, 0.24))",
+      "cloud_tea_terraces": "radial-gradient(ellipse 74% 64% at 62% 34%, rgba(255, 224, 162, 0.16), rgba(34, 48, 42, 0.24))",
+      "pine_spring_bridge": "radial-gradient(ellipse 74% 66% at 50% 42%, rgba(202, 232, 220, 0.14), rgba(26, 42, 38, 0.26))",
+      "osmanthus_pavilion": "radial-gradient(ellipse 74% 66% at 38% 40%, rgba(252, 218, 138, 0.16), rgba(46, 36, 22, 0.24))",
+      "roasting_hall": "radial-gradient(ellipse 70% 66% at 66% 48%, rgba(224, 146, 78, 0.18), rgba(42, 28, 16, 0.28) 78%)",
+      "moon_peak_tea": "radial-gradient(ellipse 48% 42% at 52% 46%, rgba(255, 218, 136, 0.20) 0%, rgba(22, 40, 56, 0.52) 62%, rgba(12, 22, 34, 0.68) 100%)",
+      "back": "radial-gradient(ellipse 48% 42% at 50% 45%, rgba(255, 218, 136, 0.18) 0%, rgba(22, 40, 56, 0.52) 62%, rgba(12, 22, 34, 0.68) 100%)"
+    },
+    "nightDimScenes": [
+      "moon_peak_tea",
+      "back"
+    ]
+  },
+  "audio": {
+    "musicPreset": "bamboo-flute",
+    "ambient": "mountain_stream"
+  },
+  "cover": {
+    "art": "assets/art/cover_art.webp",
+    "artAlt": "白狐青瓷与小茶灵碧螺共捧金桂花篮立于秋月茶山前的水墨封面",
+    "openLabel": "启程登茶山 →"
+  },
+  "backCover": {
+    "finTitle": "✦ 秋山茶会 · 墨止 ✦",
+    "emblem": "assets/art/teadrop_shy.webp",
+    "emblemAlt": "合掌满足微笑的小茶灵碧螺",
+    "eggUnit": "枚秋茶墨印",
+    "epilogueLines": [
+      "桂香融进山巅新焙的秋茶汤里，月光替云雾留了半盏余温，",
+      "竹海、石桥、老茶锅，记下了这一趟漫山遍野的秋日拜访。",
+      "待来年桂子再黄，青瓷与碧螺还要拎起竹篮重回云山品茗。"
+    ],
+    "reopenLabel": "← 翻回望月茶席",
+    "backToFrontLabel": "合上茶札 ↻"
+  },
+  "spreads": [
+    {
+      "id": "bamboo_trail",
+      "shortLabel": "一 · 竹海寻秋信",
+      "bg": "assets/art/bg_bamboo_trail.webp",
+      "bgAlt": "青竹夹道通向山腰木构山门牌坊的秋日石阶全景",
+      "title": "第一幕 · 竹海寻秋信",
+      "text": "陆老先生托人捎来一封金桂入茶信。立秋清晨，小白狐青瓷挽起竹编茶篮与登山卷轴踏上石阶，碧螺与茶馆猫墨团也一同赶来茶山山门。",
+      "particleMode": "tea_mist",
+      "hotspots": [],
+      "layers": [
+        { "src": "assets/art/npc_tea_master.webp", "alt": "在山门石阶上含笑候客的陆老先生", "left": "21%", "bottom": "11%", "width": "16%", "depth": 12, "delay": 0.10, "shadow": "normal", "idleAnim": "idle-breathe", "eggKey": "tea_master", "title": "点击老茶师「陆老先生」" },
+        { "src": "assets/art/fox_basket.webp", "alt": "挎竹编茶篮抱起山路卷轴的小狐狸青瓷", "left": "39%", "bottom": "9%", "width": "15.5%", "depth": 16, "delay": 0.16, "shadow": "normal", "idleAnim": "idle-breathe", "eggKey": "fox", "title": "点击整装上山的「青瓷」" },
+        { "src": "assets/art/teadrop_happy.webp", "alt": "欢欣蹦跳引路的小茶灵碧螺", "left": "56%", "bottom": "11%", "width": "8.5%", "depth": 20, "delay": 0.22, "shadow": "normal", "idleAnim": "idle-pomu", "eggKey": "teadrop", "title": "点击雀跃引路的「碧螺」" },
+        { "src": "assets/art/npc_ink_cat.webp", "alt": "端坐石板路沿巡山的三花猫墨团", "left": "68%", "bottom": "10%", "width": "7.5%", "depth": 18, "delay": 0.25, "shadow": "normal", "idleAnim": "idle-breathe", "eggKey": "ink_cat", "title": "点击跟着上山的「墨团」" },
+        { "src": "assets/art/fg_autumn_osmanthus.webp", "alt": "翠竹金桂宋画角框", "left": "-0.5%", "bottom": "-4%", "width": "101%", "depth": 28, "delay": 0.30, "fgLayer": true, "cardClasses": ["no-shadow-filter"] }
+      ]
+    },
+    {
+      "id": "cloud_tea_terraces",
+      "shortLabel": "二 · 云海茶梯田",
+      "bg": "assets/art/bg_cloud_tea_terraces.webp",
+      "bgAlt": "云海群峰之上层叠错落的青绿茶梯田与宽阔山脊步道",
+      "title": "第二幕 · 云海茶梯田",
+      "text": "登上云雾缭绕的高山茶田，朝霞为梯田镀出金边。采茶姑娘青梅正捏起一芽两叶教大伙认秋茶，就连背着小竹篓的小熊猫枣枣也闻着茶香凑了过来。",
+      "particleMode": "tea_mist",
+      "hotspots": [
+        { "eggKey": "tea_bushes", "left": "4%", "top": "44%", "width": "22%", "height": "24%", "title": "轻抚挂满晨露的高山茶丛" }
+      ],
+      "layers": [
+        { "src": "assets/art/npc_tea_picker_mei.webp", "alt": "戴蓝印头巾腰系竹茶篓举起嫩茶芽微笑的采茶姑娘青梅", "left": "28.5%", "bottom": "7%", "width": "11.8%", "depth": 14, "delay": 0.12, "shadow": "normal", "idleAnim": "idle-breathe", "eggKey": "tea_picker", "title": "点击采茶姑娘「青梅」" },
+        { "src": "assets/art/fox_basket.webp", "alt": "认真向青梅学习挑拣嫩芽的青瓷", "left": "44%", "bottom": "7%", "width": "14.5%", "depth": 18, "delay": 0.18, "shadow": "normal", "idleAnim": "idle-breathe", "eggKey": "fox", "title": "点击帮忙采青的「青瓷」" },
+        { "src": "assets/art/teadrop_happy.webp", "alt": "吸饱山露笑得晶莹剔透的碧螺", "left": "60%", "bottom": "8.5%", "width": "8%", "depth": 20, "delay": 0.22, "shadow": "normal", "idleAnim": "idle-pomu", "eggKey": "teadrop", "title": "点击沾满晨露的「碧螺」" },
+        { "src": "assets/art/npc_red_panda_zaozao.webp", "alt": "披青瓷斗篷怀抱桂枝的小熊猫枣枣", "left": "70%", "bottom": "7.5%", "width": "11.5%", "depth": 19, "delay": 0.25, "shadow": "normal", "idleAnim": "idle-breathe", "eggKey": "red_panda", "title": "点击茶园小向导「枣枣」" },
+        { "src": "assets/art/fg_autumn_osmanthus.webp", "alt": "翠竹金桂宋画角框", "left": "-0.5%", "bottom": "-4%", "width": "101%", "depth": 28, "delay": 0.30, "fgLayer": true, "cardClasses": ["no-shadow-filter"] }
+      ]
+    },
+    {
+      "id": "pine_spring_bridge",
+      "shortLabel": "三 · 松溪汲泉水",
+      "bg": "assets/art/bg_pine_spring_bridge.webp",
+      "bgAlt": "松林飞瀑碧溪与横跨前景的平整石板木栏桥",
+      "title": "第三幕 · 松溪汲泉水",
+      "text": "要煮一壶好秋茶，须取山腰松风瀑布的活泉。守泉隐士松月先生执琴吟笑，青瓷握紧青瓷葫芦与竹水瓢，立在桥面与水獭荷包一齐听水声叮咚。",
+      "particleMode": "tea_mist",
+      "hotspots": [
+        { "eggKey": "mountain_waterfall", "left": "48%", "top": "18%", "width": "18%", "height": "28%", "title": "仰望倾泻千尺的青松冷泉瀑布" }
+      ],
+      "layers": [
+        { "src": "assets/art/npc_hermit_yuan.webp", "alt": "捧竹葫芦携古琴仙风道骨微笑的山中隐士松月先生", "left": "23%", "bottom": "10%", "width": "14%", "depth": 14, "delay": 0.12, "shadow": "normal", "idleAnim": "idle-breathe", "eggKey": "hermit", "title": "点击守泉隐士「松月先生」" },
+        { "src": "assets/art/fox_gourd.webp", "alt": "抱紧青瓷水葫芦手拿竹水瓢准备打山泉的青瓷", "left": "40%", "bottom": "9.5%", "width": "14%", "depth": 18, "delay": 0.18, "shadow": "normal", "idleAnim": "idle-breathe", "eggKey": "fox", "title": "点击接山泉水的「青瓷」" },
+        { "src": "assets/art/teadrop_excited.webp", "alt": "欢呼听泉起跳的小茶灵碧螺", "left": "56%", "bottom": "11%", "width": "8%", "depth": 20, "delay": 0.22, "shadow": "normal", "idleAnim": "idle-pomu-excited", "eggKey": "teadrop", "title": "点击欢喜的「碧螺」" },
+        { "src": "assets/art/npc_otter.webp", "alt": "立于石桥护栏前怀抱鲜莲蓬的小水獭荷包", "left": "67%", "bottom": "10.5%", "width": "8.5%", "depth": 20, "delay": 0.25, "shadow": "normal", "idleAnim": "idle-breathe", "eggKey": "otter", "title": "点击水边老朋友「荷包」" },
+        { "src": "assets/art/fg_autumn_osmanthus.webp", "alt": "翠竹金桂宋画角框", "left": "-0.5%", "bottom": "-4%", "width": "101%", "depth": 28, "delay": 0.30, "fgLayer": true, "cardClasses": ["no-shadow-filter"] }
+      ]
+    },
+    {
+      "id": "osmanthus_pavilion",
+      "shortLabel": "四 · 金桂八角亭",
+      "bg": "assets/art/bg_osmanthus_pavilion.webp",
+      "bgAlt": "古桂繁花覆石台与远处雕梁八角望亭",
+      "title": "第四幕 · 金桂八角亭",
+      "text": "循着浓甜芬芳走进桂花庭院，老桂花树正悄悄往肩头飘落金黄细瓣。书生沈砚特地赶来写桂花茶咏，青瓷也端出刚揉好的金桂糕点。",
+      "particleMode": "osmanthus_gold",
+      "hotspots": [
+        { "eggKey": "osmanthus_tree", "left": "18%", "top": "5%", "width": "30%", "height": "19%", "title": "轻晃高枝落一场香甜桂花微雨" }
+      ],
+      "layers": [
+        { "src": "assets/art/npc_scholar.webp", "alt": "执折扇风雅伫立古桂庭院微笑的书生沈砚", "left": "27%", "bottom": "10%", "width": "14.5%", "depth": 14, "delay": 0.12, "shadow": "normal", "idleAnim": "idle-breathe", "eggKey": "scholar", "title": "点击题诗书生「沈砚」" },
+        { "src": "assets/art/fox_osmanthus.webp", "alt": "端着青瓷碟金色桂花茶点的青瓷", "left": "43%", "bottom": "9.5%", "width": "14.5%", "depth": 18, "delay": 0.18, "shadow": "normal", "idleAnim": "idle-breathe", "eggKey": "fox", "title": "点击捧桂花茶点的「青瓷」" },
+        { "src": "assets/art/teadrop_happy.webp", "alt": "沾着金桂香气微笑的碧螺", "left": "59%", "bottom": "11%", "width": "8%", "depth": 20, "delay": 0.22, "shadow": "normal", "idleAnim": "idle-pomu", "eggKey": "teadrop", "title": "点击浑身桂香的「碧螺」" },
+        { "src": "assets/art/npc_red_panda_zaozao.webp", "alt": "捧着金桂枝欢呼的小熊猫枣枣", "left": "69%", "bottom": "10%", "width": "11.5%", "depth": 19, "delay": 0.25, "shadow": "normal", "idleAnim": "idle-breathe", "eggKey": "red_panda", "title": "点击桂花下的「枣枣」" },
+        { "src": "assets/art/fg_autumn_osmanthus.webp", "alt": "翠竹金桂宋画角框", "left": "-0.5%", "bottom": "-4%", "width": "101%", "depth": 28, "delay": 0.30, "fgLayer": true, "cardClasses": ["no-shadow-filter"] }
+      ]
+    },
+    {
+      "id": "roasting_hall",
+      "shortLabel": "五 · 暖锅焙秋香",
+      "bg": "assets/art/bg_roasting_hall.webp",
+      "bgAlt": "圆窗映秋山木构炒茶房与红砖柴火杀青大铁锅",
+      "title": "第五幕 · 暖锅焙秋香",
+      "text": "太阳西斜时搬着竹筛进焙茶坊！银发温奶奶备好竹筛，守着炭火铁锅细心焙制新芽与干桂，满屋瞬间氤氲起暖融融的焦甜栗香与桂香。",
+      "particleMode": "tea_mist",
+      "hotspots": [
+        { "eggKey": "roasting_wok", "left": "60%", "top": "38%", "width": "20%", "height": "22%", "title": "轻触升起温暖焙茶青烟的铁锅" }
+      ],
+      "layers": [
+        { "src": "assets/art/npc_roaster_wen.webp", "alt": "系着茶印围裙举起竹茶筅慈祥微笑的温奶奶", "left": "24%", "bottom": "11%", "width": "10.8%", "depth": 14, "delay": 0.12, "shadow": "normal", "idleAnim": "idle-breathe", "eggKey": "roaster_wen", "title": "点击炒茶师傅「温奶奶」" },
+        { "src": "assets/art/fox_tea.webp", "alt": "捧着新试泡桂花秋茶浅笑的青瓷", "left": "37%", "bottom": "10%", "width": "13.5%", "depth": 18, "delay": 0.18, "shadow": "normal", "idleAnim": "idle-breathe", "eggKey": "fox", "title": "点击品尝新茶的「青瓷」" },
+        { "src": "assets/art/teadrop_shy.webp", "alt": "被热腾腾焙茶香熏红脸颊的小茶灵碧螺", "left": "50%", "bottom": "11.5%", "width": "8%", "depth": 20, "delay": 0.22, "shadow": "normal", "idleAnim": "idle-pomu", "eggKey": "teadrop", "title": "点击陶醉其中的「碧螺」" },
+        { "src": "assets/art/npc_ink_cat.webp", "alt": "坐在砖灶与竹筐前方暖烘烘打盹的三花猫墨团", "left": "69%", "bottom": "10%", "width": "7.5%", "depth": 20, "delay": 0.25, "shadow": "normal", "idleAnim": "idle-breathe", "eggKey": "ink_cat", "title": "点击偷暖烘烤炉的「墨团」" },
+        { "src": "assets/art/fg_autumn_osmanthus.webp", "alt": "翠竹金桂宋画角框", "left": "-0.5%", "bottom": "-4%", "width": "101%", "depth": 28, "delay": 0.30, "fgLayer": true, "cardClasses": ["no-shadow-filter"] }
+      ]
+    },
+    {
+      "id": "moon_peak_tea",
+      "shortLabel": "六 · 望月桂茶席",
+      "bg": "assets/art/bg_moon_peak_tea.webp",
+      "bgAlt": "云海山巅秋夜石栏露台与挂于蓝夜天际的黄金满月",
+      "title": "第六幕 · 望月桂茶席",
+      "text": "银盘满月升起在万里云海之上，万千孔明灯缀亮墨蓝山峦。矮茶几早已备好青瓷桂花茶与金酥月饼，连云鹤也衔着红莲夜灯掠过山巅赴约。",
+      "particleMode": "lotus_night",
+      "hotspots": [
+        { "eggKey": "harvest_moon", "left": "63%", "top": "5%", "width": "15%", "height": "24%", "title": "轻触悬于云海山巅的秋夜明月" }
+      ],
+      "layers": [
+        { "src": "assets/art/npc_crane.webp", "alt": "展翅衔红莲花灯掠过云海山峰的白羽云鹤", "left": "22%", "top": "12%", "width": "17%", "depth": 38, "delay": 0.10, "idleAnim": "idle-owl", "eggKey": "crane", "title": "点击凌空赴约的「云鹤」" },
+        { "src": "assets/art/npc_tea_picker_mei.webp", "alt": "并肩赏月欢聚一堂的青梅姑娘", "left": "16%", "bottom": "9%", "width": "10.5%", "depth": 14, "delay": 0.14, "shadow": "normal", "idleAnim": "idle-breathe", "eggKey": "tea_picker", "title": "点击山顶共饮的「青梅」" },
+        { "src": "assets/art/prop_moon_tea_table.webp", "alt": "摆满青瓷茶具、金桂酥、月饼与秋夜纸灯的雕花木矮几", "left": "27.5%", "bottom": "8.5%", "width": "20.5%", "depth": 16, "delay": 0.08, "shadow": "normal" },
+        { "src": "assets/art/fox_osmanthus.webp", "alt": "举碟同贺中秋秋茶初成的青瓷", "left": "49%", "bottom": "8%", "width": "13.5%", "depth": 20, "delay": 0.18, "shadow": "normal", "idleAnim": "idle-breathe", "eggKey": "fox", "title": "点击山顶赏月的「青瓷」" },
+        { "src": "assets/art/teadrop_shy.webp", "alt": "合掌为大伙送上秋夜好梦祈愿的碧螺", "left": "62%", "bottom": "9.5%", "width": "7.5%", "depth": 22, "delay": 0.22, "shadow": "normal", "idleAnim": "idle-pomu", "eggKey": "teadrop", "title": "点击温柔合掌的「碧螺」" },
+        { "src": "assets/art/npc_red_panda_zaozao.webp", "alt": "守在矮茶几旁开心分享桂花的小熊猫枣枣", "left": "69.5%", "bottom": "9%", "width": "10%", "depth": 20, "delay": 0.25, "shadow": "normal", "idleAnim": "idle-breathe", "eggKey": "red_panda", "title": "点击一起看月亮的「枣枣」" },
+        { "src": "assets/art/fg_autumn_osmanthus.webp", "alt": "夜露轻笼下的竹枝桂花前景", "left": "-0.5%", "bottom": "-4%", "width": "101%", "depth": 28, "delay": 0.30, "fgLayer": true, "cardClasses": ["night-tint", "no-shadow-filter"] }
+      ]
+    }
+  ],
+  "eggs": {
+    "fox": [
+      { "title": "挎篮入山「青瓷」", "line": "“背囊里装好了空布袋与登山图卷，今天要把整座茶山的桂花和霜芽记在心里！”" },
+      { "title": "学挑嫩芽「青瓷」", "line": "“青梅姑娘说只摘一芽一叶最甜香，本狐的爪尖挑茶叶可灵巧得很呢。”" },
+      { "title": "山泉葫芦「青瓷」", "line": "“刚舀进青瓷葫芦里的山泉水凉丝丝的，连水花里都带着松针的清香呀！”" },
+      { "title": "满怀桂香「青瓷」", "line": "“把落进袖子里的碎金桂抖进糕点模里，一口咬下就能尝见整片秋天。”" },
+      { "title": "新茶试盏「青瓷」", "line": "“温奶奶炒出的秋茶滑润回甘，耳朵尖尖都要被这口桂茶热气熏软啦！”" },
+      { "title": "峰顶约定「青瓷」", "line": "“借这轮茶山满月敬所有好伙伴，祝往后岁岁秋天，盏盏皆得清欢！”" }
+    ],
+    "teadrop": [
+      { "title": "踏石阶的「碧螺」", "line": "“嘀嗒！山上微风吹在头顶嫩茶芽上好舒服呀，我们顺着竹海一直往高处去吧！”" },
+      { "title": "认晨露的「碧螺」", "line": "“叶面上的露水亮晶晶像小玻璃珠，碧螺数到了第十七颗还在往下滚呢！”" },
+      { "title": "听瀑起舞「碧螺」", "line": "“瀑布哗啦啦地唱着歌，水雾扑在脸上好像洗了个清凉松针澡！”" },
+      { "title": "染桂色的「碧螺」", "line": "“哈哈，一瓣小金桂停在脑门上变成小黄蝴蝶结啦，大家都别告诉青瓷喔！”" },
+      { "title": "焙香迷醉「碧螺」", "line": "“热茶锅里一炒就冒出一朵朵香喷喷的小白云，碧螺快醉成一块桂花糖了！”" },
+      { "title": "月下许愿「碧螺」", "line": "“月亮这么亮，天灯也顺着风飞上天啦……但愿每年都能回这座山喝茶！”" }
+    ],
+    "tea_master": {
+      "title": "山门迎候「陆老先生」",
+      "line": "“来得早不如来得巧！今日山雾刚收、秋桂正放，且沿阶往上走，看看茶汤如何从一叶芽来。”"
+    },
+    "ink_cat": {
+      "title": "巡山猫管「墨团」",
+      "line": "“咪嗷～在山下守蒲团守久了也要上山散散步嘛！不过暖茶灶边的草垛还得留我一张席。”"
+    },
+    "tea_picker": {
+      "title": "采茶姑娘「青梅」",
+      "line": "“晨露干透时收进竹篓的青叶最鲜灵！晚上月出前刚好能窨出一炉清甜金桂秋茶。”"
+    },
+    "red_panda": {
+      "title": "小熊猫向导「枣枣」",
+      "line": "“嘻呀！哪棵老桂开得最密、哪块山石晒得到午后日头，整座茶山我门儿清！”"
+    },
+    "tea_bushes": {
+      "title": "云海高山霜露茶枝",
+      "line": "窸窣——指尖轻拂新翠叶梢，清冷白露化作淡淡草木灵雾缓缓升入晨光。",
+      "effect": "steam"
+    },
+    "hermit": {
+      "title": "守泉隐士「松月先生」",
+      "line": "“松下冷泉配一曲流水古琴再好不过。取水须静心，方得三分山骨清韵。”"
+    },
+    "otter": {
+      "title": "跨山而来的「荷包」",
+      "line": "“唧唧～顺着河源游上来的果然还是冷泉最清甜！我替大家先试过水温啦！”"
+    },
+    "mountain_waterfall": {
+      "title": "松壑银练山泉",
+      "line": "飞瀑击碎在苍苔青石间，溅起凉爽白珠，化出茶坊整季烹茶的甘甜源头。"
+    },
+    "scholar": {
+      "title": "山亭留墨「沈砚」",
+      "line": "“前番江南雨巷咏春梅，今朝登岳咏金桂，这本游茶记正缺一首压卷诗！”"
+    },
+    "osmanthus_tree": {
+      "title": "满树盛放「九里金桂」",
+      "line": "簌簌簌——山风穿林而过，千万朵灿金小花宛如细雪纷纷扬扬落满石阶与青瓷碟！",
+      "effect": "osmanthusRain"
+    },
+    "roaster_wen": {
+      "title": "掌锅茶姥「温奶奶」",
+      "line": "“手掌得顺着铁锅弧度翻转匀称，半丝焦烟也不能沾着桂叶，好茶才肯乖乖出香。”"
+    },
+    "roasting_wok": {
+      "title": "柴火焙香铁锅",
+      "line": "嗤——温热青烟带着烘焙栗香、茶鲜香与桂子甜韵腾空旋起，整间茶坊暖成一片春意！",
+      "effect": "steam"
+    },
+    "crane": {
+      "title": "云海赴约「白羽云鹤」",
+      "line": "“唳——” 仙鹤衔着朱红莲灯自重峦深处盘旋而来，替高峰夜席点下第一盏远客星火。"
+    },
+    "harvest_moon": {
+      "title": "秋夜云海黄金满月",
+      "line": "嗡——一轮大满月把万重墨青茶山照得如昼，天际孔明灯携着金色光斑缓缓升融！",
+      "effect": "waterLanterns"
+    }
+  }
+}

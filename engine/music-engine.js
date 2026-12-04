@@ -87,6 +87,48 @@ const PRESETS = {
       complete: [71, 74, 76, 79, 83, 86, 91],
     },
   },
+  // 预置山涧青竹笛韵，供《雨巷茶馆 Ⅱ · 云雾茶山》使用
+  'bamboo-flute': {
+    score: {
+      bpm: 68,
+      gain: 0.49,
+      seed: 640,
+      bars: [
+        { beats: 4, chord: [52, 59, 64], bass: [[0, 40]], melody: [[0, 76], [1, 79], [2.5, 83], [3.5, 79]] },
+        { beats: 4, chord: [50, 57, 62], bass: [[0, 38]], melody: [[0, 74], [1.5, 76], [3, 74]] },
+        { beats: 4, chord: [47, 54, 59], bass: [[0, 35]], melody: [[0, 71], [1, 74], [2.5, 76], [3.5, 74]] },
+        { beats: 4, chord: [45, 52, 57], bass: [[0, 45]], melody: [[0, 69], [1.5, 71], [3, 74]] },
+        { beats: 4, chord: [52, 59, 64], bass: [[0, 40]], melody: [[0, 79], [1, 83], [2.5, 81], [3.5, 76]] },
+        { beats: 4, chord: [50, 57, 62], bass: [[0, 38]], melody: [[0, 74], [2, 76], [3, 71]] },
+      ],
+    },
+    chimeNotes: {
+      egg: [71, 74, 76, 79, 83],
+      page: [64, 71, 76],
+      complete: [64, 69, 71, 74, 76, 79, 83],
+    },
+  },
+  // 预置极夜冰川钢片琴韵律，供《极光列车 Ⅱ · 冰川灯塔》使用
+  'polar-celesta': {
+    score: {
+      bpm: 72,
+      gain: 0.48,
+      seed: 912,
+      bars: [
+        { beats: 3, chord: [54, 61, 66], bass: [[0, 42]], melody: [[0, 81], [1, 78], [2, 76]] },
+        { beats: 3, chord: [50, 57, 62], bass: [[0, 38]], melody: [[0, 78], [1.5, 81], [2, 85]] },
+        { beats: 3, chord: [57, 64, 69], bass: [[0, 45]], melody: [[0, 83], [1, 81], [2, 78]] },
+        { beats: 3, chord: [56, 61, 68], bass: [[0, 44]], melody: [[0, 80], [2, 76]] },
+        { beats: 3, chord: [50, 57, 62], bass: [[0, 38]], melody: [[0, 81], [1, 85], [2, 86]] },
+        { beats: 3, chord: [52, 59, 64], bass: [[0, 40]], melody: [[0, 83], [1.5, 80], [2, 76]] },
+      ],
+    },
+    chimeNotes: {
+      egg: [78, 81, 85, 90],
+      page: [74, 78, 81],
+      complete: [74, 78, 81, 85, 88, 90],
+    },
+  },
 };
 
 export function createCollectionMusic() {
@@ -146,6 +188,45 @@ export function createCollectionMusic() {
     return buf;
   }
 
+  function buildMountainStreamBuffer(ctx) {
+    const sr = ctx.sampleRate || 48000;
+    const len = sr * 4;
+    const buf = ctx.createBuffer(1, len, sr);
+    const data = buf.getChannelData(0);
+    let smooth = 0;
+    for (let i = 0; i < len; i++) {
+      const white = Math.random() * 2 - 1;
+      smooth = 0.96 * smooth + white * 0.055;
+      const ripple = 0.72 + 0.28 * Math.sin((i / sr) * Math.PI * 1.4);
+      data[i] = smooth * ripple * 0.42;
+    }
+    return buf;
+  }
+
+  function buildWinterWindBuffer(ctx) {
+    const sr = ctx.sampleRate || 48000;
+    const len = sr * 5;
+    const buf = ctx.createBuffer(1, len, sr);
+    const data = buf.getChannelData(0);
+    let gust = 0;
+    for (let i = 0; i < len; i++) {
+      const white = Math.random() * 2 - 1;
+      gust = 0.993 * gust + white * 0.02;
+      const cycle = (i / len) * Math.PI * 2;
+      const breeze = 0.48 + 0.52 * Math.sin(cycle) * 0.5 + 0.25;
+      data[i] = gust * breeze * 0.46;
+    }
+    return buf;
+  }
+
+  const AMBIENT_PROFILES = {
+    rain: { filterType: 'bandpass', freq: 920, q: 0.65, gain: 0.035, build: buildRainBuffer },
+    hearth: { filterType: 'lowpass', freq: 1280, q: 0.5, gain: 0.042, build: buildHearthBuffer },
+    waves: { filterType: 'lowpass', freq: 760, q: 0.5, gain: 0.032, build: buildWavesBuffer },
+    mountain_stream: { filterType: 'bandpass', freq: 1180, q: 0.7, gain: 0.028, build: buildMountainStreamBuffer },
+    winter_wind: { filterType: 'lowpass', freq: 620, q: 0.55, gain: 0.026, build: buildWinterWindBuffer },
+  };
+
   function stopAmbient() {
     if (!ambientNodes) return;
     const { src, gain, ctx } = ambientNodes;
@@ -163,35 +244,35 @@ export function createCollectionMusic() {
       stopAmbient();
       return;
     }
+    const profile = AMBIENT_PROFILES[activeAmbientKind];
+    if (!profile) {
+      stopAmbient();
+      return;
+    }
     if (ambientNodes && ambientNodes.kind === activeAmbientKind && ambientNodes.ctx === player.ctx) {
-      const targetGain = activeAmbientKind === 'hearth' ? 0.042 : activeAmbientKind === 'waves' ? 0.032 : 0.035;
-      ambientNodes.gain.gain.setTargetAtTime(targetGain, player.ctx.currentTime, 0.12);
+      ambientNodes.gain.gain.setTargetAtTime(profile.gain, player.ctx.currentTime, 0.12);
       return;
     }
     stopAmbient();
-    if (activeAmbientKind === 'rain' || activeAmbientKind === 'hearth' || activeAmbientKind === 'waves') {
-      const ctx = player.ctx;
-      const src = ctx.createBufferSource();
-      const isHearth = activeAmbientKind === 'hearth';
-      const isWaves = activeAmbientKind === 'waves';
-      src.buffer = isHearth ? buildHearthBuffer(ctx) : isWaves ? buildWavesBuffer(ctx) : buildRainBuffer(ctx);
-      src.loop = true;
+    const ctx = player.ctx;
+    const src = ctx.createBufferSource();
+    src.buffer = profile.build(ctx);
+    src.loop = true;
 
-      const filter = ctx.createBiquadFilter();
-      filter.type = isHearth || isWaves ? 'lowpass' : 'bandpass';
-      filter.frequency.value = isHearth ? 1280 : isWaves ? 760 : 920;
-      filter.Q.value = isHearth || isWaves ? 0.5 : 0.65;
+    const filter = ctx.createBiquadFilter();
+    filter.type = profile.filterType;
+    filter.frequency.value = profile.freq;
+    filter.Q.value = profile.q;
 
-      const gain = ctx.createGain();
-      gain.gain.value = 0;
-      gain.gain.setTargetAtTime(isHearth ? 0.042 : isWaves ? 0.032 : 0.035, ctx.currentTime, 0.25);
+    const gain = ctx.createGain();
+    gain.gain.value = 0;
+    gain.gain.setTargetAtTime(profile.gain, ctx.currentTime, 0.25);
 
-      src.connect(filter);
-      filter.connect(gain);
-      gain.connect(ctx.destination);
-      src.start();
-      ambientNodes = { kind: activeAmbientKind, src, gain, ctx };
-    }
+    src.connect(filter);
+    filter.connect(gain);
+    gain.connect(ctx.destination);
+    src.start();
+    ambientNodes = { kind: activeAmbientKind, src, gain, ctx };
   }
 
   function syncPlayerMute() {

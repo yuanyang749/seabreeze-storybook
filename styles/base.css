@@ -23,6 +23,7 @@
 html, body {
   margin: 0;
   min-height: 100%;
+  background-color: var(--desk-wood-b);
   font-family: var(--font-story);
   color: var(--ink);
   user-select: none;
