@@ -1,0 +1,62 @@
+{
+  "libraryTitle": "海风绘本馆",
+  "librarySubtitle": "2.5D 立体书架与多风格手绘有声画册",
+  "books": [
+    {
+      "id": "miu-bakery",
+      "status": "ready",
+      "title": "海风坡道上的风车烘焙坊",
+      "subtitle": "咪呜与波姆的海滨绘本故事",
+      "seriesLabel": "MIU & POMU · VOL.01",
+      "styleTag": "吉卜力暖阳水彩",
+      "bindingVariant": "linen-foil",
+      "coverColor": "#2c3f59",
+      "coverAccent": "#dfbc74",
+      "coverArt": "./books/miu-bakery/assets/art/cover_art.webp",
+      "coverAlt": "咪呜与波姆的海滨烘焙坊封面水彩画",
+      "spreadCount": 6,
+      "totalEggs": 16,
+      "eggUnit": "枚海风彩蛋",
+      "description": "从清晨的第一炉法棍到星夜灯塔下的烟火，随猫咪见习生咪呜与波姆走过海滨小镇的温柔一日。",
+      "manifestUrl": "./books/miu-bakery/book.json",
+      "basePath": "./books/miu-bakery/"
+    },
+    {
+      "id": "ink-teahouse",
+      "status": "ready",
+      "title": "雨巷茶馆与云游小狐狸",
+      "subtitle": "烟雨江南的一盏浮生茶",
+      "seriesLabel": "INK & MIST · VOL.02",
+      "styleTag": "东方青绿水墨",
+      "bindingVariant": "ricepaper-stitch",
+      "coverColor": "#284b49",
+      "coverAccent": "#dfbe78",
+      "coverArt": "./books/ink-teahouse/assets/art/cover_art.webp",
+      "coverAlt": "打着油纸伞的白狐青瓷与茶灵碧螺立于江南雨巷茶馆前",
+      "spreadCount": 6,
+      "totalEggs": 16,
+      "eggUnit": "枚水墨印记",
+      "description": "青石细雨润湿乌篷船与竹帘茶案，旅途小狐狸青瓷与茶灵碧螺在氤氲茶香里收集散落江南的诗意印记。",
+      "manifestUrl": "./books/ink-teahouse/book.json",
+      "basePath": "./books/ink-teahouse/"
+    },
+    {
+      "id": "aurora-train",
+      "status": "ready",
+      "title": "极光列车与冬夜森林驿站",
+      "subtitle": "驶向雪原星空的暖灯夜航",
+      "seriesLabel": "NORDIC WINTER · VOL.03",
+      "styleTag": "北欧冬夜版画",
+      "bindingVariant": "forest-gilt",
+      "coverColor": "#203d33",
+      "coverAccent": "#e4c481",
+      "spreadCount": 6,
+      "totalEggs": 16,
+      "eggUnit": "枚星夜火漆",
+      "description": "木刻雪林与翡翠极光在窗外流转，搭乘蒸汽夜行小火车，为寒夜里的小动物送去热可可与炉火。",
+      "coverArt": "books/aurora-train/assets/art/cover_art.webp",
+      "manifestUrl": "books/aurora-train/book.json",
+      "basePath": "./books/aurora-train/"
+    }
+  ]
+}

@@ -1,0 +1,710 @@
+{
+  "meta": {
+    "id": "aurora-train",
+    "title": "极光列车与冬夜森林驿站",
+    "subtitle": "驶向雪原星空的暖灯夜航",
+    "seriesLabel": "NORDIC WINTER · VOL.03",
+    "finSeries": "NORDIC WINTER · FIN"
+  },
+  "theme": {
+    "bindingVariant": "forest-gilt",
+    "deskBg": "assets/art/bg_desk_nordic.webp",
+    "vars": {
+      "--cover-indigo": "#203d33",
+      "--cover-indigo-dark": "#12261f",
+      "--foil-gold": "#e4c481",
+      "--paper-cream": "#f6f1e4",
+      "--paper-warm": "#ebe1cb",
+      "--ink": "#25302a",
+      "--ink-soft": "#4e6056",
+      "--accent-rose": "#b83c34"
+    },
+    "sceneTints": {
+      "default": "radial-gradient(circle at 50% 44%, rgba(28, 52, 42, 0.14), rgba(8, 16, 13, 0.42))",
+      "front": "radial-gradient(circle at 50% 42%, rgba(30, 56, 46, 0.16), rgba(8, 16, 13, 0.44))",
+      "snow_station": "radial-gradient(circle at 46% 38%, rgba(255, 206, 138, 0.12), rgba(10, 22, 18, 0.42))",
+      "train_car": "radial-gradient(circle at 50% 46%, rgba(255, 190, 118, 0.16), rgba(16, 12, 10, 0.40))",
+      "ice_bridge": "radial-gradient(circle at 52% 28%, rgba(110, 232, 184, 0.16), rgba(8, 18, 28, 0.46))",
+      "wood_cabin": "radial-gradient(circle at 52% 45%, rgba(255, 196, 128, 0.15), rgba(18, 14, 10, 0.42))",
+      "hearth_lodge": "radial-gradient(circle at 64% 48%, rgba(255, 168, 92, 0.18), rgba(18, 11, 8, 0.44))",
+      "aurora_summit": "radial-gradient(circle at 54% 26%, rgba(104, 240, 188, 0.18), rgba(7, 16, 24, 0.48))",
+      "back": "radial-gradient(circle at 50% 45%, rgba(36, 72, 58, 0.16), rgba(7, 15, 12, 0.50))"
+    },
+    "nightDimScenes": [
+      "ice_bridge",
+      "aurora_summit",
+      "back"
+    ]
+  },
+  "audio": {
+    "musicPreset": "nordic-musicbox",
+    "ambient": "hearth"
+  },
+  "cover": {
+    "art": "assets/art/cover_art.webp",
+    "artAlt": "极光列车与冬夜森林驿站封面：提着黄铜马灯的莉娜与戴红帽的小雪球精灵",
+    "openLabel": "登上极光列车 →"
+  },
+  "backCover": {
+    "finTitle": "✦ 极光夜航 · 完 ✦",
+    "emblem": "assets/art/sno_happy.webp",
+    "emblemAlt": "挥手道别的小雪球精灵",
+    "eggUnit": "枚星夜火漆",
+    "epilogueLines": [
+      "松林尽头的站台灯火逐盏亮起，壁炉里的松柴仍在温柔作响，",
+      "热可可的白雾带着肉桂与奶油香，陪着整座山谷安稳入梦。",
+      "翡翠极光把最后一班雪夜小火车温柔护送回家，愿你也夜夜好梦。"
+    ],
+    "reopenLabel": "← 翻回观星台",
+    "backToFrontLabel": "回到封面 ↻"
+  },
+  "spreads": [
+    {
+      "id": "snow_station",
+      "shortLabel": "雪林站台",
+      "title": "第一幕 · 雪林始发站台",
+      "text": "冬夜初雪刚落上红木站亭，莉娜举起黄铜防风马灯照亮站台，戴铃铛帽的小雪球正替整装待发的极光火车数着倒计时。",
+      "particleMode": "nordic_snow",
+      "bg": "assets/art/bg_snow_station.webp",
+      "bgAlt": "被初雪覆盖的北欧红色森林铁路小站与站台",
+      "layers": [
+        {
+          "src": "assets/art/npc_conductor_olaf.webp",
+          "alt": "拿着黄铜怀表的老车长奥拉夫爷爷",
+          "left": "16%",
+          "bottom": "11%",
+          "width": "15.5%",
+          "depth": 42,
+          "delay": 0.05,
+          "shadow": true,
+          "eggKey": "olaf",
+          "title": "点击听奥拉夫爷爷对表报时"
+        },
+        {
+          "src": "assets/art/lina_lantern.webp",
+          "alt": "提着暖光马灯的见习车长莉娜",
+          "left": "33%",
+          "bottom": "10%",
+          "width": "15.5%",
+          "depth": 52,
+          "delay": 0.1,
+          "shadow": true,
+          "eggKey": "lina",
+          "title": "点击看看莉娜今晚带了什么补给"
+        },
+        {
+          "src": "assets/art/sno_happy.webp",
+          "alt": "快乐挥手的小雪球精灵雪球",
+          "left": "47.5%",
+          "bottom": "10.5%",
+          "width": "10%",
+          "depth": 60,
+          "delay": 0.16,
+          "shadow": "subtle",
+          "eggKey": "sno",
+          "title": "点击摸摸雪球帽檐上的小金铃"
+        },
+        {
+          "src": "assets/art/prop_aurora_train.webp",
+          "alt": "冒着暖白蒸汽的翡翠黄铜极光小火车",
+          "right": "5%",
+          "bottom": "18%",
+          "width": "34%",
+          "depth": 48,
+          "delay": 0.12,
+          "shadow": true,
+          "eggKey": "train",
+          "title": "点击鸣响极光列车黄铜汽笛"
+        },
+        {
+          "src": "assets/art/fg_nordic_pines.webp",
+          "alt": "站台前方覆雪的北欧云杉枝条边框",
+          "left": "0%",
+          "bottom": "-5%",
+          "width": "100%",
+          "depth": 80,
+          "delay": 0.02,
+          "fgLayer": true
+        }
+      ],
+      "hotspots": [
+        {
+          "eggKey": "station_lamp",
+          "title": "点亮站亭屋檐上的霜雪风灯",
+          "left": "29%",
+          "top": "24%",
+          "width": "11%",
+          "height": "12%"
+        }
+      ]
+    },
+    {
+      "id": "train_car",
+      "shortLabel": "暖灯餐车",
+      "title": "第二幕 · 暖灯餐车茶点",
+      "text": "列车沿着松林缓缓驶入夜色，餐车窗框爬满冰花。希尔达阿姨端出刚烤好的肉桂卷，莉娜端起两杯棉花糖热可可暖手。",
+      "particleMode": "hearth_glow",
+      "bg": "assets/art/bg_train_car.webp",
+      "bgAlt": "橡木雕花镶板与绯红丝绒座椅构成的温暖火车餐车",
+      "layers": [
+        {
+          "src": "assets/art/npc_aunt_hilda.webp",
+          "alt": "端着肉桂面包木盘的餐车阿姨希尔达",
+          "left": "23%",
+          "bottom": "5%",
+          "width": "15.5%",
+          "depth": 44,
+          "delay": 0.06,
+          "shadow": true,
+          "eggKey": "hilda",
+          "title": "点击品尝希尔达阿姨现烤肉桂卷"
+        },
+        {
+          "src": "assets/art/lina_cocoa.webp",
+          "alt": "手捧棉花糖热可可木托盘的莉娜",
+          "left": "38%",
+          "bottom": "5%",
+          "width": "14.5%",
+          "depth": 54,
+          "delay": 0.12,
+          "shadow": true,
+          "eggKey": "lina",
+          "title": "点击和莉娜干杯喝热可可"
+        },
+        {
+          "src": "assets/art/sno_excited.webp",
+          "alt": "开心蹦跳起来的小雪球精灵",
+          "left": "50.5%",
+          "bottom": "7%",
+          "width": "9%",
+          "depth": 60,
+          "delay": 0.18,
+          "shadow": "subtle",
+          "eggKey": "sno",
+          "title": "点击看雪球数棉花糖"
+        },
+        {
+          "src": "assets/art/npc_arctic_fox.webp",
+          "alt": "坐在餐车过道木地板旁的雪白北极狐",
+          "left": "58.5%",
+          "bottom": "5.5%",
+          "width": "9.5%",
+          "depth": 50,
+          "delay": 0.14,
+          "shadow": true,
+          "eggKey": "fox",
+          "title": "点击替北极狐整理暖围巾"
+        },
+        {
+          "src": "assets/art/fg_winter_berries.webp",
+          "alt": "餐车角边点缀的冬青红果与雪枝",
+          "left": "0%",
+          "bottom": "0%",
+          "width": "100%",
+          "depth": 80,
+          "delay": 0.02,
+          "fgLayer": true
+        }
+      ],
+      "hotspots": [
+        {
+          "eggKey": "cocoa_kettle",
+          "title": "唤醒铜制餐边壶的可可香雾",
+          "left": "80%",
+          "top": "52%",
+          "width": "10%",
+          "height": "14%"
+        }
+      ]
+    },
+    {
+      "id": "ice_bridge",
+      "shortLabel": "冰湖拱桥",
+      "title": "第三幕 · 月夜冰湖石拱桥",
+      "text": "极光列车稳稳驶上横跨冰湖的多孔石桥，雪白信使雪鸮衔着火漆车票掠过翠绿天幕，冰湖畔的驯鹿轻轻摇响脖颈铜铃回应。",
+      "particleMode": "aurora_snow",
+      "bg": "assets/art/bg_ice_bridge.webp",
+      "bgAlt": "翡翠极光与弯月映照下的冰湖石拱铁路大桥",
+      "layers": [
+        {
+          "src": "assets/art/prop_aurora_train.webp",
+          "alt": "行进在石拱铁桥正中的极光蒸汽小火车",
+          "left": "36%",
+          "bottom": "50%",
+          "width": "21%",
+          "depth": 36,
+          "delay": 0.04,
+          "shadow": "subtle",
+          "eggKey": "train",
+          "title": "点击听桥梁铁轨轻快回响"
+        },
+        {
+          "src": "assets/art/npc_snowy_owl.webp",
+          "alt": "衔着金漆星夜车票滑翔的白雪鸮",
+          "right": "8%",
+          "top": "14%",
+          "width": "16%",
+          "depth": 66,
+          "delay": 0.16,
+          "idleAnim": "idle-float",
+          "eggKey": "owl",
+          "title": "点击查收雪鸮送来的星夜火漆车票"
+        },
+        {
+          "src": "assets/art/lina_lantern.webp",
+          "alt": "在冰湖畔挥灯引路的莉娜",
+          "left": "20%",
+          "bottom": "10%",
+          "width": "14.5%",
+          "depth": 56,
+          "delay": 0.1,
+          "shadow": true,
+          "eggKey": "lina",
+          "title": "点击和冰湖畔的莉娜一起数极光色带"
+        },
+        {
+          "src": "assets/art/sno_shy.webp",
+          "alt": "有点害羞捂住脸颊的小雪球精灵",
+          "left": "33%",
+          "bottom": "10%",
+          "width": "9.5%",
+          "depth": 62,
+          "delay": 0.15,
+          "shadow": "subtle",
+          "eggKey": "sno",
+          "title": "点击听雪球在冰湖上的小愿望"
+        },
+        {
+          "src": "assets/art/npc_reindeer.webp",
+          "alt": "站在冰湖畔佩戴红结铜铃的驯鹿",
+          "right": "22%",
+          "bottom": "9%",
+          "width": "15.5%",
+          "depth": 54,
+          "delay": 0.12,
+          "shadow": true,
+          "eggKey": "reindeer",
+          "title": "点击听雪原驯鹿摇响风铃"
+        },
+        {
+          "src": "assets/art/fg_nordic_pines.webp",
+          "alt": "湖畔近景雪枝",
+          "left": "0%",
+          "bottom": "-5%",
+          "width": "100%",
+          "depth": 80,
+          "delay": 0.02,
+          "fgLayer": true
+        }
+      ],
+      "hotspots": [
+        {
+          "eggKey": "aurora_sky",
+          "title": "轻触湖面上空流转的翡翠极光",
+          "left": "32%",
+          "top": "3%",
+          "width": "34%",
+          "height": "16%"
+        }
+      ]
+    },
+    {
+      "id": "wood_cabin",
+      "shortLabel": "松果木屋",
+      "title": "第四幕 · 松果木雕驿站",
+      "text": "列车停靠林间木雕作坊，墙头挂满托比新刻的松木雪鹿与山峦剪影，贪玩的小红松鼠抱着金松果蹲在长案旁监工。",
+      "particleMode": "hearth_glow",
+      "bg": "assets/art/bg_wood_cabin.webp",
+      "bgAlt": "散落刨花与挂满松果木雕剪影的北欧木匠小屋",
+      "layers": [
+        {
+          "src": "assets/art/npc_woodcarver_tobi.webp",
+          "alt": "手捧木雕驯鹿摆件的木匠托比",
+          "left": "18%",
+          "bottom": "7%",
+          "width": "15%",
+          "depth": 46,
+          "delay": 0.08,
+          "shadow": true,
+          "eggKey": "tobi",
+          "title": "点击看托比展示刚刻好的小木鹿"
+        },
+        {
+          "src": "assets/art/lina_gift.webp",
+          "alt": "怀抱系红丝带木质礼盒的莉娜",
+          "left": "38%",
+          "bottom": "6%",
+          "width": "15.5%",
+          "depth": 54,
+          "delay": 0.12,
+          "shadow": true,
+          "eggKey": "lina",
+          "title": "点击签收装满手工松果饰品的木礼盒"
+        },
+        {
+          "src": "assets/art/sno_happy.webp",
+          "alt": "开心地站在礼盒边的小雪球精灵",
+          "left": "54%",
+          "bottom": "7%",
+          "width": "10%",
+          "depth": 60,
+          "delay": 0.16,
+          "shadow": "subtle",
+          "eggKey": "sno",
+          "title": "点击听雪球挑选礼物的趣事"
+        },
+        {
+          "src": "assets/art/npc_squirrel.webp",
+          "alt": "抱着金色大松果的栗红森林松鼠",
+          "right": "19%",
+          "bottom": "8%",
+          "width": "7.5%",
+          "depth": 56,
+          "delay": 0.14,
+          "shadow": true,
+          "eggKey": "squirrel",
+          "title": "点击帮松鼠保管干松果存粮"
+        },
+        {
+          "src": "assets/art/fg_winter_berries.webp",
+          "alt": "屋檐与桌角前景冬果松枝",
+          "left": "0%",
+          "bottom": "0%",
+          "width": "100%",
+          "depth": 80,
+          "delay": 0.02,
+          "fgLayer": true
+        }
+      ],
+      "hotspots": [
+        {
+          "eggKey": "pine_carvings",
+          "title": "轻触横梁上悬垂的松林木雕剪影",
+          "left": "36%",
+          "top": "6%",
+          "width": "28%",
+          "height": "16%"
+        }
+      ]
+    },
+    {
+      "id": "hearth_lodge",
+      "shortLabel": "炉火驿站",
+      "title": "第五幕 · 炉火冬眠小屋",
+      "text": "深入北林的石砌暖屋里，松柴壁炉正噼啪作响。昏昏欲睡的大棕熊巴纳比裹紧花纹绒背心，等来了冬眠前的最后一杯热可可。",
+      "particleMode": "hearth_glow",
+      "bg": "assets/art/bg_hearth_lodge.webp",
+      "bgAlt": "堆满红白雪花地毯与暖炉火光的森林石屋",
+      "layers": [
+        {
+          "src": "assets/art/npc_arctic_fox.webp",
+          "alt": "坐在炉边雪花红毯左角的小白狐",
+          "left": "13.5%",
+          "bottom": "10.5%",
+          "width": "10%",
+          "depth": 44,
+          "delay": 0.06,
+          "shadow": true,
+          "eggKey": "fox",
+          "title": "点击和炉边烤爪子的北极狐打招呼"
+        },
+        {
+          "src": "assets/art/lina_cocoa.webp",
+          "alt": "端着热可可走上雪花长毯的莉娜",
+          "left": "24%",
+          "bottom": "8%",
+          "width": "15.5%",
+          "depth": 52,
+          "delay": 0.1,
+          "shadow": true,
+          "eggKey": "lina",
+          "title": "点击陪莉娜递出热腾腾的夜宵"
+        },
+        {
+          "src": "assets/art/sno_excited.webp",
+          "alt": "在火光地毯上兴高采烈招手的小雪球",
+          "left": "40%",
+          "bottom": "9%",
+          "width": "10%",
+          "depth": 60,
+          "delay": 0.16,
+          "shadow": "subtle",
+          "eggKey": "sno",
+          "title": "点击问问小雪球在壁炉边化了没"
+        },
+        {
+          "src": "assets/art/npc_bear_barnaby.webp",
+          "alt": "戴红帽捧雪花热可可杯的困倦大棕熊巴纳比",
+          "right": "29.5%",
+          "bottom": "8%",
+          "width": "16.5%",
+          "depth": 50,
+          "delay": 0.12,
+          "shadow": true,
+          "eggKey": "bear",
+          "title": "点击和大棕熊道一声冬夜晚安"
+        },
+        {
+          "src": "assets/art/fg_winter_berries.webp",
+          "alt": "温暖门槛边的越橘红果剪影",
+          "left": "0%",
+          "bottom": "0%",
+          "width": "100%",
+          "depth": 80,
+          "delay": 0.02,
+          "fgLayer": true
+        }
+      ],
+      "hotspots": [
+        {
+          "eggKey": "hearth_fire",
+          "title": "添一把干燥松枝让炉火蹿出金色星烬",
+          "left": "71%",
+          "top": "44%",
+          "width": "15%",
+          "height": "22%"
+        }
+      ]
+    },
+    {
+      "id": "aurora_summit",
+      "shortLabel": "极光雪顶",
+      "title": "第六幕 · 极光雪顶观星台",
+      "text": "终点站停在悬崖观星雪台，翠绿与紫金交织的极光在群山峡湾上方铺开如潮，山谷里的伙伴们并肩仰望这一季最清澄的冬夜星空。",
+      "particleMode": "aurora_snow",
+      "bg": "assets/art/bg_aurora_summit.webp",
+      "bgAlt": "俯瞰北欧峡湾与绚丽极光穹顶的雪山木雕观星台",
+      "layers": [
+        {
+          "src": "assets/art/npc_conductor_olaf.webp",
+          "alt": "站在观星台木栏边的老车长奥拉夫",
+          "left": "15%",
+          "bottom": "9%",
+          "width": "14%",
+          "depth": 44,
+          "delay": 0.06,
+          "shadow": true,
+          "eggKey": "olaf",
+          "title": "点击听奥拉夫爷爷总结今晚航程"
+        },
+        {
+          "src": "assets/art/lina_star.webp",
+          "alt": "举起黄铜星盘仰望极光微笑挥手的莉娜",
+          "left": "31%",
+          "bottom": "7%",
+          "width": "15%",
+          "depth": 56,
+          "delay": 0.12,
+          "shadow": true,
+          "eggKey": "lina",
+          "title": "点击查看莉娜掌心指针指向哪颗北极星"
+        },
+        {
+          "src": "assets/art/sno_excited.webp",
+          "alt": "举起小手臂和星光合影的小雪球",
+          "left": "46.5%",
+          "bottom": "8%",
+          "width": "9.5%",
+          "depth": 62,
+          "delay": 0.16,
+          "shadow": "subtle",
+          "eggKey": "sno",
+          "title": "点击听雪球约好明年初雪再见"
+        },
+        {
+          "src": "assets/art/npc_squirrel.webp",
+          "alt": "追着列车来到山顶的森林小松鼠",
+          "left": "57%",
+          "bottom": "8.5%",
+          "width": "6.5%",
+          "depth": 58,
+          "delay": 0.18,
+          "shadow": true,
+          "eggKey": "squirrel",
+          "title": "点击和山顶小松鼠分享一颗果仁"
+        },
+        {
+          "src": "assets/art/npc_reindeer.webp",
+          "alt": "驻足栏杆旁守望星海的雪白驯鹿",
+          "right": "21%",
+          "bottom": "8%",
+          "width": "14.5%",
+          "depth": 50,
+          "delay": 0.14,
+          "shadow": true,
+          "eggKey": "reindeer",
+          "title": "点击听驯鹿风铃在极光下轻鸣"
+        },
+        {
+          "src": "assets/art/npc_snowy_owl.webp",
+          "alt": "掠过观星台夜空的雪鸮信使",
+          "right": "14%",
+          "top": "12%",
+          "width": "16.5%",
+          "depth": 66,
+          "delay": 0.2,
+          "idleAnim": "idle-float",
+          "eggKey": "owl",
+          "title": "点击收取终点的星夜纪念邮戳"
+        },
+        {
+          "src": "assets/art/fg_nordic_pines.webp",
+          "alt": "雪山观星台近景松枝边框",
+          "left": "0%",
+          "bottom": "-5%",
+          "width": "100%",
+          "depth": 80,
+          "delay": 0.02,
+          "fgLayer": true
+        }
+      ],
+      "hotspots": [
+        {
+          "eggKey": "aurora_sky",
+          "title": "挥手拂过雪顶观星台上空的极光幕布",
+          "left": "32%",
+          "top": "5%",
+          "width": "35%",
+          "height": "25%"
+        }
+      ]
+    }
+  ],
+  "eggs": {
+    "lina": [
+      {
+        "title": "见习车长的马灯",
+        "line": "莉娜把玻璃罩擦得透亮：『只要马灯在手，每一件怕黑的小礼物都不会迷路。』"
+      },
+      {
+        "title": "双份棉花糖",
+        "line": "莉娜托盘稳得滴水不漏：『一杯给值夜班的爷爷，还有一杯是雪球偷偷要的！』"
+      },
+      {
+        "title": "冰湖边的星灯",
+        "line": "她把风灯压低到冰面：『你看，水底也跟着飘过两条绿色的小鱼儿似的极光呢。』"
+      },
+      {
+        "title": "系丝带的礼物盒",
+        "line": "盒角还带着松木香：『这是托比熬夜为冬眠熊刻的小木鹿安眠礼盒哦！』"
+      },
+      {
+        "title": "夜宵特快派送",
+        "line": "莉娜轻手轻脚跨过厚地毯：『多泡了两杯棉花糖热可可，大家陪巴纳比一起喝完再道晚安！』"
+      },
+      {
+        "title": "黄铜观星罗盘",
+        "line": "莉娜笑着举高罗盘：『指针没晃呢——极光就是森林北边永不熄灭的大灯塔！』"
+      }
+    ],
+    "sno": [
+      {
+        "title": "小雪球报到",
+        "line": "雪球耳边的金铃叮当轻晃：『雪粒全部数清楚啦，零下五度，最适合蒸汽开车！』"
+      },
+      {
+        "title": "软绵绵蹦蹦跳",
+        "line": "『哇！棉花糖浮在可可上，长得简直和我头顶的红毛线绒球一模一样！』"
+      },
+      {
+        "title": "湖上的小秘密",
+        "line": "雪球捏住手套悄悄说：『其实冰下的鱼儿也在透过冰层偷偷看小火车呢……』"
+      },
+      {
+        "title": "刨花堆小帮手",
+        "line": "『托比说我是唯一不用担心在木屑堆里踩滑的小精灵，因为我本来就圆滚滚的！』"
+      },
+      {
+        "title": "冬夜暖肚肚",
+        "line": "雪球赶忙退半步微笑：『我只能隔两步烤火啦，不然变成小水洼可就没法陪你回家了！』"
+      },
+      {
+        "title": "初雪约定",
+        "line": "雪球举起两只小爪朝银河挥动：『只要下起明年第一场新雪，我就会再搭火车来找你！』"
+      }
+    ],
+    "train": {
+      "title": "极光号蒸汽机车",
+      "line": "黄铜汽笛发出一声醇厚长鸣，绿漆车厢上的雕花金星跟着雪雾一起暖暖亮起来。"
+    },
+    "olaf": {
+      "title": "奥拉夫车长的怀表",
+      "line": "奥拉夫爷爷合上雕花怀表，满脸笑意：『九点零三分准时发车，冬夜虽冷，人心最准。』"
+    },
+    "hilda": {
+      "title": "希尔达阿姨的肉桂卷",
+      "line": "烘烤面包盘扑出甜辛暖香：『刚洒好珍珠糖粒的北欧肉桂卷，配窗外大雪吃最对味！』"
+    },
+    "tobi": {
+      "title": "木匠托比的刻刀",
+      "line": "托比抖落袖口木屑，小心捧起一尊雪松鹿：『每只冬日小木偶里，都藏着一点木香晴天。』"
+    },
+    "reindeer": {
+      "title": "雪原驯鹿的铜铃",
+      "line": "披着冬花织纹的驯鹿微倾长角，胸前红绸金铃在寒夜里荡出清脆又温柔的回声。"
+    },
+    "fox": {
+      "title": "雪狐的毛线围巾",
+      "line": "小白狐把蓬松尾巴卷到身前：『车厢好暖和，这条印着雪花的红围巾终于能透气啦。』"
+    },
+    "squirrel": {
+      "title": "森林松鼠的金松果",
+      "line": "小红松鼠捧紧一颗烤过炉火般发亮的干松果：『半颗留给春天，半颗现在请车长尝尝！』"
+    },
+    "bear": {
+      "title": "大棕熊巴纳比",
+      "line": "『呼噜……』大棕熊捧着温暖瓷杯微笑闭眼，连睡帽绒球都在壁炉火光里轻晃着。"
+    },
+    "owl": {
+      "title": "白雪鸮的火漆车票",
+      "line": "白雪鸮轻轻落翅，瓜下金蜡封口依然带着余温——这是盖上极光星章的一等夜航车票。"
+    },
+    "station_lamp": {
+      "title": "站亭霜雪风灯",
+      "line": "橙黄煤油灯芯微微跃动，替站台积雪镀上一层像刚淋上蜂蜜般的暖金色光圈。"
+    },
+    "cocoa_kettle": {
+      "effect": "steam",
+      "title": "铜壶热可可香雾",
+      "line": "轻掀黄铜小盖，浓醇的可可白雾袅袅升起，把整个车厢的冰花玻璃都熏得雾蒙蒙。"
+    },
+    "aurora_sky": {
+      "effect": "auroraWave",
+      "entries": [
+        {
+          "title": "冰湖上的极光纱帐",
+          "line": "翡翠与天青在星幕缓缓倾泻，连封冻的湖面也折射出流动的夜色光芒。"
+        },
+        {
+          "title": "冰湖上的极光纱帐",
+          "line": "翡翠与天青在星幕缓缓倾泻，连封冻的湖面也折射出流动的夜色光芒。"
+        },
+        {
+          "title": "冰湖上的极光纱帐",
+          "line": "翡翠与天青在星幕缓缓倾泻，连封冻的湖面也折射出流动的夜色光芒。"
+        },
+        {
+          "title": "冰湖上的极光纱帐",
+          "line": "翡翠与天青在星幕缓缓倾泻，连封冻的湖面也折射出流动的夜色光芒。"
+        },
+        {
+          "title": "冰湖上的极光纱帐",
+          "line": "翡翠与天青在星幕缓缓倾泻，连封冻的湖面也折射出流动的夜色光芒。"
+        },
+        {
+          "title": "山巅星穹极光潮汐",
+          "line": "绿光缠绕紫罗兰与金色尾焰翻涌而过，整座雪顶观星台仿佛正漂浮在银河之上。"
+        }
+      ]
+    },
+    "pine_carvings": {
+      "title": "松林悬木剪影",
+      "line": "轻风拂过房梁，悬在细麻绳上的木雕雪山与云杉一齐轻转，像上演着无声的森林戏。"
+    },
+    "hearth_fire": {
+      "effect": "hearthEmber",
+      "title": "壁炉松柴星火",
+      "line": "丢进一块干松节木，金红火星噼啪跃起，整座森林驿站立刻充满了晒过太阳的暖意。"
+    }
+  }
+}

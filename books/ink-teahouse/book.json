@@ -1,0 +1,241 @@
+{
+  "meta": {
+    "id": "ink-teahouse",
+    "title": "雨巷茶馆与云游小狐狸",
+    "subtitle": "烟雨江南的一盏浮生茶",
+    "seriesLabel": "INK & MIST · VOL.02",
+    "finSeries": "INK & MIST · FIN",
+    "styleTag": "东方青绿水墨"
+  },
+  "theme": {
+    "bindingVariant": "ricepaper-stitch",
+    "deskBg": "assets/art/bg_desk_ink.webp",
+    "vars": {
+      "--cover-indigo": "#284b49",
+      "--cover-indigo-dark": "#162e2d",
+      "--foil-gold": "#dfbe78",
+      "--paper-cream": "#f5f0e2",
+      "--paper-light": "#faf6eb",
+      "--ink": "#2b2d29",
+      "--accent-red": "#a93b2e",
+      "--accent-blue": "#2d5d58",
+      "--font-story": "\"Songti SC\", \"STSong\", \"Noto Serif SC\", \"Source Han Serif SC\", \"Kaiti SC\", Georgia, serif"
+    },
+    "sceneTints": {
+      "default": "radial-gradient(ellipse 75% 65% at 50% 45%, rgba(218, 232, 220, 0.08), rgba(32, 46, 40, 0.22))",
+      "tea_hearth": "radial-gradient(ellipse 70% 66% at 72% 48%, rgba(214, 128, 68, 0.18), rgba(38, 28, 18, 0.28) 76%)",
+      "plum_bookshop": "radial-gradient(ellipse 74% 66% at 50% 44%, rgba(242, 206, 212, 0.12), rgba(44, 52, 44, 0.20) 100%)",
+      "dusk_ferry": "radial-gradient(ellipse 74% 66% at 34% 44%, rgba(238, 152, 118, 0.22), rgba(128, 72, 82, 0.24) 58%, rgba(36, 24, 28, 0.36) 100%)",
+      "lotus_night": "radial-gradient(ellipse 46% 42% at 50% 48%, rgba(255, 210, 140, 0.18) 0%, rgba(24, 44, 62, 0.52) 62%, rgba(12, 24, 38, 0.68) 100%)",
+      "back": "radial-gradient(ellipse 46% 42% at 50% 48%, rgba(255, 210, 140, 0.18) 0%, rgba(24, 44, 62, 0.52) 62%, rgba(12, 24, 38, 0.68) 100%)"
+    },
+    "nightDimScenes": ["lotus_night", "back"]
+  },
+  "audio": {
+    "musicPreset": "jiangnan-guzheng",
+    "ambient": "rain"
+  },
+  "cover": {
+    "art": "assets/art/cover_art.webp",
+    "artAlt": "打着油纸伞的白狐青瓷与茶灵碧螺立于江南雨巷茶馆前",
+    "openLabel": "启封茶札 →"
+  },
+  "backCover": {
+    "finTitle": "✦ 茶事既毕 · 墨止 ✦",
+    "emblem": "assets/art/teadrop_shy.webp",
+    "emblemAlt": "合掌微笑的小茶灵碧螺",
+    "epilogueLines": [
+      "烟雨散尽，茶盏余温映着月色留在青石巷底。",
+      "若听见檐铃微响，定是青瓷与碧螺又来讨一杯新茶。"
+    ],
+    "eggUnit": "枚水墨印记",
+    "reopenLabel": "← 重览月夜荷塘",
+    "backToFrontLabel": "合上茶札 ↻"
+  },
+  "spreads": [
+    {
+      "id": "rain_alley",
+      "shortLabel": "一 · 雨巷初遇",
+      "bg": "assets/art/bg_rain_alley.webp",
+      "bgAlt": "烟雨青石板巷与江南木构茶馆入口全景",
+      "title": "第一幕 · 雨巷初遇",
+      "text": "春雨细细濡湿青石巷，白狐青瓷撑起梅花油纸伞寻香而来，小茶灵碧螺蹦跳引路，茶馆门槛上的三花猫墨团正眯眼迎客。",
+      "particleMode": "ink_rain",
+      "hotspots": [
+        { "eggKey": "teahouse_sign", "left": "60%", "top": "18%", "width": "34%", "height": "36%", "title": "轻触竹帘檐灯下的老茶馆" }
+      ],
+      "layers": [
+        { "src": "assets/art/fox_umbrella.webp", "alt": "身披青瓷旅袍撑油纸伞的小白狐青瓷", "left": "41%", "bottom": "11%", "width": "17%", "depth": 12, "delay": 0.14, "shadow": "normal", "idleAnim": "idle-breathe", "eggKey": "fox", "title": "点击小白狐「青瓷」" },
+        { "src": "assets/art/teadrop_happy.webp", "alt": "头顶嫩茶芽开心微笑的碧螺", "left": "55%", "bottom": "13.5%", "width": "8.5%", "depth": 18, "delay": 0.20, "shadow": "normal", "idleAnim": "idle-pomu", "eggKey": "teadrop", "title": "点击小茶灵「碧螺」" },
+        { "src": "assets/art/npc_ink_cat.webp", "alt": "佩翡翠小挂牌端坐台阶的三花猫墨团", "left": "60%", "bottom": "27%", "width": "7.2%", "depth": 15, "delay": 0.24, "shadow": "normal", "idleAnim": "idle-breathe", "eggKey": "ink_cat", "title": "点击茶馆小猫「墨团」" },
+        { "src": "assets/art/fg_ink_bamboo.webp", "alt": "青绿水墨竹枝与苍苔石兰前景", "left": "-0.5%", "bottom": "-4%", "width": "101%", "depth": 26, "delay": 0.28, "fgLayer": true, "cardClasses": ["no-shadow-filter"] }
+      ]
+    },
+    {
+      "id": "tea_hearth",
+      "shortLabel": "二 · 炭炉暖茶室",
+      "bg": "assets/art/bg_tea_hearth.webp",
+      "bgAlt": "月洞窗雨竹与红泥炭炉暖茶室内景",
+      "title": "第二幕 · 炭炉暖茶室",
+      "text": "圆月花窗外竹影婆娑，屋里红泥小火炉煮沸山泉。掌柜陆老先生沏来第一盏明前龙井，青瓷捧起青瓷杯暖得弯了眉眼。",
+      "particleMode": "tea_mist",
+      "hotspots": [
+        { "eggKey": "clay_stove", "left": "78%", "top": "44%", "width": "18%", "height": "34%", "title": "轻触红泥小炭炉与青瓷茶壶" }
+      ],
+      "layers": [
+        { "src": "assets/art/npc_tea_master.webp", "alt": "手持青瓷茶壶微笑的白须茶翁陆老先生", "left": "59%", "bottom": "13%", "width": "17%", "depth": 12, "delay": 0.10, "shadow": "normal", "idleAnim": "idle-breathe", "eggKey": "tea_master", "title": "点击老茶师「陆老先生」" },
+        { "src": "assets/art/fox_tea.webp", "alt": "端坐捧起热茶浅笑的小狐狸青瓷", "left": "42%", "bottom": "11%", "width": "15%", "depth": 16, "delay": 0.18, "shadow": "normal", "idleAnim": "idle-breathe", "eggKey": "fox", "title": "点击喝茶的「青瓷」" },
+        { "src": "assets/art/teadrop_happy.webp", "alt": "陶醉闻茶香的碧螺", "left": "31%", "bottom": "13%", "width": "8.8%", "depth": 22, "delay": 0.24, "shadow": "normal", "idleAnim": "idle-pomu", "eggKey": "teadrop", "title": "点击小茶灵「碧螺」" }
+      ]
+    },
+    {
+      "id": "mist_bridge",
+      "shortLabel": "三 · 烟波石桥舟",
+      "bg": "assets/art/bg_mist_bridge.webp",
+      "bgAlt": "烟雨青绿石拱桥与水岸码头全景",
+      "title": "第三幕 · 烟波石桥舟",
+      "text": "碧玉江水绕过拱形青石桥，挂着纸灯的乌篷小船已静静靠泊水畔。船娘阿莲背着竹笠立在青石码头迎候，邀青瓷一齐乘舟寻访春梅庭院。",
+      "particleMode": "ink_rain",
+      "hotspots": [],
+      "layers": [
+        { "src": "assets/art/prop_wupeng_boat.webp", "alt": "停泊在水面的江南乌篷茶舟", "left": "16%", "bottom": "26%", "width": "22%", "depth": 10, "delay": 0.10, "shadow": "subtle", "idleAnim": "idle-rock", "eggKey": "wupeng_boat", "title": "点击江南乌篷小船" },
+        { "src": "assets/art/fox_umbrella.webp", "alt": "撑伞走上青石码头的青瓷", "left": "50.5%", "bottom": "15.5%", "width": "13.5%", "depth": 14, "delay": 0.16, "shadow": "normal", "idleAnim": "idle-breeze", "eggKey": "fox", "title": "点击撑伞登岸的「青瓷」" },
+        { "src": "assets/art/npc_boat_girl.webp", "alt": "背竹笠持木桨微笑立在码头石阶迎客的船娘少女阿莲", "left": "65%", "bottom": "18.5%", "width": "14.5%", "depth": 15, "delay": 0.18, "shadow": "normal", "idleAnim": "idle-breeze", "eggKey": "boat_girl", "title": "点击船娘少女「阿莲」" },
+        { "src": "assets/art/teadrop_excited.webp", "alt": "雀跃起跳迎船的碧螺", "left": "80%", "bottom": "20%", "width": "8%", "depth": 20, "delay": 0.24, "shadow": "normal", "idleAnim": "idle-pomu-excited", "eggKey": "teadrop", "title": "点击雀跃的「碧螺」" },
+        { "src": "assets/art/fg_ink_bamboo.webp", "alt": "青绿水墨竹枝前景", "left": "-0.5%", "bottom": "-4%", "width": "101%", "depth": 26, "delay": 0.30, "fgLayer": true, "cardClasses": ["no-shadow-filter"] }
+      ]
+    },
+    {
+      "id": "plum_bookshop",
+      "shortLabel": "四 · 竹梅题诗庭",
+      "bg": "assets/art/bg_plum_bookshop.webp",
+      "bgAlt": "竹影红梅花窗与书画长桌雅庭",
+      "title": "第四幕 · 竹梅题诗庭",
+      "text": "穿过圆月庭门，竹林与浅粉宫粉梅散落石阶。书生沈砚在花荫书案旁铺开素笺，与白鹭霜羽一同邀青瓷共录一首江南春风。",
+      "particleMode": "plum_petals",
+      "hotspots": [
+        { "eggKey": "inkstone_desk", "left": "62%", "top": "50%", "width": "30%", "height": "15%", "title": "轻触书案澄泥砚台与素卷" }
+      ],
+      "layers": [
+        { "src": "assets/art/npc_scholar.webp", "alt": "手持折扇与毛笔风雅微笑的书生沈砚", "left": "49%", "bottom": "14%", "width": "16.5%", "depth": 12, "delay": 0.12, "shadow": "normal", "idleAnim": "idle-breathe", "eggKey": "scholar", "title": "点击题诗书生「沈砚」" },
+        { "src": "assets/art/fox_scroll.webp", "alt": "展开空白长卷认真端详的小狐狸青瓷", "left": "33%", "bottom": "12%", "width": "15.5%", "depth": 16, "delay": 0.18, "shadow": "normal", "idleAnim": "idle-breeze", "eggKey": "fox", "title": "点击展卷的「青瓷」" },
+        { "src": "assets/art/npc_egret.webp", "alt": "立于睡莲池石畔清雅的白鹭霜羽", "left": "19%", "bottom": "20%", "width": "9.5%", "depth": 14, "delay": 0.15, "shadow": "subtle", "idleAnim": "idle-breathe", "eggKey": "egret", "title": "点击白鹭「霜羽」" },
+        { "src": "assets/art/teadrop_excited.webp", "alt": "踩着梅瓣欢呼的碧螺", "left": "66%", "bottom": "13%", "width": "8.8%", "depth": 22, "delay": 0.24, "shadow": "normal", "idleAnim": "idle-pomu-excited", "eggKey": "teadrop", "title": "点击欢喜的「碧螺」" },
+        { "src": "assets/art/fg_plum_blossom.webp", "alt": "淡粉宋画工笔折枝红梅与翠柳前景", "left": "-0.5%", "bottom": "-4%", "width": "101%", "depth": 26, "delay": 0.30, "fgLayer": true, "cardClasses": ["no-shadow-filter"] }
+      ]
+    },
+    {
+      "id": "dusk_ferry",
+      "shortLabel": "五 · 霞落渡口亭",
+      "bg": "assets/art/bg_dusk_ferry.webp",
+      "bgAlt": "杏粉晚霞映照江面石栏与飞檐临水茶亭",
+      "title": "第五幕 · 霞落渡口亭",
+      "text": "晚霞为江面染上一抹杏粉琥珀，石灯次第亮起。抱着鲜莲蓬的小水獭荷包蹲坐在石栏边，枝头画眉竹韵衔着暮歌迎风而啼。",
+      "particleMode": "plum_petals",
+      "hotspots": [
+        { "eggKey": "river_pavilion", "left": "72%", "top": "18%", "width": "25%", "height": "48%", "title": "轻触飞檐临水木亭" }
+      ],
+      "layers": [
+        { "src": "assets/art/npc_songbird.webp", "alt": "停在粉梅细枝上高歌的画眉鸟竹韵", "left": "-0.5%", "top": "25%", "width": "8.5%", "depth": 26, "delay": 0.10, "idleAnim": "idle-rock", "cardClasses": ["dusk-tint"], "eggKey": "songbird", "title": "点击梅枝小鸟「竹韵」" },
+        { "src": "assets/art/npc_otter.webp", "alt": "坐在石露台上怀抱嫩绿莲蓬的小水獭荷包", "left": "34.5%", "bottom": "18%", "width": "8.8%", "depth": 16, "delay": 0.15, "shadow": "normal", "idleAnim": "idle-breathe", "cardClasses": ["dusk-tint"], "eggKey": "otter", "title": "点击小水獭「荷包」" },
+        { "src": "assets/art/fox_lantern.webp", "alt": "提着暖黄八角手提花灯微笑的青瓷", "left": "43.5%", "bottom": "11%", "width": "16.5%", "depth": 14, "delay": 0.18, "shadow": "normal", "idleAnim": "idle-breathe", "halo": "lantern-halo", "eggKey": "fox", "title": "点击提灯的「青瓷」" },
+        { "src": "assets/art/teadrop_shy.webp", "alt": "合掌红脸颊微笑的碧螺", "left": "61%", "bottom": "12%", "width": "8.8%", "depth": 20, "delay": 0.22, "shadow": "normal", "idleAnim": "idle-pomu", "eggKey": "teadrop", "title": "点击害羞的「碧螺」" },
+        { "src": "assets/art/fg_plum_blossom.webp", "alt": "晚霞余晖中的梅柳花枝前景", "left": "-0.5%", "bottom": "-4%", "width": "101%", "depth": 26, "delay": 0.30, "fgLayer": true, "cardClasses": ["dusk-tint", "no-shadow-filter"] }
+      ]
+    },
+    {
+      "id": "lotus_night",
+      "shortLabel": "六 · 月下放荷灯",
+      "bg": "assets/art/bg_lotus_night.webp",
+      "bgAlt": "银月照映满池青莲与飘荡水灯的江南静夜",
+      "title": "第六幕 · 月下放荷灯",
+      "text": "银月垂落青绿莲塘，一盏盏荷花水灯随波轻漾。白羽云鹤衔来朱红莲花灯影，青瓷与碧螺立在石桥上，把心愿寄向江南的温柔长夜。",
+      "particleMode": "lotus_night",
+      "hotspots": [
+        { "eggKey": "lotus_pond", "left": "62%", "top": "38%", "width": "30%", "height": "28%", "title": "点击月夜荷塘点亮更多水中莲灯" }
+      ],
+      "layers": [
+        { "src": "assets/art/npc_crane.webp", "alt": "展翅衔着发光红莲宫灯掠过夜空的丹顶云鹤", "left": "46%", "top": "10%", "width": "18%", "depth": 38, "delay": 0.10, "idleAnim": "idle-owl", "eggKey": "crane", "title": "点击衔灯云鹤「云鹤」" },
+        { "src": "assets/art/fox_lantern.webp", "alt": "月色石桥上提花灯祈愿的小狐狸青瓷", "left": "33%", "bottom": "11%", "width": "16.5%", "depth": 14, "delay": 0.18, "shadow": "normal", "idleAnim": "idle-breathe", "halo": "lantern-halo", "eggKey": "fox", "title": "点击月下许愿的「青瓷」" },
+        { "src": "assets/art/teadrop_shy.webp", "alt": "在荷塘微光里笑眯眯合掌许愿的碧螺", "left": "51%", "bottom": "13%", "width": "8.6%", "depth": 20, "delay": 0.24, "shadow": "normal", "idleAnim": "idle-pomu", "eggKey": "teadrop", "title": "点击荷塘旁的「碧螺」" },
+        { "src": "assets/art/fg_plum_blossom.webp", "alt": "夜色柔光下的花叶前景", "left": "-0.5%", "bottom": "-4%", "width": "101%", "depth": 26, "delay": 0.30, "fgLayer": true, "cardClasses": ["night-tint", "no-shadow-filter"] }
+      ]
+    }
+  ],
+  "eggs": {
+    "fox": [
+      { "title": "云游小狐「青瓷」", "line": "“春雨沙沙地落在梅花油纸伞上，循着焙茶香走准能找到落脚的茶馆！”" },
+      { "title": "饮茶暖身的「青瓷」", "line": "“呼——热腾腾的明前龙井滑进喉咙，耳朵尖尖都要跟着融化啦！”" },
+      { "title": "青石渡口上的「青瓷」", "line": "“远处的乌篷船摇得好稳呀，坐船去竹梅庭院一定不会淋湿斗篷呢。”" },
+      { "title": "题诗学画的「青瓷」", "line": "“这一页纸卷留白恰好，等会儿请沈砚用淡墨替我添一枝春梅吧！”" },
+      { "title": "晚霞提灯的「青瓷」", "line": "“八角花灯点亮的时候，整条江南水巷就像掉进了温暖的橘子蜜糖里。”" },
+      { "title": "放荷灯祈愿的「青瓷」", "line": "“愿天下所有赶路的小伙伴，都能在雨夜遇见一盏不灭的暖灯与一杯好茶。”" }
+    ],
+    "teadrop": [
+      { "title": "小茶灵「碧螺」", "line": "“嘀嗒～碧螺头上的小茶芽吸饱春雨啦！青瓷快跟我来，前面茶馆开窗咯！”" },
+      { "title": "闻茶醉意「碧螺」", "line": "“嘻嘻～炉子上的泉水咕嘟嘟响，碧螺的身子都要变成清甜茶汤味了！”" },
+      { "title": "迎船雀跃的「碧螺」", "line": "“阿莲姐姐把乌篷船停好来接我们啦！碧螺也要蹲在船头看青鱼吐泡泡～”" },
+      { "title": "梅下欢呼的「碧螺」", "line": "“哇！粉梅花瓣飘到了碧螺头顶上，正好借沈砚公子的砚台当镜子照照！”" },
+      { "title": "晚风轻羞的「碧螺」", "line": "“竹韵唱的小调好好听……碧螺也害羞地把脸颊染成晚霞粉啦。”" },
+      { "title": "荷塘微光「碧螺」", "line": "“池子里的每一朵荷灯都是星星变来的，明天也要和青瓷继续云游！”" }
+    ],
+    "teahouse_sign": {
+      "title": "竹帘雨巷老茶馆",
+      "line": "微风掀动竹帘，檐角三盏绢灯暖光透出窗格，门内正散出炒青新茶的清冽芬芳。"
+    },
+    "ink_cat": {
+      "title": "看板茶猫「墨团」",
+      "line": "“咪呜～踩过青石板的脚掌可不许沾泥巴哦，茶馆里的热蒲团才刚晒好呢。”"
+    },
+    "clay_stove": {
+      "title": "红泥松炭煮茶炉",
+      "line": "嗤——山泉在青瓷壶腹里三沸起蟹眼水珠，炭火红光伴着袅袅青白茶雾升腾满屋！",
+      "effect": "steam"
+    },
+    "tea_master": {
+      "title": "老茶师「陆老先生」",
+      "line": "“哈哈，雨天赶路最宜喝一碗温润春茶。且慢些走，听半日檐雨再上路。”"
+    },
+    "wupeng_boat": {
+      "title": "烟波乌篷茶舟",
+      "line": "乌漆竹篷下支着一席青瓷小几，桨橹轻摇时荡开一圈圈青绿水墨涟漪。"
+    },
+    "boat_girl": {
+      "title": "撑篙少女「阿莲」",
+      "line": "“上船踩稳些喔！顺着这条水巷划过三座桥，便是春梅深处的诗画小庭院。”"
+    },
+    "egret": {
+      "title": "汀畔白鹭「霜羽」",
+      "line": "“呖——” 霜羽轻轻整理修长羽翎，在莲池水影中划出一道静谧雪白的弧线。"
+    },
+    "inkstone_desk": {
+      "title": "花荫长案与澄泥砚",
+      "line": "松烟墨香混着庭前红梅暗香散开，素白宣纸上正静待今春第一枚朱砂藏书印。"
+    },
+    "scholar": {
+      "title": "题诗书生「沈砚」",
+      "line": "“恰逢春雨润梅花，小狐狸手中这幅长卷若题上一首茶诗，可称三绝啦！”"
+    },
+    "songbird": {
+      "title": "梅梢画眉「竹韵」",
+      "line": "“啾啾——呖！” 停在梅枝上的竹韵抖落两瓣粉梅，清脆鸣唱惊起水面几圈金波。"
+    },
+    "river_pavilion": {
+      "title": "晚霞临水歇脚亭",
+      "line": "飞檐下风铃与晚霞铜钟应和作响，将一天行色揉碎在波光潋滟的暮江之中。"
+    },
+    "otter": {
+      "title": "抱莲蓬小水獭「荷包」",
+      "line": "“唧唧～这枚青莲蓬可香啦，分你一半甜莲子陪着一齐守着石灯看夕阳！”"
+    },
+    "crane": {
+      "title": "衔灯云鹤「云鹤」",
+      "line": "云鹤振翅掠过冷月星河，喙间朱红莲花小宫灯为月下荷塘点亮柔暖微光。"
+    },
+    "lotus_pond": {
+      "title": "静夜荷塘万千水灯",
+      "line": "哗——波纹一圈圈向月心荡开，满塘粉荷水灯随着柔波悄悄亮起了更多微芒！",
+      "effect": "waterLanterns"
+    }
+  }
+}

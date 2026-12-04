@@ -1,0 +1,248 @@
+{
+  "meta": {
+    "id": "miu-bakery",
+    "title": "海风坡道上的风车烘焙坊",
+    "subtitle": "咪呜与波姆的海滨绘本故事",
+    "seriesLabel": "MIU & POMU · POP-UP STORYBOOK",
+    "finSeries": "MIU & POMU · FIN",
+    "styleTag": "吉卜力暖阳水彩"
+  },
+  "theme": {
+    "bindingVariant": "linen-foil",
+    "deskBg": "assets/art/bg_desk_table.webp",
+    "vars": {
+      "--cover-indigo": "#2c3f59",
+      "--cover-indigo-dark": "#1d2b3e",
+      "--foil-gold": "#dfbc74",
+      "--paper-cream": "#f7eedb",
+      "--paper-light": "#fcf6e8",
+      "--ink": "#442c1d",
+      "--accent-red": "#b94a36",
+      "--accent-blue": "#2a4a73",
+      "--font-story": "\"Palatino\", \"Baskerville\", \"Songti SC\", \"STSong\", \"Noto Serif SC\", \"Source Han Serif SC\", Georgia, serif"
+    },
+    "sceneTints": {
+      "default": "radial-gradient(ellipse 75% 65% at 50% 45%, rgba(255, 224, 168, 0.08), rgba(58, 36, 18, 0.14))",
+      "kitchen": "radial-gradient(ellipse 72% 68% at 68% 48%, rgba(232, 134, 52, 0.22), rgba(48, 26, 12, 0.24) 76%)",
+      "sunset": "radial-gradient(ellipse 74% 66% at 38% 44%, rgba(244, 146, 108, 0.22), rgba(146, 68, 86, 0.26) 56%, rgba(44, 22, 34, 0.34) 100%)",
+      "starlight": "radial-gradient(ellipse 46% 42% at 50% 48%, rgba(255, 198, 112, 0.20) 0%, rgba(34, 48, 88, 0.48) 62%, rgba(16, 26, 54, 0.66) 100%)",
+      "back": "radial-gradient(ellipse 46% 42% at 50% 48%, rgba(255, 198, 112, 0.20) 0%, rgba(34, 48, 88, 0.48) 62%, rgba(16, 26, 54, 0.66) 100%)"
+    },
+    "nightDimScenes": ["starlight", "back"]
+  },
+  "audio": {
+    "musicPreset": "seaside-piano"
+  },
+  "cover": {
+    "art": "assets/art/cover_art.webp",
+    "artAlt": "咪呜与波姆的海滨烘焙坊封面水彩画",
+    "openLabel": "翻开故事书 →"
+  },
+  "backCover": {
+    "finTitle": "✦ 故事尾声 · 完 ✦",
+    "emblem": "assets/art/pomu_shy.webp",
+    "emblemAlt": "依偎晚安的波姆",
+    "epilogueLines": [
+      "海风轻拂，面包的麦香留在坡道尽头。",
+      "明天清晨，风车还会继续为咪呜与波姆转动。"
+    ],
+    "eggUnit": "枚海风彩蛋",
+    "reopenLabel": "← 翻回第六幕",
+    "backToFrontLabel": "回到封面 ↻"
+  },
+  "spreads": [
+    {
+      "id": "morning",
+      "shortLabel": "一 · 清晨出炉",
+      "bg": "assets/art/bg_morning.webp",
+      "bgAlt": "清晨海滨风车烘焙坊全景",
+      "title": "第一幕 · 清晨出炉",
+      "text": "海风轻轻吹醒坡道上的白墙风车。咪呜换上深蓝连衣裙与白围裙，与波姆和打盹的看板猫团子一起把第一炉法棍迎向晨光。",
+      "particleMode": "morning",
+      "hotspots": [
+        { "eggKey": "bakery", "left": "67%", "top": "16%", "width": "28%", "height": "50%", "title": "点击烘焙坊与风车" }
+      ],
+      "layers": [
+        { "src": "assets/art/prop_postbox.webp", "alt": "坡道复古红邮筒", "left": "25%", "bottom": "26%", "width": "5.5%", "depth": 6, "delay": 0.06, "shadow": "normal", "eggKey": "postbox", "title": "点击复古红邮筒" },
+        { "src": "assets/art/miu_morning.webp", "alt": "身穿蓝裙烘焙围裙提面包篮的咪呜", "left": "43%", "bottom": "10%", "width": "18.5%", "depth": 12, "delay": 0.14, "shadow": "normal", "idleAnim": "idle-breathe", "eggKey": "miu", "title": "点击咪呜" },
+        { "src": "assets/art/pomu_happy.webp", "alt": "开心微笑的樱花粉波姆", "left": "33%", "bottom": "15%", "width": "10%", "depth": 18, "delay": 0.20, "shadow": "normal", "idleAnim": "idle-pomu", "eggKey": "pomu", "title": "点击波姆" },
+        { "src": "assets/art/npc_cat_dango.webp", "alt": "系着红围巾眯眼微笑的三花猫团子", "left": "62%", "bottom": "15%", "width": "8%", "depth": 15, "delay": 0.24, "shadow": "normal", "idleAnim": "idle-breathe", "eggKey": "cat", "title": "点击烘焙坊看板猫「团子」" },
+        { "src": "assets/art/fg_flowers_day.webp", "alt": "前景蓝白绣球与雏菊花丛", "left": "-0.5%", "bottom": "-4%", "width": "101%", "depth": 26, "delay": 0.28, "fgLayer": true, "cardClasses": ["no-shadow-filter"] }
+      ]
+    },
+    {
+      "id": "kitchen",
+      "shortLabel": "二 · 暖炉烘焙间",
+      "bg": "assets/art/bg_kitchen.webp",
+      "bgAlt": "暖阳透窗的木梁石砌烘焙间全景",
+      "title": "第二幕 · 暖炉烘焙间",
+      "text": "砖砌烤炉映出跳动的橘色火光，橡木台上飞舞着细碎面粉。巴尔爷爷挥动长木铲，咪呜刚端出金黄香酥的可颂烤盘。",
+      "particleMode": "kitchen",
+      "hotspots": [
+        { "eggKey": "oven", "left": "76%", "top": "34%", "width": "16%", "height": "38%", "title": "点击暖呼呼的砖砌烤炉" }
+      ],
+      "layers": [
+        { "src": "assets/art/npc_baker_grandpa.webp", "alt": "拿着长木面包铲温柔微笑的白胡子巴尔爷爷", "left": "58%", "bottom": "12%", "width": "19%", "depth": 12, "delay": 0.10, "shadow": "normal", "idleAnim": "idle-breathe", "eggKey": "grandpa", "title": "点击老面包师「巴尔爷爷」" },
+        { "src": "assets/art/miu_kitchen.webp", "alt": "脸颊沾着面粉端着可颂木托盘的咪呜", "left": "43%", "bottom": "9%", "width": "17.5%", "depth": 16, "delay": 0.18, "shadow": "normal", "idleAnim": "idle-breathe", "eggKey": "miu", "title": "点击端出可颂烤盘的咪呜" },
+        { "src": "assets/art/pomu_happy.webp", "alt": "开心流口水望向可颂的波姆", "left": "33.5%", "bottom": "8.5%", "width": "9%", "depth": 22, "delay": 0.24, "shadow": "normal", "idleAnim": "idle-pomu", "eggKey": "pomu", "title": "点击闻着面包香的波姆" }
+      ]
+    },
+    {
+      "id": "afternoon",
+      "shortLabel": "三 · 午后送面包",
+      "bg": "assets/art/bg_afternoon.webp",
+      "bgAlt": "午后地中海木栈桥与坡道全景",
+      "title": "第三幕 · 午后送面包",
+      "text": "盛夏晴空把海湾染成透明的蔚蓝。咪呜提着面包篮走过海滨木栈桥，波姆追着云端邮艇，水手海鸥咕噜在栏杆上好奇张望。",
+      "particleMode": "afternoon",
+      "hotspots": [],
+      "layers": [
+        { "src": "assets/art/prop_airship.webp", "alt": "波姆号海湾邮政飞艇", "left": "13%", "top": "12%", "width": "21%", "depth": 44, "delay": 0.08, "idleAnim": "idle-float", "eggKey": "airship", "title": "点击空中邮艇" },
+        { "src": "assets/art/prop_sailboat.webp", "alt": "海风号条纹小帆船", "left": "8%", "top": "34%", "width": "11.5%", "depth": 10, "delay": 0.12, "shadow": "subtle", "idleAnim": "idle-rock", "eggKey": "sailboat", "title": "点击条纹小帆船" },
+        { "src": "assets/art/npc_seagull_gulu.webp", "alt": "戴着海锚条纹水手帽歪头看面包的咕噜", "left": "27.4%", "bottom": "41.6%", "width": "6.4%", "depth": 14, "delay": 0.15, "shadow": "subtle", "idleAnim": "idle-rock", "eggKey": "seagull", "title": "点击水手帽海鸥「咕噜」" },
+        { "src": "assets/art/miu_afternoon.webp", "alt": "轻快奔跑回眸微笑的咪呜", "left": "39%", "bottom": "9%", "width": "22.5%", "depth": 14, "delay": 0.18, "shadow": "normal", "idleAnim": "idle-breeze", "eggKey": "miu", "title": "点击送面包的咪呜" },
+        { "src": "assets/art/pomu_excited.webp", "alt": "兴奋跳跃的波姆", "left": "60%", "bottom": "13%", "width": "11%", "depth": 20, "delay": 0.24, "shadow": "normal", "idleAnim": "idle-pomu-excited", "eggKey": "pomu", "title": "点击波姆召唤小伙伴" },
+        { "src": "assets/art/mini_yellow.webp", "alt": "柠檬黄迷你波姆", "left": "75%", "bottom": "19%", "width": "7%", "depth": 16, "delay": 0.0, "shadow": "normal", "idleAnim": "idle-pomu", "miniBuddy": true },
+        { "src": "assets/art/mini_blue.webp", "alt": "天空蓝迷你波姆", "left": "69%", "bottom": "23%", "width": "7%", "depth": 16, "delay": 0.08, "shadow": "normal", "idleAnim": "idle-pomu", "miniBuddy": true },
+        { "src": "assets/art/mini_purple.webp", "alt": "香芋紫迷你波姆", "left": "82%", "bottom": "24%", "width": "7.4%", "depth": 14, "delay": 0.16, "shadow": "normal", "idleAnim": "idle-pomu", "miniBuddy": true },
+        { "src": "assets/art/fg_flowers_day.webp", "alt": "前景蓝白绣球与雏菊花丛", "left": "-0.5%", "bottom": "-4%", "width": "101%", "depth": 26, "delay": 0.30, "fgLayer": true, "cardClasses": ["no-shadow-filter"] }
+      ]
+    },
+    {
+      "id": "market",
+      "shortLabel": "四 · 钟楼鲜花集市",
+      "bg": "assets/art/bg_market.webp",
+      "bgAlt": "阳光钟楼鲜花集市全景",
+      "title": "第四幕 · 钟楼鲜花集市",
+      "text": "阳光洒满铜顶钟楼与彩旗石板广场。咪呜弯腰递出牛皮纸包裹的面包，与花店少女莉莉还有摇尾巴的柯基布丁一起热闹互换祝福。",
+      "particleMode": "market",
+      "hotspots": [
+        { "eggKey": "clock", "left": "27%", "top": "8%", "width": "16%", "height": "36%", "title": "点击广场古铜钟楼" }
+      ],
+      "layers": [
+        { "src": "assets/art/npc_florist_lily.webp", "alt": "戴草帽怀抱向日葵与薰衣草的莉莉", "left": "55%", "bottom": "14%", "width": "16%", "depth": 12, "delay": 0.12, "shadow": "normal", "idleAnim": "idle-breathe", "eggKey": "lily", "title": "点击花店少女「莉莉」" },
+        { "src": "assets/art/miu_market.webp", "alt": "拿着牛皮纸包装法棍弯腰微笑分享的咪呜", "left": "33%", "bottom": "11%", "width": "19%", "depth": 16, "delay": 0.18, "shadow": "normal", "idleAnim": "idle-breeze", "eggKey": "miu", "title": "点击分享面包的咪呜" },
+        { "src": "assets/art/npc_corgi_pudding.webp", "alt": "系绿丝巾开心摇尾巴的小柯基布丁", "left": "68%", "bottom": "11.5%", "width": "8.5%", "depth": 20, "delay": 0.22, "shadow": "normal", "idleAnim": "idle-pomu", "eggKey": "corgi", "title": "点击小柯基「布丁」" },
+        { "src": "assets/art/pomu_excited.webp", "alt": "开怀欢呼的波姆", "left": "48.5%", "bottom": "10.5%", "width": "8.5%", "depth": 22, "delay": 0.26, "shadow": "normal", "idleAnim": "idle-pomu-excited", "eggKey": "pomu", "title": "点击集市上的波姆" },
+        { "src": "assets/art/fg_flowers_day.webp", "alt": "前景蓝白绣球与雏菊花丛", "left": "-0.5%", "bottom": "-4%", "width": "101%", "depth": 26, "delay": 0.30, "fgLayer": true, "cardClasses": ["no-shadow-filter"] }
+      ]
+    },
+    {
+      "id": "sunset",
+      "shortLabel": "五 · 港湾日落",
+      "bg": "assets/art/bg_sunset.webp",
+      "bgAlt": "港湾黄昏灯火与烘焙坊全景",
+      "title": "第五幕 · 港湾日落",
+      "text": "晚霞把红瓦屋顶与海面镀上温柔橘粉，露台上的写生少年诺亚支起水彩画板，咪呜提着暖黄小纸灯与害羞的波姆轻轻走过。",
+      "particleMode": "sunset",
+      "hotspots": [
+        { "eggKey": "bakery", "left": "72%", "top": "22%", "width": "24%", "height": "52%", "title": "点击亮灯的烘焙坊橱窗" }
+      ],
+      "layers": [
+        { "src": "assets/art/prop_airship.webp", "alt": "暮色归航的小飞艇", "left": "33%", "top": "11%", "width": "15%", "depth": 42, "delay": 0.08, "idleAnim": "idle-float", "cardClasses": ["dusk-tint"], "eggKey": "airship", "title": "点击暮色中的邮政飞艇" },
+        { "src": "assets/art/npc_painter_noah.webp", "alt": "戴蓝色贝雷帽手捧水彩速写本的写生少年诺亚", "left": "23%", "bottom": "15%", "width": "15%", "depth": 12, "delay": 0.12, "shadow": "normal", "idleAnim": "idle-breathe", "cardClasses": ["dusk-tint"], "eggKey": "noah", "title": "点击写生少年「诺亚」" },
+        { "src": "assets/art/miu_sunset.webp", "alt": "提着暖黄小纸灯微笑的咪呜", "left": "39%", "bottom": "10%", "width": "21.5%", "depth": 14, "delay": 0.18, "shadow": "normal", "idleAnim": "idle-breathe", "halo": "lantern-halo", "eggKey": "miu", "title": "点击提灯的咪呜" },
+        { "src": "assets/art/pomu_shy.webp", "alt": "害羞眯眼微笑的波姆", "left": "59%", "bottom": "11%", "width": "10.5%", "depth": 20, "delay": 0.24, "shadow": "normal", "idleAnim": "idle-pomu", "eggKey": "pomu", "title": "点击害羞的波姆" },
+        { "src": "assets/art/fg_flowers_sunset.webp", "alt": "日落暖橘与紫罗兰海滨花丛", "left": "-0.5%", "bottom": "-4%", "width": "101%", "depth": 26, "delay": 0.30, "fgLayer": true, "cardClasses": ["no-shadow-filter"] }
+      ]
+    },
+    {
+      "id": "starlight",
+      "shortLabel": "六 · 星夜海港烟火",
+      "bg": "assets/art/bg_starlight.webp",
+      "bgAlt": "夏夜星空海港灯塔烟火与温柔烘焙坊全景",
+      "title": "第六幕 · 星夜海港烟火",
+      "text": "宝蓝夏夜在海湾上空铺开银河，灯塔岛绽放出金桃色烟火与满城天灯。猫头鹰奥利衔着回信掠过星海，咪呜与波姆许下了明天的心愿。",
+      "particleMode": "starlight",
+      "hotspots": [
+        { "eggKey": "fireworks", "left": "16%", "top": "7%", "width": "25%", "height": "38%", "title": "点击夜空烟火绽放更多星火" }
+      ],
+      "layers": [
+        { "src": "assets/art/npc_owl_ollie.webp", "alt": "戴黄铜护目镜叼着火漆信封飞过的猫头鹰奥利", "left": "60%", "top": "14%", "width": "15%", "depth": 38, "delay": 0.10, "idleAnim": "idle-owl", "eggKey": "owl", "title": "点击猫头鹰邮差「奥利」" },
+        { "src": "assets/art/miu_starlight.webp", "alt": "捧着发光许愿星玻璃罐仰望烟火微笑的咪呜", "left": "41%", "bottom": "10%", "width": "18%", "depth": 14, "delay": 0.18, "shadow": "normal", "idleAnim": "idle-breathe", "halo": "star-jar-halo", "eggKey": "miu", "title": "点击许愿星罐的咪呜" },
+        { "src": "assets/art/pomu_shy.webp", "alt": "依偎在咪呜身旁抬头看烟火的波姆", "left": "60%", "bottom": "12%", "width": "10%", "depth": 20, "delay": 0.24, "shadow": "normal", "idleAnim": "idle-pomu", "eggKey": "pomu", "title": "点击星夜下的波姆" },
+        { "src": "assets/art/fg_flowers_sunset.webp", "alt": "星夜微光映照下的海滨花丛", "left": "-0.5%", "bottom": "-4%", "width": "101%", "depth": 26, "delay": 0.30, "fgLayer": true, "cardClasses": ["night-tint", "no-shadow-filter"] }
+      ]
+    }
+  ],
+  "eggs": {
+    "miu": [
+      { "title": "面包店见习生咪呜", "line": "“双马尾和白围裙整理好啦！刚出炉的法棍最香脆了！”" },
+      { "title": "面粉小厨师咪呜", "line": "“唔…不小心把面粉沾在脸颊上啦！这一盘奶油可颂全都是刚烤好的喔！”" },
+      { "title": "送面包途中的咪呜", "line": "“海风把裙摆吹起来了呢！趁热把刚出炉的法棍送到海港码头吧～”" },
+      { "title": "集市分享面包", "line": "“莉莉，这是巴尔爷爷特意多烤的两根麦香法棍，拿去和大家一起吃吧！”" },
+      { "title": "提灯散步的咪呜", "line": "“晚风变凉啦，幸好波姆和暖暖的小纸灯都在身边～”" },
+      { "title": "许愿星罐的咪呜", "line": "“哇——海面和星空都是金色的！希望明天风车也会吹来甜甜的海风呀。”" }
+    ],
+    "pomu": {
+      "effect": "unlockMiniBuddies",
+      "entries": [
+        { "title": "开心微笑的波姆", "line": "“波姆波姆～最喜欢烘焙坊门口飘出来的黄油甜香了！”" },
+        { "title": "守着烤炉的波姆", "line": "“波姆——！刚烤好的牛角包亮晶晶的，好像会发光的星星呀！”" },
+        { "title": "元气召唤！迷你波姆小伙伴", "line": "“波姆～！” 樱花粉波姆开心跃起，把柠檬、海盐与香芋小伙伴都叫了出来！" },
+        { "title": "向日葵迷弟波姆", "line": "“波姆～这里满广场都是向日葵和花香，布丁也一起来蹦蹦跳跳！”" },
+        { "title": "害羞依偎的波姆", "line": "“晚霞好温柔呀……诺亚是不是把波姆也画进风景里了呢？”" },
+        { "title": "晚安烟火下的波姆", "line": "“明天清晨还会和咪呜一起早起烤面包！大家晚安呀～波姆！”" }
+      ]
+    },
+    "cat": {
+      "title": "烘焙坊看板猫「团子」",
+      "line": "“喵呜～晒过清晨太阳的青石板路最暖和了，今天也是面包大丰收的好天气呢。”"
+    },
+    "oven": {
+      "title": "松木窑烤炉的火光",
+      "line": "劈啪作响的橄榄木柴映红砖炉壁，焦糖黄油和烤麦芽的香气瞬间飘满整座风车小屋！",
+      "effect": "steam"
+    },
+    "grandpa": {
+      "title": "老面包师「巴尔爷爷」",
+      "line": "“哈哈哈！面团发得又松又软，快趁热端出去，坡道上的猫儿和小姑娘都要等急啦！”"
+    },
+    "bakery": {
+      "title": "海风风车烘焙坊",
+      "line": "叮咚！烤炉烟囱冒出新一批奶香蒸汽，木框橱窗里的圆面包正热乎乎地出炉啦！",
+      "effect": "steam"
+    },
+    "postbox": {
+      "title": "寄往海对岸的明信片",
+      "line": "咔哒——复古红邮筒里安静躺着一封刚贴好波姆贴纸的烘焙坊邀请信。"
+    },
+    "sailboat": {
+      "title": "海风号小帆船",
+      "line": "帆影随清澈海浪轻轻摇晃，船舱里刚卸下南岛送来的海盐与香草荚！"
+    },
+    "airship": {
+      "title": "波姆号邮政飞艇",
+      "line": "呜——！空中邮差顺着海风掠过云端，将今天的第一封面包香讯送往远方小岛。"
+    },
+    "seagull": {
+      "title": "水手帽海鸥「咕噜」",
+      "line": "“嘎呀！咪呜的藤编面包篮里飘着刚烤好的麦香…乖乖站好能不能分我一小口呀？”"
+    },
+    "clock": {
+      "title": "铜顶老钟楼的钟声",
+      "line": "当——正午钟声敲响四下，广场上的蓝白花棚下飘起烤麦香和风铃清音。"
+    },
+    "lily": {
+      "title": "花店少女「莉莉」",
+      "line": "“咪呜来得正好！我特意挑了一束刚摘下的向日葵和薰衣草，拿去摆在烘焙坊窗台吧！”"
+    },
+    "corgi": {
+      "title": "小柯基犬「布丁」",
+      "line": "“汪呜～汪！” 戴着绿叶小领巾的布丁开心地转了个圈，尾巴摇得像小螺旋桨一样！"
+    },
+    "noah": {
+      "title": "写生少年「诺亚」",
+      "line": "“别动别动，橘粉色晚霞刚好落在咪呜的白围裙和波姆脸上，这张速写一定是我最喜欢的作品。”"
+    },
+    "owl": {
+      "title": "猫头鹰邮差「奥利」",
+      "line": "“呼——呼！” 戴着黄铜护目镜的奥利拍打翅膀掠过星海，“海对岸小岛寄来的感谢信已经送到咯！”"
+    },
+    "fireworks": {
+      "title": "夏日海港璀璨烟火",
+      "line": "咻——砰！金桃色与天蓝色的花火一朵接一朵映亮灯塔岛，整个小镇都发出了轻轻的欢呼！",
+      "effect": "fireworks"
+    }
+  }
+}

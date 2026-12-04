@@ -1,0 +1,40 @@
+/* styles/themes.css — 多风格装帧材质预设（布面烫金 / 宣纸线装 / 森林绒面烫金） */
+
+/* 1. 布面烫金精装（默认：海风烘焙坊） */
+body[data-binding="linen-foil"] .cover-leaf-front,
+.shelf-card[data-binding="linen-foil"] .shelf-book-cover {
+  background:
+    radial-gradient(circle at 25% 18%, rgba(255, 255, 255, 0.08), transparent 55%),
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.02) 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.05) 0 1px, transparent 1px 3px),
+    linear-gradient(145deg, var(--shelf-cover, var(--cover-indigo)) 0%, var(--cover-indigo-dark) 100%);
+}
+
+/* 2. 宣纸靛青线装（阶段 2：东方青绿水墨绘本） */
+body[data-binding="ricepaper-stitch"] .cover-leaf-front,
+.shelf-card[data-binding="ricepaper-stitch"] .shelf-book-cover {
+  background:
+    radial-gradient(circle at 75% 22%, rgba(235, 240, 224, 0.14), transparent 54%),
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.025) 0 1px, transparent 1px 4px),
+    linear-gradient(150deg, var(--shelf-cover, #284b49) 0%, #193231 100%);
+}
+.shelf-card[data-binding="ricepaper-stitch"] .shelf-cover-spine,
+body[data-binding="ricepaper-stitch"] .cover-spine {
+  background:
+    repeating-linear-gradient(
+      180deg,
+      transparent 0 18px,
+      rgba(232, 212, 166, 0.72) 18px 20px,
+      transparent 20px 38px
+    ),
+    linear-gradient(90deg, #122423 0%, #244341 65%, #162b2a 100%);
+}
+
+/* 3. 北欧墨绿绒面烫金（阶段 3：北欧冬夜极光绘本） */
+body[data-binding="forest-gilt"] .cover-leaf-front,
+.shelf-card[data-binding="forest-gilt"] .shelf-book-cover {
+  background:
+    radial-gradient(circle at 30% 18%, rgba(168, 232, 198, 0.12), transparent 55%),
+    repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.015) 0 2px, transparent 2px 5px),
+    linear-gradient(145deg, var(--shelf-cover, #203d33) 0%, #12261f 100%);
+}

@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>海风绘本馆 · 2.5D 立体有声绘本合集</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./styles/base.css">
+  <link rel="stylesheet" href="./styles/shelf.css">
+  <link rel="stylesheet" href="./styles/themes.css">
+</head>
+<body data-view="shelf" data-scene="shelf">
+  <!-- 手绘吉卜力简约实木桌面舞台与随剧情变幻的光影层 -->
+  <div class="desk-bg">
+    <div class="desk-sunbeam"></div>
+  </div>
+
+  <!-- 视图一：沉浸式「海风绘本馆」书架首页 -->
+  <main class="shelf-view" id="shelf-view" aria-label="海风绘本馆书架"></main>
+
+  <!-- 视图二：2.5D 立体书阅读器（按书目 JSON 动态挂载渲染） -->
+  <div class="reader-view" id="reader-view" hidden>
+    <!-- 左上角返回书架钮 -->
+    <div class="hud-left-corner" id="hud-left-corner">
+      <button class="hud-pill hud-back-btn" id="btn-back-shelf" type="button" title="返回绘本馆书架 (Esc)" aria-label="返回书架">‹ 书架</button>
+    </div>
+
+    <!-- 右上角极简 3 枚工具角标（彩蛋计数 / 配乐音符 / 折平纸艺） -->
+    <aside class="hud-corner" id="hud-corner" aria-label="绘本工具">
+      <div class="hud-pill egg-badge" id="egg-progress" title="点击画中角色、伙伴与风景发现彩蛋">✦ 0/16</div>
+      <button class="hud-icon" id="btn-music" title="开关风格配乐" aria-label="开关风格配乐" aria-pressed="true">
+        <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M9 18V5l10-2v13"/>
+          <circle cx="6.5" cy="18" r="2.5"/>
+          <circle cx="16.5" cy="16" r="2.5"/>
+          <line class="mute-slash" x1="3" y1="3" x2="21" y2="21"/>
+        </svg>
+      </button>
+      <button class="hud-icon" id="btn-fold" style="display:none" title="折平 / 展开立体纸艺 (Space)" aria-label="折平书页" aria-pressed="false">
+        <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M2 6s4-2 10 0c6-2 10 0 10 0v13s-4-2-10 0c-6-2-10 0-10 0z"/>
+          <line x1="12" y1="6" x2="12" y2="19"/>
+        </svg>
+      </button>
+    </aside>
+
+    <!-- 绘本主舞台：精装封面、多幕立体跨页与精装封底共用同一套 3D 实体书体 -->
+    <main class="stage" id="stage">
+      <section class="open-stage active" id="open-stage" aria-label="立体故事书舞台">
+        <div class="book-perspective" id="book-perspective">
+          <div class="book-carrier is-closed" id="book-carrier">
+            <div class="book-shell is-closed" id="book-shell">
+              <div class="book-board-left"></div>
+              <div class="book-board-right"></div>
+              <div class="book-stack-left"></div>
+              <div class="book-stack-right"></div>
+              <div class="book-pages-left-base"></div>
+              <div class="book-pages-right-base"></div>
+
+              <div class="book-pages is-half-clipped" id="book-pages">
+                <!-- 各幕跨页由 engine/reader.js 根据 book.json 动态渲染 -->
+                <div class="spreads-mount" id="spreads-mount"></div>
+
+                <div class="spine-gutter"></div>
+                <div class="paper-grain-overlay"></div>
+                <div class="page-corner-hint hint-left" id="hint-left" aria-hidden="true">‹ 上一页</div>
+                <div class="page-corner-hint hint-right" id="hint-right" aria-hidden="true">下一页 ›</div>
+                <canvas class="particle-canvas" id="particle-canvas"></canvas>
+
+                <div class="flip-leaf" id="flip-leaf">
+                  <div class="flip-face flip-front">
+                    <div class="flip-crop"><img id="flip-front-img" src="" alt=""></div>
+                    <div class="flip-shade"></div>
+                  </div>
+                  <div class="flip-face flip-back">
+                    <div class="flip-crop"><img id="flip-back-img" src="" alt=""></div>
+                    <div class="flip-shade"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 精装前封面硬壳页 -->
+              <div class="cover-leaf is-visible" id="cover-leaf">
+                <div class="cover-leaf-face cover-leaf-front" id="hardcover-book">
+                  <div class="cover-spine"></div>
+                  <div class="foil-frame">
+                    <div class="cover-header">
+                      <div class="cover-series" id="cover-series"></div>
+                      <h1 class="cover-title" id="cover-title"></h1>
+                      <p class="cover-subtitle" id="cover-subtitle"></p>
+                    </div>
+                    <div class="cover-art-recess">
+                      <img id="cover-art-img" src="" alt="">
+                    </div>
+                    <div class="cover-footer">
+                      <button class="gilded-clasp" id="btn-open-book" type="button">翻开故事书 →</button>
+                    </div>
+                  </div>
+                  <div class="cover-flip-shade"></div>
+                </div>
+                <div class="cover-leaf-face cover-leaf-back">
+                  <div class="cover-back-page">
+                    <div class="flip-crop"><img id="cover-back-img" src="" alt=""></div>
+                    <div class="flip-shade"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 精装封底硬壳页 -->
+              <div class="back-cover-leaf" id="back-cover-leaf">
+                <div class="cover-leaf-face back-cover-front">
+                  <div class="back-cover-front-page">
+                    <div class="flip-crop"><img id="back-cover-front-img" src="" alt=""></div>
+                    <div class="flip-shade"></div>
+                  </div>
+                </div>
+                <div class="cover-leaf-face back-cover-back" id="backcover-book">
+                  <div class="cover-spine-right"></div>
+                  <div class="foil-frame back-foil-frame">
+                    <div class="cover-header">
+                      <div class="cover-series" id="back-fin-series"></div>
+                      <div class="back-fin-title" id="back-fin-title">✦ 故事尾声 · 完 ✦</div>
+                    </div>
+                    <div class="back-emblem-wrap">
+                      <img class="back-emblem-img" id="back-emblem-img" src="" alt="">
+                    </div>
+                    <p class="back-epilogue" id="back-epilogue"></p>
+                    <div class="back-egg-summary" id="back-egg-summary"></div>
+                    <div class="back-actions">
+                      <button class="gilded-clasp secondary" id="btn-reopen-last" type="button"></button>
+                      <button class="gilded-clasp" id="btn-back-to-front" type="button"></button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 书桌下沿典雅绘本宋体文案卷轴 -->
+        <footer class="desk-caption is-hidden" id="desk-caption">
+          <button class="caption-close-btn" id="btn-close-egg" type="button" aria-label="关闭彩蛋文案并返回本幕故事">✕ 返回本幕</button>
+          <div class="caption-ornament-row">
+            <span class="ornament-line"></span>
+            <div class="caption-title" id="caption-title"></div>
+            <span class="ornament-line"></span>
+          </div>
+          <p class="caption-text" id="caption-text" aria-live="polite"></p>
+        </footer>
+      </section>
+
+      <div class="gesture-hint" id="gesture-hint">左右滑动书页翻页 · 点击画中角色与伙伴发现彩蛋</div>
+      <nav class="chapter-dots" id="chapter-dots" aria-label="章节进度"></nav>
+    </main>
+  </div>
+
+  <script type="module" src="./engine/app.js"></script>
+</body>
+</html>
