@@ -1280,30 +1280,132 @@ body.capture-mode .desk-caption { display: none; }
   100% { opacity: 1; transform: translateY(0) scale(1); filter: blur(0); }
 }
 
-.caption-text::after {
-  content: '\00A0✦';
+.caption-pomu-cursor {
   display: inline-block;
+  position: relative;
   width: 0;
-  line-height: 1;
+  height: 0;
   overflow: visible;
-  white-space: pre;
-  font-size: 11px;
-  color: var(--accent-red);
-  vertical-align: 1px;
+  vertical-align: middle;
+  pointer-events: none;
+}
+.caption-pomu-cursor .pomu-svg {
+  position: absolute;
+  left: 5px;
+  top: 50%;
+  width: 18px;
+  height: 18px;
+  transform: translateY(-56%) scale(0.72);
+  opacity: 0;
+  transform-origin: center bottom;
+  pointer-events: none;
+  filter: drop-shadow(0 1px 2px rgba(68, 44, 29, 0.22));
+  transition:
+    opacity 0.28s ease,
+    transform 0.28s cubic-bezier(0.22, 1.25, 0.36, 1);
+}
+.caption-text.is-revealing .caption-pomu-cursor .pomu-svg {
+  opacity: 1;
+  animation: pomuCursorHop 0.78s cubic-bezier(0.36, 0, 0.66, 1) infinite;
+}
+@keyframes pomuCursorHop {
+  0%, 100% { transform: translateY(-56%) scale(1.04, 0.94); }
+  45% { transform: translateY(-78%) scale(0.95, 1.07); }
+}
+
+/* ==================== 全局波姆品牌加载器（弹跳遮罩 + 局部行内加载） ==================== */
+.pomu-loader-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(20, 11, 5, 0.42);
   opacity: 0;
   pointer-events: none;
-  transition: opacity 0.28s ease;
+  transition: opacity 0.22s ease;
 }
-.caption-text.is-revealing::after {
+.pomu-loader-overlay.is-visible {
   opacity: 1;
-  animation: quillPulse 0.85s ease-in-out infinite;
+  pointer-events: auto;
 }
-.desk-caption.is-egg-mode .caption-text::after {
-  color: var(--accent-blue);
+
+.pomu-loader-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  min-width: 210px;
+  padding: 22px 28px 20px;
+  border-radius: 16px;
+  background: linear-gradient(180deg, rgba(32, 19, 10, 0.92) 0%, rgba(20, 11, 6, 0.96) 100%);
+  border: 1px solid rgba(228, 196, 129, 0.38);
+  box-shadow:
+    0 18px 42px rgba(8, 4, 1, 0.56),
+    inset 0 1px 0 rgba(255, 240, 206, 0.14);
 }
-@keyframes quillPulse {
-  0%, 100% { opacity: 0.35; }
-  50% { opacity: 1; }
+
+.pomu-loader-stage {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  width: 68px;
+  height: 68px;
+}
+
+.pomu-loader-svg {
+  width: 54px;
+  height: 54px;
+  transform-origin: center bottom;
+  filter: drop-shadow(0 6px 12px rgba(10, 4, 1, 0.36));
+  animation: pomuLoaderBounce 0.86s cubic-bezier(0.34, 0, 0.66, 1) infinite;
+}
+
+.pomu-loader-shadow {
+  width: 36px;
+  height: 6px;
+  margin-top: -2px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.38);
+  animation: pomuShadowPulse 0.86s cubic-bezier(0.34, 0, 0.66, 1) infinite;
+}
+
+.pomu-loader-text {
+  font-family: var(--font-story);
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: #fcf1d8;
+  text-align: center;
+}
+
+.pomu-inline-loader {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font: 600 12.5px/1.2 var(--font-story);
+  letter-spacing: 0.05em;
+  color: #f6e4be;
+}
+.pomu-inline-svg {
+  width: 22px;
+  height: 22px;
+  transform-origin: center bottom;
+  animation: pomuLoaderBounce 0.92s ease-in-out infinite;
+}
+
+@keyframes pomuLoaderBounce {
+  0%, 100% { transform: translateY(0) scale(1.06, 0.92); }
+  45% { transform: translateY(-11px) scale(0.94, 1.07); }
+  80% { transform: translateY(1px) scale(1.03, 0.96); }
+}
+@keyframes pomuShadowPulse {
+  0%, 100% { transform: scaleX(1.08); opacity: 0.44; }
+  45% { transform: scaleX(0.68); opacity: 0.22; }
 }
 
 /* ==================== 移动端竖屏与横屏全屏自适应 ==================== */
@@ -1338,6 +1440,7 @@ body.capture-mode .desk-caption { display: none; }
   }
   .caption-title { font-size: 13.5px; }
   .caption-text { font-size: 13px; line-height: 1.65; }
+  .caption-pomu-cursor .pomu-svg { width: 16px; height: 16px; left: 4px; }
   .gesture-hint { font-size: 11px; }
   .chapter-dots { gap: 3px; padding: 4px 10px; }
   .chapter-dot { padding: 7px 4px; }

@@ -6,6 +6,7 @@ import { createStoryParticles } from './particles.js';
 import { applyShelfTheme } from './theme-loader.js';
 import { createBookshelf } from './shelf.js';
 import { createBookReader } from './reader.js';
+import { createPomuLoader } from './pomu-icon.js';
 
 const Q = new URLSearchParams(location.search);
 if (Q.has('capture')) document.body.classList.add('capture-mode');
@@ -18,6 +19,7 @@ const storage = createCollectionStorage();
 const sfx = createBookSfx({ baseUrl: './shared/audio' });
 const music = createCollectionMusic();
 const particles = createStoryParticles(particleCanvas);
+const loader = createPomuLoader(document.getElementById('pomu-loader'));
 
 let catalog = null;
 let currentBookId = null;
@@ -86,24 +88,29 @@ async function openBookById(bookId, { pushHistory = true, autoStartAudio = false
     return false;
   }
 
-  const res = await fetch(bookMeta.manifestUrl);
-  if (!res.ok) throw new Error(`Failed to load ${bookMeta.manifestUrl}`);
-  const manifest = await res.json();
+  loader.show(`波姆正在翻开《${bookMeta.title}》…`, { delayMs: 140 });
+  try {
+    const res = await fetch(bookMeta.manifestUrl);
+    if (!res.ok) throw new Error(`Failed to load ${bookMeta.manifestUrl}`);
+    const manifest = await res.json();
 
-  currentBookId = bookMeta.id;
-  setViewMode('reader');
-  const saved = storage.loadBookProgress(bookMeta.id);
-  await reader.mount(manifest, bookMeta.basePath, saved);
-  if (autoStartAudio) {
-    music.ensureStart().catch(() => {});
-  }
+    currentBookId = bookMeta.id;
+    setViewMode('reader');
+    const saved = storage.loadBookProgress(bookMeta.id);
+    await reader.mount(manifest, bookMeta.basePath, saved);
+    if (autoStartAudio) {
+      music.ensureStart().catch(() => {});
+    }
 
-  if (pushHistory) {
-    const url = new URL(location.href);
-    url.searchParams.set('book', bookMeta.id);
-    history.pushState({ book: bookMeta.id }, '', url);
+    if (pushHistory) {
+      const url = new URL(location.href);
+      url.searchParams.set('book', bookMeta.id);
+      history.pushState({ book: bookMeta.id }, '', url);
+    }
+    return true;
+  } finally {
+    loader.hide();
   }
-  return true;
 }
 
 function backToShelf({ pushHistory = true } = {}) {
@@ -129,14 +136,19 @@ addEventListener('popstate', () => {
 });
 
 async function bootstrap() {
-  const res = await fetch('./books/catalog.json');
-  catalog = await res.json();
+  loader.show('波姆正在整理海风绘本馆…', { delayMs: 140 });
+  try {
+    const res = await fetch('./books/catalog.json');
+    catalog = await res.json();
 
-  const initialBookId = new URLSearchParams(location.search).get('book');
-  if (initialBookId && catalog.books.some((b) => b.id === initialBookId && b.status === 'ready')) {
-    await openBookById(initialBookId, { pushHistory: false });
-  } else {
-    backToShelf({ pushHistory: false });
+    const initialBookId = new URLSearchParams(location.search).get('book');
+    if (initialBookId && catalog.books.some((b) => b.id === initialBookId && b.status === 'ready')) {
+      await openBookById(initialBookId, { pushHistory: false });
+    } else {
+      backToShelf({ pushHistory: false });
+    }
+  } finally {
+    loader.hide();
   }
 }
 
@@ -148,6 +160,7 @@ window.__collection = {
   reader,
   sfx,
   music,
+  loader,
   get catalog() { return catalog; },
   getState: () => ({
     view: document.body.dataset.view,

@@ -1,5 +1,6 @@
 // engine/reader.js — 数据驱动的 2.5D 立体翻页阅读引擎（6+ 幕跨页、统一滑动手势、逐字文案与存档同步）
 import { applyBookTheme, resolveBookAsset } from './theme-loader.js';
+import { createPomuSvg } from './pomu-icon.js';
 
 export function createBookReader({
   sfx,
@@ -157,6 +158,16 @@ export function createBookReader({
       span.style.animationDelay = `${idx * charDelay}ms`;
       frag.appendChild(span);
     });
+
+    const cursorHolder = document.createElement('span');
+    cursorHolder.className = 'caption-pomu-cursor';
+    cursorHolder.setAttribute('aria-hidden', 'true');
+    cursorHolder.appendChild(createPomuSvg({
+      size: 18,
+      variant: isEgg ? 'excited' : 'happy',
+      className: 'caption-pomu-svg',
+    }));
+    frag.appendChild(cursorHolder);
 
     captionText.appendChild(frag);
     captionText.setAttribute('aria-label', text);
