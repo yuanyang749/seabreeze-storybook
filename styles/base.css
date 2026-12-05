@@ -1340,11 +1340,11 @@ body.capture-mode .desk-caption { display: none; }
   min-width: 210px;
   padding: 22px 28px 20px;
   border-radius: 16px;
-  background: linear-gradient(180deg, rgba(32, 19, 10, 0.92) 0%, rgba(20, 11, 6, 0.96) 100%);
-  border: 1px solid rgba(228, 196, 129, 0.38);
+  background: linear-gradient(180deg, #fdf8ec 0%, #f4e8ce 100%);
+  border: 1.5px solid rgba(110, 74, 42, 0.42);
   box-shadow:
-    0 18px 42px rgba(8, 4, 1, 0.56),
-    inset 0 1px 0 rgba(255, 240, 206, 0.14);
+    0 18px 42px rgba(24, 12, 4, 0.36),
+    inset 0 0 0 3px rgba(255, 253, 247, 0.6);
 }
 
 .pomu-loader-stage {
@@ -1370,7 +1370,7 @@ body.capture-mode .desk-caption { display: none; }
   height: 7px;
   margin-top: -4px;
   border-radius: 50%;
-  background: rgba(0, 0, 0, 0.38);
+  background: rgba(94, 62, 34, 0.22);
   animation: pomuShadowPulse 0.86s cubic-bezier(0.34, 0, 0.66, 1) infinite;
 }
 
@@ -1379,7 +1379,7 @@ body.capture-mode .desk-caption { display: none; }
   font-size: 13.5px;
   font-weight: 600;
   letter-spacing: 0.08em;
-  color: #fcf1d8;
+  color: #442c1d;
   text-align: center;
 }
 
@@ -1389,7 +1389,7 @@ body.capture-mode .desk-caption { display: none; }
   gap: 8px;
   font: 600 12.5px/1.2 var(--font-story);
   letter-spacing: 0.05em;
-  color: #f6e4be;
+  color: #442c1d;
 }
 .pomu-inline-svg {
   width: 24px;

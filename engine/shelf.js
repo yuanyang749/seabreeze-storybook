@@ -12,6 +12,8 @@ const SERIES_CATALOG = [
     craftTag: '布面烫金精装',
     accent: '#dfbc74',
     tint: 'rgba(44, 63, 89, 0.36)',
+    folioBg: './shared/art/folio_bg_miu.webp',
+    metaBg: './shared/art/meta_bg_miu.webp',
     synopsis: '沿着阳光洒满的海风坡道，跟随猫咪见习生咪呜与团子波姆，从清晨法棍炉香启程，走过海滨小镇与柑橘盐田岛的温柔日常。',
   },
   {
@@ -25,6 +27,8 @@ const SERIES_CATALOG = [
     craftTag: '宣纸线装画册',
     accent: '#dfbe78',
     tint: 'rgba(40, 75, 73, 0.38)',
+    folioBg: './shared/art/folio_bg_ink.webp',
+    metaBg: './shared/art/meta_bg_ink.webp',
     synopsis: '烟雨朦胧的江南水乡与万里云雾茶山之间，旅途小狐狸青瓷携茶灵碧螺寻访旧茶馆、古渡口与秋桂焙青的诗意画卷。',
   },
   {
@@ -38,6 +42,8 @@ const SERIES_CATALOG = [
     craftTag: '森林鎏金版画',
     accent: '#e4c481',
     tint: 'rgba(32, 61, 51, 0.40)',
+    folioBg: './shared/art/folio_bg_aurora.webp',
+    metaBg: './shared/art/meta_bg_aurora.webp',
     synopsis: '穿越翡翠极光流转的北欧雪原与冰川海岬，小列车员莉娜与雪球乘蒸汽夜行车与驯鹿雪橇，为寒夜生灵送去暖灯与热可可。',
   },
 ];
@@ -115,6 +121,8 @@ function getFallbackSeriesMeta(seriesId, sampleBook = {}, idx = 0) {
     craftTag: '精选立体装帧',
     accent: sampleBook.coverAccent || '#dfbc74',
     tint: 'rgba(40, 32, 22, 0.36)',
+    folioBg: './shared/art/folio_bg_miu.webp',
+    metaBg: './shared/art/meta_bg_miu.webp',
     synopsis: sampleBook.description || '',
   };
 }
