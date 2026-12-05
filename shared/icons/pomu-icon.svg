@@ -32,19 +32,17 @@
     stroke-linecap="round"
     opacity="0.58"
   />
-  <!-- 胖乎乎粉扑腮红 -->
-  <ellipse cx="14.2" cy="45.8" rx="5.5" ry="3.7" fill="#f3658c" opacity="0.78"/>
-  <ellipse cx="49.8" cy="45.8" rx="5.5" ry="3.7" fill="#f3658c" opacity="0.78"/>
-  <!-- 宽眼距可可圆眼与双高光点 -->
-  <circle cx="21.5" cy="40.5" r="4.6" fill="#3f210e"/>
-  <circle cx="42.5" cy="40.5" r="4.6" fill="#3f210e"/>
-  <circle cx="20.6" cy="38.8" r="1.75" fill="#ffffff"/>
-  <circle cx="41.6" cy="38.8" r="1.75" fill="#ffffff"/>
-  <circle cx="23.1" cy="42.1" r="0.85" fill="#ffffff"/>
-  <circle cx="44.1" cy="42.1" r="0.85" fill="#ffffff"/>
-  <!-- 软萌弯月笑嘴 -->
+  <!-- 舒展粉扑腮红 -->
+  <ellipse cx="13.8" cy="45.6" rx="5.3" ry="3.7" fill="#f3658c" opacity="0.78"/>
+  <ellipse cx="50.2" cy="45.6" rx="5.3" ry="3.7" fill="#f3658c" opacity="0.78"/>
+  <!-- 宽眼距可可圆眼与单高光点 -->
+  <circle cx="20.8" cy="39.2" r="4.3" fill="#3f210e"/>
+  <circle cx="43.2" cy="39.2" r="4.3" fill="#3f210e"/>
+  <circle cx="20.0" cy="37.6" r="1.65" fill="#ffffff"/>
+  <circle cx="42.4" cy="37.6" r="1.65" fill="#ffffff"/>
+  <!-- 简易弯月线条笑嘴 -->
   <path
-    d="M27.6 43.2 Q32 47.6 36.4 43.2"
+    d="M27.4 44.0 Q32 48.6 36.6 44.0"
     fill="none"
     stroke="#3f210e"
     stroke-width="2.9"

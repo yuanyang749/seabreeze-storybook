@@ -110,47 +110,26 @@ export function createPomuSvg({ size = 24, variant = 'happy', className = '', ar
     }),
   );
 
-  // 胖乎乎椭圆腮红 + 宽眼距大圆眼与双高光点
+  // 舒展椭圆腮红 + 宽眼距大圆眼与单高光点（小尺寸下清晰舒朗）
   svg.append(
-    svgNode('ellipse', { cx: '14.2', cy: '45.8', rx: '5.5', ry: '3.7', fill: '#f3658c', opacity: '0.78' }),
-    svgNode('ellipse', { cx: '49.8', cy: '45.8', rx: '5.5', ry: '3.7', fill: '#f3658c', opacity: '0.78' }),
-    svgNode('circle', { cx: '21.5', cy: '40.5', r: '4.6', fill: '#3f210e' }),
-    svgNode('circle', { cx: '42.5', cy: '40.5', r: '4.6', fill: '#3f210e' }),
-    svgNode('circle', { cx: '20.6', cy: '38.8', r: '1.75', fill: '#ffffff' }),
-    svgNode('circle', { cx: '41.6', cy: '38.8', r: '1.75', fill: '#ffffff' }),
-    svgNode('circle', { cx: '23.1', cy: '42.1', r: '0.85', fill: '#ffffff' }),
-    svgNode('circle', { cx: '44.1', cy: '42.1', r: '0.85', fill: '#ffffff' }),
+    svgNode('ellipse', { cx: '13.8', cy: '45.6', rx: '5.3', ry: '3.7', fill: '#f3658c', opacity: '0.78' }),
+    svgNode('ellipse', { cx: '50.2', cy: '45.6', rx: '5.3', ry: '3.7', fill: '#f3658c', opacity: '0.78' }),
+    svgNode('circle', { cx: '20.8', cy: '39.2', r: '4.3', fill: '#3f210e' }),
+    svgNode('circle', { cx: '43.2', cy: '39.2', r: '4.3', fill: '#3f210e' }),
+    svgNode('circle', { cx: '20.0', cy: '37.6', r: '1.65', fill: '#ffffff' }),
+    svgNode('circle', { cx: '42.4', cy: '37.6', r: '1.65', fill: '#ffffff' }),
   );
 
-  // 表情嘴型：happy 弯月笑眼 / excited 欢呼张嘴
-  if (isExcited) {
-    svg.append(
-      svgNode('path', {
-        d: 'M26.8 41.8 Q32 43.0 37.2 41.8 Q36.8 49.4 32 49.4 Q27.2 49.4 26.8 41.8 Z',
-        fill: '#6f2228',
-        stroke: '#3f210e',
-        'stroke-width': '2.4',
-        'stroke-linejoin': 'round',
-      }),
-      svgNode('ellipse', {
-        cx: '32',
-        cy: '46.8',
-        rx: '3.2',
-        ry: '1.8',
-        fill: '#f795aa',
-      }),
-    );
-  } else {
-    svg.append(
-      svgNode('path', {
-        d: 'M27.6 43.2 Q32 47.6 36.4 43.2',
-        fill: 'none',
-        stroke: '#3f210e',
-        'stroke-width': '2.9',
-        'stroke-linecap': 'round',
-      }),
-    );
-  }
+  // 统一使用简洁线条笑嘴，缩小时也不拥挤
+  svg.append(
+    svgNode('path', {
+      d: 'M27.4 44.0 Q32 48.6 36.6 44.0',
+      fill: 'none',
+      stroke: '#3f210e',
+      'stroke-width': '2.9',
+      'stroke-linecap': 'round',
+    }),
+  );
 
   return svg;
 }
