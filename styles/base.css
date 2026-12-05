@@ -1280,14 +1280,25 @@ body.capture-mode .desk-caption { display: none; }
   100% { opacity: 1; transform: translateY(0) scale(1); filter: blur(0); }
 }
 
-.caption-text.is-revealing::after {
-  content: ' ✦';
+.caption-text::after {
+  content: '\00A0✦';
+  display: inline-block;
+  width: 0;
+  line-height: 1;
+  overflow: visible;
+  white-space: pre;
   font-size: 11px;
   color: var(--accent-red);
   vertical-align: 1px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.28s ease;
+}
+.caption-text.is-revealing::after {
+  opacity: 1;
   animation: quillPulse 0.85s ease-in-out infinite;
 }
-.desk-caption.is-egg-mode .caption-text.is-revealing::after {
+.desk-caption.is-egg-mode .caption-text::after {
   color: var(--accent-blue);
 }
 @keyframes quillPulse {
