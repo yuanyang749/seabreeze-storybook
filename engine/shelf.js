@@ -197,7 +197,13 @@ export function createBookshelf({ container, music, onSelectBook, onToggleMusic 
 
     const artBox = el('div', 'shelf-cover-art');
     if (book.coverArt) {
-      const img = el('img', '', { src: book.coverArt, alt: book.coverAlt || book.title });
+      const img = el('img', '', {
+        src: book.coverArt,
+        alt: book.coverAlt || book.title,
+        loading: 'eager',
+        decoding: 'sync',
+      });
+      img.decode?.().catch(() => {});
       artBox.appendChild(img);
     } else {
       artBox.appendChild(createTeaserArt(book));
