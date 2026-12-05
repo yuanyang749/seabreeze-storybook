@@ -1293,9 +1293,9 @@ body.capture-mode .desk-caption { display: none; }
   position: absolute;
   left: 5px;
   top: 50%;
-  width: 18px;
-  height: 18px;
-  transform: translateY(-56%) scale(0.72);
+  width: 21px;
+  height: 21px;
+  transform: translateY(-60%) scale(0.72);
   opacity: 0;
   transform-origin: center bottom;
   pointer-events: none;
@@ -1309,8 +1309,8 @@ body.capture-mode .desk-caption { display: none; }
   animation: pomuCursorHop 0.78s cubic-bezier(0.36, 0, 0.66, 1) infinite;
 }
 @keyframes pomuCursorHop {
-  0%, 100% { transform: translateY(-56%) scale(1.04, 0.94); }
-  45% { transform: translateY(-78%) scale(0.95, 1.07); }
+  0%, 100% { transform: translateY(-60%) scale(1.06, 0.92); }
+  45% { transform: translateY(-82%) scale(0.94, 1.07); }
 }
 
 /* ==================== 全局波姆品牌加载器（弹跳遮罩 + 局部行内加载） ==================== */
@@ -1358,17 +1358,17 @@ body.capture-mode .desk-caption { display: none; }
 }
 
 .pomu-loader-svg {
-  width: 54px;
-  height: 54px;
+  width: 62px;
+  height: 62px;
   transform-origin: center bottom;
   filter: drop-shadow(0 6px 12px rgba(10, 4, 1, 0.36));
   animation: pomuLoaderBounce 0.86s cubic-bezier(0.34, 0, 0.66, 1) infinite;
 }
 
 .pomu-loader-shadow {
-  width: 36px;
-  height: 6px;
-  margin-top: -2px;
+  width: 44px;
+  height: 7px;
+  margin-top: -4px;
   border-radius: 50%;
   background: rgba(0, 0, 0, 0.38);
   animation: pomuShadowPulse 0.86s cubic-bezier(0.34, 0, 0.66, 1) infinite;
@@ -1392,8 +1392,8 @@ body.capture-mode .desk-caption { display: none; }
   color: #f6e4be;
 }
 .pomu-inline-svg {
-  width: 22px;
-  height: 22px;
+  width: 24px;
+  height: 24px;
   transform-origin: center bottom;
   animation: pomuLoaderBounce 0.92s ease-in-out infinite;
 }
@@ -1427,7 +1427,7 @@ body.capture-mode .desk-caption { display: none; }
   .desk-caption {
     width: calc(100vw - 24px);
     min-height: 82px;
-    padding: 11px 16px 12px;
+    padding: 11px 22px 12px;
   }
   .caption-close-btn {
     top: 6px;
@@ -1440,7 +1440,7 @@ body.capture-mode .desk-caption { display: none; }
   }
   .caption-title { font-size: 13.5px; }
   .caption-text { font-size: 13px; line-height: 1.65; }
-  .caption-pomu-cursor .pomu-svg { width: 16px; height: 16px; left: 4px; }
+  .caption-pomu-cursor .pomu-svg { width: 17px; height: 17px; left: 3px; }
   .gesture-hint { font-size: 11px; }
   .chapter-dots { gap: 3px; padding: 4px 10px; }
   .chapter-dot { padding: 7px 4px; }

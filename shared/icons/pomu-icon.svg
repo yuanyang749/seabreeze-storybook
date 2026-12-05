@@ -1,51 +1,53 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
   <defs>
-    <radialGradient id="pomu-favicon-body" cx="38%" cy="32%" r="68%">
+    <radialGradient id="pomu-favicon-body" cx="38%" cy="34%" r="68%">
       <stop offset="0%" stop-color="#ffdce8"/>
       <stop offset="56%" stop-color="#ffa6c2"/>
       <stop offset="100%" stop-color="#f3789f"/>
     </radialGradient>
   </defs>
   <path
-    d="M32 6.5 C37.8 6.5 41.2 12.6 45.4 17.8 C52.2 24.4 58 32.5 58 43.2 C58 53.2 47.4 58.2 32 58.2 C16.6 58.2 6 53.2 6 43.2 C6 32.5 11.8 24.4 18.6 17.8 C22.8 12.6 26.2 6.5 32 6.5 Z"
+    d="M32 14.5 C37.5 14.5 40.5 18.8 45.2 22.8 C53.2 28.4 60 35.2 60 44.2 C60 52.8 48.8 56.5 32 56.5 C15.2 56.5 4 52.8 4 44.2 C4 35.2 10.8 28.4 18.8 22.8 C23.5 18.8 26.5 14.5 32 14.5 Z"
     fill="url(#pomu-favicon-body)"
     stroke="#563420"
     stroke-width="3.6"
     stroke-linejoin="round"
   />
-  <!-- 顶部肩缘与下缘果冻高光 -->
+  <!-- 左肩果冻高光与右下微光 -->
   <path
-    d="M19.8 21.8 C15.4 25.5 12.4 30.2 11.4 35.6"
+    d="M17.5 27.6 C13.2 30.8 10.2 34.8 9.2 39.2"
     fill="none"
     stroke="#ffffff"
     stroke-width="3.4"
     stroke-linecap="round"
     opacity="0.92"
   />
-  <ellipse cx="23.5" cy="17.2" rx="2.4" ry="1.5" transform="rotate(-32 23.5 17.2)" fill="#ffffff" opacity="0.92"/>
-  <circle cx="10.8" cy="40.8" r="1.7" fill="#ffffff" opacity="0.86"/>
+  <ellipse cx="21.8" cy="23.6" rx="2.4" ry="1.4" transform="rotate(-28 21.8 23.6)" fill="#ffffff" opacity="0.92"/>
+  <circle cx="9.2" cy="43.8" r="1.6" fill="#ffffff" opacity="0.86"/>
   <path
-    d="M47.8 49.6 C49.4 48.2 50.6 46.5 51.3 44.6"
+    d="M49.2 50.0 C51.0 48.8 52.4 47.2 53.2 45.5"
     fill="none"
     stroke="#ffffff"
     stroke-width="2.4"
     stroke-linecap="round"
     opacity="0.58"
   />
-  <!-- 粉扑双颊红晕 -->
-  <ellipse cx="16.4" cy="45.2" rx="5.2" ry="4.1" fill="#f2648b" opacity="0.78"/>
-  <ellipse cx="47.6" cy="45.2" rx="5.2" ry="4.1" fill="#f2648b" opacity="0.78"/>
-  <!-- 豆豆可可圆眼与高光点 -->
-  <circle cx="22.8" cy="38.2" r="4.5" fill="#3f210e"/>
-  <circle cx="41.2" cy="38.2" r="4.5" fill="#3f210e"/>
-  <circle cx="22.1" cy="36.6" r="1.65" fill="#ffffff"/>
-  <circle cx="40.5" cy="36.6" r="1.65" fill="#ffffff"/>
-  <!-- 弯弯微笑 -->
+  <!-- 胖乎乎粉扑腮红 -->
+  <ellipse cx="14.2" cy="45.8" rx="5.5" ry="3.7" fill="#f3658c" opacity="0.78"/>
+  <ellipse cx="49.8" cy="45.8" rx="5.5" ry="3.7" fill="#f3658c" opacity="0.78"/>
+  <!-- 宽眼距可可圆眼与双高光点 -->
+  <circle cx="21.5" cy="40.5" r="4.6" fill="#3f210e"/>
+  <circle cx="42.5" cy="40.5" r="4.6" fill="#3f210e"/>
+  <circle cx="20.6" cy="38.8" r="1.75" fill="#ffffff"/>
+  <circle cx="41.6" cy="38.8" r="1.75" fill="#ffffff"/>
+  <circle cx="23.1" cy="42.1" r="0.85" fill="#ffffff"/>
+  <circle cx="44.1" cy="42.1" r="0.85" fill="#ffffff"/>
+  <!-- 软萌弯月笑嘴 -->
   <path
-    d="M27.4 42.6 Q32 47.8 36.6 42.6"
+    d="M27.6 43.2 Q32 47.6 36.4 43.2"
     fill="none"
     stroke="#3f210e"
-    stroke-width="3"
+    stroke-width="2.9"
     stroke-linecap="round"
   />
 </svg>
