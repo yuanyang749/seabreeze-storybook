@@ -1019,16 +1019,18 @@ export function createBookReader({
     });
 
     applyBookTheme(manifest.theme || {}, basePath);
-    await music.setPreset(manifest.audio?.musicPreset || 'seaside-piano', {
-      ambient: manifest.audio?.ambient || null,
-    });
-
     buildDomFromManifest();
     mounted = true;
     showGestureHint();
     resetClosedFrontState(true);
     curRx = 7;
     curRy = -5;
+
+    await music.setPreset(manifest.audio?.musicPreset || 'seaside-piano', {
+      ambient: manifest.audio?.ambient || null,
+    });
+    if (!mounted) return;
+    updateUI();
   }
 
   function unmount() {

@@ -699,10 +699,11 @@ body.capture-mode .chapter-dots { display: none; }
 }
 .cover-title {
   margin: 0;
-  font-size: clamp(13px, min(4cqh, 6.2cqw), 22px);
+  font-size: clamp(12.5px, min(3.7cqh, 5.5cqw), 21px);
   font-weight: 700;
   line-height: 1.25;
-  letter-spacing: 0.07em;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
   color: #f9ebc9;
   text-shadow: 0 2px 4px rgba(10, 14, 24, 0.6);
 }

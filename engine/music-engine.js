@@ -129,6 +129,29 @@ const PRESETS = {
       complete: [74, 78, 81, 85, 88, 90],
     },
   },
+  // 预置书架大厅 3/4 拍治愈暖调毛毡钢琴华尔兹，默认于书架页播放
+  'library-lounge': {
+    score: {
+      bpm: 62,
+      gain: 0.44,
+      seed: 204,
+      bars: [
+        { beats: 3, chord: [53, 57, 60], bass: [[0, 41]], melody: [[0, 69], [1, 72], [2, 74]] },
+        { beats: 3, chord: [52, 55, 60], bass: [[0, 48]], melody: [[0, 72], [1.5, 69], [2.5, 67]] },
+        { beats: 3, chord: [50, 57, 62], bass: [[0, 38]], melody: [[0, 65], [1, 69], [2, 72]] },
+        { beats: 3, chord: [46, 53, 57], bass: [[0, 46]], melody: [[0, 74], [1.5, 72], [2.5, 69]] },
+        { beats: 3, chord: [48, 55, 60], bass: [[0, 48]], melody: [[0, 72], [1, 76], [2, 74]] },
+        { beats: 3, chord: [50, 57, 60], bass: [[0, 45]], melody: [[0, 72], [1.5, 69], [2.5, 67]] },
+        { beats: 3, chord: [46, 53, 58], bass: [[0, 46]], melody: [[0, 69], [1, 70], [2, 69]] },
+        { beats: 3, chord: [48, 55, 60], bass: [[0, 48]], melody: [[0, 67], [2, 65]] },
+      ],
+    },
+    chimeNotes: {
+      egg: [69, 72, 76, 81],
+      page: [65, 69, 72],
+      complete: [65, 69, 72, 74, 77, 81],
+    },
+  },
 };
 
 export function createCollectionMusic() {
@@ -219,12 +242,28 @@ export function createCollectionMusic() {
     return buf;
   }
 
+  function buildGalleryBreezeBuffer(ctx) {
+    const sr = ctx.sampleRate || 48000;
+    const len = sr * 5;
+    const buf = ctx.createBuffer(1, len, sr);
+    const data = buf.getChannelData(0);
+    let soft = 0;
+    for (let i = 0; i < len; i++) {
+      const white = Math.random() * 2 - 1;
+      soft = 0.994 * soft + white * 0.018;
+      const breath = 0.55 + 0.45 * Math.sin((i / len) * Math.PI * 2);
+      data[i] = soft * breath * 0.34;
+    }
+    return buf;
+  }
+
   const AMBIENT_PROFILES = {
     rain: { filterType: 'bandpass', freq: 920, q: 0.65, gain: 0.035, build: buildRainBuffer },
     hearth: { filterType: 'lowpass', freq: 1280, q: 0.5, gain: 0.042, build: buildHearthBuffer },
     waves: { filterType: 'lowpass', freq: 760, q: 0.5, gain: 0.032, build: buildWavesBuffer },
     mountain_stream: { filterType: 'bandpass', freq: 1180, q: 0.7, gain: 0.028, build: buildMountainStreamBuffer },
     winter_wind: { filterType: 'lowpass', freq: 620, q: 0.55, gain: 0.026, build: buildWinterWindBuffer },
+    gallery_breeze: { filterType: 'lowpass', freq: 520, q: 0.5, gain: 0.016, build: buildGalleryBreezeBuffer },
   };
 
   function stopAmbient() {
@@ -335,6 +374,18 @@ export function createCollectionMusic() {
     return muted;
   }
 
+  function isRunning() {
+    return Boolean(started && !muted && player?.ctx?.state === 'running');
+  }
+
+  async function toggleOrStart() {
+    if (!muted && !isRunning()) {
+      await ensureStart();
+      return muted;
+    }
+    return toggleMute();
+  }
+
   function playChime(kind = 'egg') {
     if (muted || !player.ctx || player.ctx.state !== 'running') return;
     const bank = PRESETS[activePresetKey]?.chimeNotes || PRESETS['seaside-piano'].chimeNotes;
@@ -349,7 +400,10 @@ export function createCollectionMusic() {
     ensureStart,
     stop,
     toggleMute,
+    toggleOrStart,
     playChime,
+    getActivePreset: () => activePresetKey,
+    isRunning,
     get muted() { return muted; },
     get preset() { return activePresetKey; },
   };

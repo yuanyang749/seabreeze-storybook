@@ -30,12 +30,41 @@ function setViewMode(mode) {
 
 const shelf = createBookshelf({
   container: shelfView,
+  music,
   onSelectBook: (book) => {
     sfx.unlock();
     music.unlock();
     openBookById(book.id, { pushHistory: true, autoStartAudio: true });
   },
+  onToggleMusic: async () => {
+    sfx.unlock();
+    await music.toggleOrStart();
+    shelf.syncMusicUI?.();
+  },
 });
+
+async function activateShelfMusic() {
+  if (document.body.dataset.view !== 'shelf') return;
+  await music.setPreset('library-lounge', { ambient: 'gallery_breeze' });
+  const startPromise = music.ensureStart().catch(() => {});
+  shelf.syncMusicUI?.();
+  await startPromise;
+  shelf.syncMusicUI?.();
+}
+
+function unlockLobbyAudioOnGesture(e) {
+  if (document.body.dataset.view !== 'shelf') return;
+  if (e?.target?.closest?.('#btn-shelf-music')) return;
+  if (!music.muted && !music.isRunning()) {
+    sfx.unlock();
+    music.ensureStart().then(() => shelf.syncMusicUI?.()).catch(() => {});
+  }
+}
+
+window.addEventListener('click', unlockLobbyAudioOnGesture, { capture: true, passive: true });
+window.addEventListener('pointerup', unlockLobbyAudioOnGesture, { capture: true, passive: true });
+window.addEventListener('touchend', unlockLobbyAudioOnGesture, { capture: true, passive: true });
+window.addEventListener('keydown', unlockLobbyAudioOnGesture, { capture: true, passive: true });
 
 const reader = createBookReader({
   sfx,
@@ -85,6 +114,7 @@ function backToShelf({ pushHistory = true } = {}) {
   if (catalog) {
     shelf.render(catalog, storage.getAllProgress());
   }
+  activateShelfMusic();
   if (pushHistory) {
     const url = new URL(location.href);
     url.searchParams.delete('book');
