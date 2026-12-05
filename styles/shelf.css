@@ -1,4 +1,4 @@
-/* styles/shelf.css — 商业级精品实体木架书馆样式（双辑胡桃木书架 + 磨砂黄铜铭牌 + 自适应单行烫金标题 + 馆内伴乐胶囊） */
+/* styles/shelf.css — 商业级精品实体木架书馆样式（按故事系列陈列 + 故事世界观导览卡 + 磨砂黄铜铭牌 + 自适应单行烫金标题 + 馆内伴乐胶囊） */
 
 .shelf-view {
   position: relative;
@@ -182,17 +182,20 @@
 .shelf-filter-count {
   padding: 1px 6px;
   border-radius: 999px;
-  background: rgba(47, 26, 12, 0.16);
+  background: rgba(247, 231, 194, 0.14);
   font-size: 10.5px;
 }
+.shelf-filter-btn.is-active .shelf-filter-count {
+  background: rgba(47, 26, 12, 0.16);
+}
 
-/* ==================== 双层典藏木架构成 ==================== */
+/* ==================== 按故事系列分架陈列 ==================== */
 .shelf-stage {
   position: relative;
   width: 100%;
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: 28px;
 }
 
 .shelf-tier {
@@ -244,18 +247,228 @@
   white-space: nowrap;
 }
 
-.shelf-row {
+.shelf-series-grid {
   position: relative;
   z-index: 2;
   width: 100%;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 26px;
+  grid-template-columns: minmax(276px, 0.88fr) repeat(2, minmax(0, 1fr));
+  gap: 24px;
   align-items: stretch;
 }
-.shelf-row.is-pair {
-  grid-template-columns: repeat(2, minmax(0, 344px));
-  justify-content: center;
+.shelf-series-grid.is-multi-row {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.shelf-series-grid.is-multi-row .shelf-series-folio {
+  grid-column: 1 / -1;
+  height: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 16px 24px;
+  align-items: stretch;
+}
+
+/* 左侧故事系列世界观与剧集导览卡 */
+.shelf-series-folio {
+  height: 100%;
+  padding: 18px 18px 16px;
+  border-radius: 12px;
+  background: linear-gradient(
+    155deg,
+    var(--series-tint, rgba(44, 63, 89, 0.36)) 0%,
+    rgba(24, 14, 8, 0.84) 44%,
+    rgba(18, 10, 5, 0.90) 100%
+  );
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(228, 196, 129, 0.28);
+  border-top: 2px solid var(--series-accent, #e4c481);
+  box-shadow:
+    0 14px 30px rgba(10, 5, 1, 0.46),
+    inset 0 1px 0 rgba(255, 240, 206, 0.12);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.shelf-folio-main {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.shelf-folio-head {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.shelf-folio-eyebrow {
+  font: 600 9.5px/1 var(--font-ui);
+  letter-spacing: 0.2em;
+  color: var(--series-accent, #e4c481);
+  opacity: 0.92;
+}
+
+.shelf-folio-headline {
+  margin: 0;
+  font-family: var(--font-story);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 0.04em;
+  color: #fcf1d8;
+  text-shadow: 0 2px 8px rgba(10, 5, 1, 0.65);
+}
+
+.shelf-folio-badges {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 2px;
+}
+
+.shelf-folio-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(228, 196, 129, 0.13);
+  border: 1px solid rgba(228, 196, 129, 0.26);
+  color: #f3dfb6;
+  font: 600 10.5px/1.2 var(--font-ui);
+  white-space: nowrap;
+}
+.shelf-folio-pill.is-craft {
+  background: rgba(255, 240, 206, 0.06);
+  border-color: rgba(228, 196, 129, 0.16);
+  color: rgba(244, 226, 189, 0.78);
+}
+
+.shelf-folio-synopsis {
+  margin: 0;
+  font-family: var(--font-story);
+  font-size: 12px;
+  line-height: 1.64;
+  color: rgba(247, 236, 212, 0.84);
+}
+
+.shelf-folio-side {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.shelf-folio-episodes {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.shelf-folio-ep-heading {
+  font: 600 10px/1 var(--font-ui);
+  letter-spacing: 0.16em;
+  color: rgba(235, 208, 152, 0.72);
+  margin-bottom: 2px;
+}
+
+.shelf-folio-ep-btn {
+  width: 100%;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(228, 196, 129, 0.16);
+  background: rgba(16, 9, 4, 0.44);
+  color: #f5e6c8;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+.shelf-folio-ep-btn:hover {
+  background: rgba(34, 20, 10, 0.72);
+  border-color: rgba(228, 196, 129, 0.46);
+  transform: translateX(2px);
+}
+.shelf-folio-ep-btn.is-complete {
+  border-color: rgba(240, 206, 128, 0.34);
+}
+
+.shelf-folio-ep-code {
+  font: 700 10px/1 var(--font-ui);
+  letter-spacing: 0.08em;
+  color: var(--series-accent, #e4c481);
+}
+
+.shelf-folio-ep-name {
+  min-width: 0;
+  font-family: var(--font-story);
+  font-size: 12px;
+  color: rgba(247, 236, 212, 0.92);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.shelf-folio-ep-stat {
+  font: 600 10.5px/1 var(--font-ui);
+  color: rgba(236, 204, 138, 0.85);
+  white-space: nowrap;
+}
+.shelf-folio-ep-btn.is-complete .shelf-folio-ep-stat {
+  color: #f7cf72;
+}
+
+.shelf-folio-footer {
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid rgba(228, 196, 129, 0.16);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.shelf-folio-meter {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex: 1;
+  min-width: 0;
+}
+
+.shelf-folio-meter-label {
+  font: 600 10.5px/1 var(--font-ui);
+  color: rgba(240, 221, 184, 0.78);
+  white-space: nowrap;
+}
+
+.shelf-folio-meter-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.shelf-folio-cta {
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(235, 206, 144, 0.44);
+  background: rgba(228, 196, 129, 0.14);
+  color: #f7e4bc;
+  font: 700 11.5px/1.2 var(--font-story);
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+.shelf-folio-cta:hover {
+  background: rgba(228, 196, 129, 0.28);
+  border-color: rgba(244, 217, 152, 0.82);
+  transform: translateY(-1px);
 }
 
 .shelf-card {
@@ -587,10 +800,18 @@
 }
 
 @media (max-width: 960px) {
-  .shelf-row,
-  .shelf-row.is-pair {
+  .shelf-series-grid,
+  .shelf-series-grid.is-multi-row {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 24px;
+    gap: 22px;
+  }
+  .shelf-series-folio {
+    grid-column: 1 / -1;
+    height: auto;
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    gap: 16px 22px;
+    align-items: stretch;
   }
 }
 
@@ -602,12 +823,18 @@
   .shelf-masthead {
     align-items: flex-start;
   }
-  .shelf-row,
-  .shelf-row.is-pair {
+  .shelf-series-grid,
+  .shelf-series-grid.is-multi-row {
     grid-template-columns: 1fr;
     max-width: 348px;
     margin: 0 auto;
-    gap: 24px;
+    gap: 20px;
+  }
+  .shelf-series-folio,
+  .shelf-series-grid.is-multi-row .shelf-series-folio {
+    grid-template-columns: 1fr;
+    padding: 16px;
+    gap: 12px;
   }
   .shelf-book-button-wrap {
     width: 256px;
